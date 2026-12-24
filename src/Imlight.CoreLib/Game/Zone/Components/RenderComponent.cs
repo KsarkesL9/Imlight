@@ -1311,7 +1311,8 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
 
         // Serialize the client object.
         var clientObj = Entity.GetClientObject();
-        if (UpdateSpot(player) is { } spot) clientObj.m_location = spot;
+        var ownSpot = UpdateSpot(player);
+        if (ownSpot is { } spot) clientObj.m_location = spot;
         if (!_serializer.Serialize(clientObj, _propertyFlags, out var serializedData)) {
             Logger.Error("Failed to serialize object data.");
 
@@ -1335,6 +1336,10 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
 
         foreach (var stateMsg in CreateCurrentStateMessages()) {
             player.Tell(stateMsg);
+        }
+
+        if (ownSpot is null) {
+            Entity.GetComponentOfType<PathMovementComponent>()?.SendTarget(player);
         }
 
         SendQuestStateTo(player, animate: false);

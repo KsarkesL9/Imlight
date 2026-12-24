@@ -122,12 +122,16 @@ internal sealed class PathMovementComponent(ZoneEntity entity) : ZoneEntityCompo
         Timers.StartPeriodicTimer(CREATURE_FISH_INTERVAL_LOCK, fishInteractionMsg, fishInteractionInterval);
     }
 
-    public override void OnPlayerJoin(CoreObject playerObj, IActorRef playerActor, Wizard playerWizard) {
-        if (_currentNode is null) {
+    /// <summary>
+    /// Tells a player whose game was just sent this creature where it is walking to (RenderComponent). A leg is announced
+    /// only as it begins, so the game drew the creature standing still until the next one, up to minutes in Dragonspyre.
+    /// </summary>
+    internal void SendTarget(IActorRef playerActor) {
+        // A stopped creature is in a battle: it must not walk off its circle.
+        if (Stopped || _currentNode is null || Vector3.Distance(GetPosition(), _currentNode.m_location) < 1f) {
             return;
         }
 
-        // Inform the player of where the creature is moving to.
         var movestateMsg = new GAME_5_PROTOCOL.MSG_MOVESTATE {
             GlobalID = Entity.ActiveGameObject.m_globalID,
             NewState = 0
@@ -156,8 +160,8 @@ internal sealed class PathMovementComponent(ZoneEntity entity) : ZoneEntityCompo
     private void ReceivePathDetails(ZONE_102_PROTOCOL.MSG_PATHDETAILS message) {
         _receivedPathDetails = true;
 
-        // Ensure that the nodes are ordered as per their ID
-        _nodes = [.. message.NodeObjects.OrderBy(node => Convert.ToUInt32(node.m_id))];
+        // In the order the path lists them. Sorted by ID, creatures zigzagged across streets and through walls.
+        _nodes = message.NodeObjects;
 
         // The ZonePath spawned us at one of the nodes, and our location is currently set to it.
         // Find the node that has the same location as us and set it as the current node.
