@@ -226,6 +226,9 @@ public static class SpiralDB {
             // Talk steps whose lines the game files keep only as "Hyperlink" say them when you talk.
             QuestTalkDialog.ApplyAll(questTemplates);
 
+            // Celestia to Aquila: the giver's lines are kept as "QuestInfo", so nobody offered those quests.
+            QuestOldOffers.ApplyAll(questTemplates);
+
             // Talk steps naming an NPC their zone lacks talk to the copy there that says their lines.
             Imlight.CoreLib.Game.Quests.TalkStepCopies.ApplyAll(questTemplates);
 
