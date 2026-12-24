@@ -30,7 +30,7 @@
  *   (0x141d9c740, 0x140f32420): little endian, u32 magic 0xDECADE02, u16 version (4), u16 count, then per entry
  *   u32 (X << 16) | Y with each half sign and magnitude (0x8000 + |v| when negative), f32 Z, u32 template, u32 flags,
  *   and for a plant (flag 1 clear) u32 pest template, u32 protection template, u32 next stage time, u32 stage start time
- *   and u32 harvest time. The other times of a plant are the server's own.
+ *   and u32 harvest time; the next stage and harvest times count from the stage start (SinceStage). The other times of a plant are the server's own.
  * - The client refuses a garden past 19,900 bytes and will not plow or plant past 19,000, so a garden stays below that.
  *
  * TODO:
@@ -95,9 +95,9 @@ internal static class GardenCodec {
 
             writer.Write(spot.PestTemplateId);
             writer.Write(spot.ProtectionTemplateId);
-            writer.Write(Seconds(spot.NextStage));
+            writer.Write(SinceStage(spot.NextStage, spot.StageStart));
             writer.Write(Seconds(spot.StageStart));
-            writer.Write(Seconds(spot.HarvestAt));
+            writer.Write(SinceStage(spot.HarvestAt, spot.StageStart));
         }
 
         writer.Flush();
@@ -120,6 +120,13 @@ internal static class GardenCodec {
 
     private static uint Pack(int value)
         => value >= 0 ? (uint) value & CoordinateMask : NegativeBit + ((uint) -value & CoordinateMask);
+
+    /// <summary>
+    /// A plant time as the client reads it: seconds after the stage started. Sent as a date, the plant tooltip showed
+    /// 499,238 hours to harvest and an empty elder bar (2026-12-14).
+    /// </summary>
+    internal static uint SinceStage(long time, long stageStart)
+        => time <= 0 ? 0 : Seconds(Math.Max(1, time - Math.Max(0, stageStart)));
 
     private static uint Seconds(long time)
         => time <= 0 ? 0 : (uint) Math.Min(time, uint.MaxValue);

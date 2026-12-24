@@ -335,6 +335,11 @@ internal partial class HousingService {
     }
 
     private void PlantSeed(HouseState house, Wizard wizard, uint seedTemplateId, ulong seedGid, int x, int y, float z) {
+        // Plant All sends the Plant Seed spell's id for each tile and names the seed only by its item (2026-12-14 log).
+        if (GardenTemplates.Plant(seedTemplateId) is not { IsSeedItem: true } && wizard.InventoryBehavior.GetItem(seedGid) is { } named) {
+            seedTemplateId = (uint) named.m_templateID;
+        }
+
         var seed = GardenTemplates.Plant(seedTemplateId);
         if (seed is not { IsSeedItem: true }) {
             Logger.Warning("Gardening: {CharId} planted {TemplateId}, which is not a seed.", Logger.Args(wizard.CharId, seedTemplateId));

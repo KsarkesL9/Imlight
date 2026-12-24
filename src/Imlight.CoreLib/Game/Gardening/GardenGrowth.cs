@@ -555,7 +555,7 @@ internal sealed class GardenGrowth {
         var next = _now + Scale(Between(info.HarvestMin, info.HarvestMax), GardenClock.Harvest);
         spot = spot with { Flags = flags, HarvestCount = count, HarvestAt = next };
         _spots[index] = spot;
-        _patches.Add(Patch(GardenCommand.Harvested, spot, flags, (uint) Math.Min(next, uint.MaxValue)));
+        _patches.Add(Patch(GardenCommand.Harvested, spot, flags, GardenCodec.SinceStage(next, spot.StageStart)));
 
         // A mature plant harvested as often as it can be becomes elder.
         if (info.MaximumHarvests > 0 && count >= info.MaximumHarvests && GardenTemplates.Plant(info.NextStageTemplateId) is not null) {
