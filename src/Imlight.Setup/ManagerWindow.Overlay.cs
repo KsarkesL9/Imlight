@@ -1026,7 +1026,7 @@ internal sealed partial class ManagerWindow {
                     Spacing = 6,
                     Children = {
                         new TextBlock { Text = "Niduus's add-ons", FontWeight = FontWeight.SemiBold },
-                        Sub("Overlay add-ons made by Niduus, ready to download. Ahziael gets them from Niduus/Imlight on GitHub " +
+                        Sub("Overlay add-ons made by Niduus, ready to download. Ahziael gets them from " + SelfUpdate.RELEASE_REPOSITORY + " on GitHub " +
                             "(the " + OverlayAddonShelf.REPO_FOLDER + " folder). Each one is checked the same way as an add-on file, so it can't run anything. " +
                             "After you download one, its pieces show under Your add-ons: click one to put it on your overlay."),
                         Row(Action(Plain("Look again"), () => FillShelfAsync(true)), Action(Plain("Download all"), DownloadAllShelfAsync)),

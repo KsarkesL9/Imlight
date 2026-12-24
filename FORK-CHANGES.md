@@ -28,17 +28,19 @@ The license stays the same: [GNU AGPL v3.0](LICENSE). The changes were made with
   For the preset levels you can write your own decks in `Config/trio-decks.json`: `{"Storm 60": {"<card ID>": <copies>}}`.
 - **Pins of other schools with `.jewel add`.** The command (for testers and admins) can put another school's pin in a pin socket. Your own school's pin still comes first, and jewels keep their school rule.
 - **Katherine RockHammer sells more.** 257 jewels instead of 18, and a new equipment shop with 439 items.
+- **Its own app and updates.** `ImlightManager.exe` from this fork builds and updates the server from here, and says in its title that it is modified. Versions are numbered 0.(Niduus's release).(this fork's release): 0.997.1 is the first one based on 0.10.997.
 - **Bots plan together.** A bot sees what the bots before it chose this round, so two of them no longer heal the same wizard. Bots may also wear Balaur's two level 180 boots.
 
 ## Known limits
 
 - The quest fix was checked against the server's quest data: every quest in those worlds can start, and the chain has no gaps. Not every step of every quest was played.
 - `.trio manual` covers the first helper only.
-- Installing or updating Ahziael from the original releases gives you the original server without these changes. To use them, build the server from this repository.
+- Installing Ahziael from the original releases gives you the original server without these changes. Install `ImlightManager.exe` from [this fork's releases](https://github.com/KsarkesL9/Imlight/releases/latest) instead. It uses the same folder, so it takes the place of an original Ahziael and keeps its settings, accounts and characters.
+- Updates by Niduus arrive here only after they are merged into this fork.
 
 ## Checks
 
-[tools/fork-checks](tools/fork-checks) holds three small programs that test these changes against an installed server. Copy the three folders into `ImlightManager/Trio`, then run them from `ImlightManager`:
+[tools/fork-checks](tools/fork-checks) holds three small programs that test these changes against an installed server that has started at least once. Copy the three folders into `ImlightManager/Trio`, then run them from `ImlightManager`, one at a time (they have short time limits):
 
 ```
 dotnet run --project Trio/QuestStart/Check.csproj -c Release -- quests.txt

@@ -58,15 +58,16 @@ internal static class BotUpdates {
     internal static bool On => ConfigurationManager.GetValue("Bots.LiveUpdates", true);
 
     /// <summary>The server's own repository ([Bots] UpdateRepository): live patches and the commits servers are built from.</summary>
-    internal static string Repository => ConfigurationManager.GetValue("Bots.UpdateRepository", "Niduus/Imlight");
+    internal static string Repository => ConfigurationManager.GetValue("Bots.UpdateRepository", "KsarkesL9/Imlight");
 
     /// <summary>
     /// Where bot updates come from ([Bots] CodeRepository). So the bots' code and its bots-v releases live in the private
     /// bots repo. It is private, so reading it takes the read-only GitHub key Niduus pastes into the bots app once
     /// (%LOCALAPPDATA%\Hellhound\github-key.txt), or a key in the server's bots folder (bots\github-key.txt). The key is
     /// sent only to api.github.com and never written to a log.
+    /// In this fork they come from the fork itself: Niduus's bots have no .trio, so taking them would remove it.
     /// </summary>
-    internal static string CodeRepository => ConfigurationManager.GetValue("Bots.CodeRepository", "Niduus/ahziael-bots");
+    internal static string CodeRepository => ConfigurationManager.GetValue("Bots.CodeRepository", "KsarkesL9/Imlight");
 
     private const string KEY_FILE = "github-key.txt";
 

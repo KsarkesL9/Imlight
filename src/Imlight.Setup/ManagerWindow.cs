@@ -315,7 +315,7 @@ internal sealed partial class ManagerWindow : Window {
         // real one.
         OverlayHost.LoadOnly(manager.InstallFolder);
         _gameFiles = new GameFiles(manager.InstallFolder);
-        Title = Edition.NAME;
+        Title = $"{Edition.NAME} ({Edition.MODIFIED_BY})";
         Width = 1240;
         Height = 840;
         ManagerTheme.Apply(this);

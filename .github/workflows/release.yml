@@ -3,8 +3,9 @@
 # ImlightManager.exe is always built and attached. It installs this fork on a PC, building it
 # from that PC's own Wizard101 files, and adds the Control Panel.
 #
-# The launcher is always built and attached. Installed launchers pick up new releases from here,
-# so a release is how an update reaches every server owner.
+# This fork publishes ImlightManager.exe only; the separate launcher is left to Niduus's own releases.
+# Versions here are 0.<Niduus's release it is based on>.<this fork's release>: 0.997.1 is the first one on 0.10.997.
+# The app compares three numbers only, so a fourth one would never count as newer.
 #
 # The server needs Imcodec generator inputs from the game client, which cannot live in this
 # public repository. To build the server and installer too, add a repository secret named
@@ -65,14 +66,6 @@ jobs:
           if ($hellhound -and $hellhound -notmatch '^\d+\.\d+$') { throw "Hellhound version must look like 1.0, not '$hellhound'." }
           "hellhound=$hellhound" >> $env:GITHUB_OUTPUT
 
-      - name: Build the launcher
-        shell: pwsh
-        run: |
-          dotnet publish src/Imlight.Launcher/Imlight.Launcher.csproj -c Release -r win-x64 --self-contained true `
-            -p:PublishSingleFile=true -p:Version=${{ steps.version.outputs.version }} -o installer/publish/launcher
-          New-Item -ItemType Directory -Force release | Out-Null
-          Compress-Archive -Path installer/publish/launcher/* -DestinationPath release/ImlightLauncher-win-x64.zip
-
       - name: Write the patch notes built into the app
         # Every version's changes up to this one, from the tags and the merged changes between them, for the app's
         # What's New page (so versions from before release notes listed changes have notes too, even offline).
@@ -110,7 +103,11 @@ jobs:
           dotnet publish src/Imlight.Setup/Imlight.Setup.csproj -c Release -r win-x64 --self-contained true `
             -p:PublishSingleFile=true -p:Version=${{ steps.version.outputs.version }} -p:ImlightEdition=Manager `
             -p:SourceRevisionId=${{ github.sha }} -o out/manager
+          New-Item -ItemType Directory -Force release | Out-Null
           Copy-Item out/manager/ImlightManager.exe release/
+          Copy-Item LICENSE release/LICENSE.txt
+          # Imcodec's BSD license asks that its notice ships with every built copy.
+          Copy-Item submodule/Imcodec/LICENSE release/Imcodec-LICENSE.txt
 
       - name: Build Hellhound.exe
         # Only when a Hellhound version is given. Built from the same code and type dump as ImlightManager.exe, and kept
@@ -181,14 +178,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "${{ steps.version.outputs.tag }}"
-          $notes = if ($env:GENERATOR_INPUTS) { "ImlightManager.exe installs this build with its Control Panel. ImlightLauncherSetup.exe installs this build; existing installs update through the launcher." } `
-                   else { "ImlightManager.exe installs this build with its Control Panel. Launcher only for this build: attach ImlightServer-win-x64.zip so launchers can update the server." }
+          $notes = "**ImlightManager.exe** installs this modified version of Ahziael, building the server on your PC from your own Wizard101 files. If you already have Ahziael, it takes its place and keeps your settings, accounts and characters.`n`nThis is KsarkesL9's fork, not Niduus's official release: report problems with it here, not to Niduus."
           # What changed since the last release, one line per change: the app's What's New page and window show these.
           # App versions only (v1.2.3): a bot update's tag (bots-v3) is never the previous release.
           $previous = git describe --tags --abbrev=0 --match 'v[0-9]*' --exclude $tag HEAD 2>$null
           # Each change's note file (docs/release-notes), else its pull request's title; merges no longer hide them.
           $changes = if ($previous) { @(& ./tools/release-notes.ps1 -From $previous -To HEAD | Where-Object { $_ } | ForEach-Object { "- $_" }) } else { @() }
-          if (-not $changes) { $changes = @("- Small fixes and improvements.") }
+          # This fork has no pull requests to list, so its release tells everything it changes (FORK-CHANGES.md).
+          if (-not $changes) { $changes = @(Get-Content FORK-CHANGES.md -Encoding utf8 | Where-Object { $_ -match '^- \*\*' } | ForEach-Object { $_ -replace '\*\*', '' }) }
           $notes = "## What's new`n" + ($changes -join "`n") + "`n`n## Downloads`n" + $notes
           # From a file: a long list of notes passed on the command line is too long for Windows (v0.10.858 failed so).
           $notesFile = Join-Path $env:RUNNER_TEMP 'release-notes.md'

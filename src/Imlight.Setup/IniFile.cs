@@ -136,6 +136,8 @@ internal static class IniFile {
         // ("Willcasts crash the game"): the pet card sent as a Spell crashed the game.
         ("Pets", "WillCastCardData", "Spell", "Power"),
         ("Character", "ExpandBackpackElixirAmount", "10", "50"),
+        // Live patches from Niduus's repository would put his code back over this fork's.
+        ("Bots", "UpdateRepository", "Niduus/Imlight", "KsarkesL9/Imlight"),
     ];
 
     /// <summary>

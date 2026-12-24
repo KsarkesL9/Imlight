@@ -7,7 +7,7 @@
 <p align="center"><sub>This page is home to two apps by Niduus: <b>Ahziael</b>, the server app, and <b>Hellhound</b>, the bots' app.</sub></p>
 
 <p align="center">
-  <a href="https://github.com/Niduus/Imlight/releases/latest"><b>Download</b></a> ·
+  <a href="https://github.com/KsarkesL9/Imlight/releases/latest"><b>Download</b></a> ·
   <a href="#get-started">Get started</a> ·
   <a href="#whats-in-the-app">The app</a> ·
   <a href="#whats-in-the-game">The game</a> ·
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Niduus/Imlight/releases/latest"><img src="https://img.shields.io/github/v/release/Niduus/Imlight?label=latest%20version" alt="latest version"></a>
+  <a href="https://github.com/KsarkesL9/Imlight/releases/latest"><img src="https://img.shields.io/github/v/release/KsarkesL9/Imlight?label=latest%20version" alt="latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-blue" alt="Windows 10 and 11">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/Niduus/Imlight" alt="license"></a>
 </p>
@@ -31,7 +31,7 @@
 ---
 
 > [!NOTE]
-> **This is KsarkesL9's modified version of Ahziael, based on 0.10.997.** It repairs the quests from Celestia to Khrysalis, adds `.trio` battle helpers and more: see [what this fork changes](FORK-CHANGES.md). The download links below lead to the original by Niduus, without these changes.
+> **This is KsarkesL9's modified version of Ahziael, based on 0.10.997.** It repairs the quests from Celestia to Khrysalis, adds `.trio` battle helpers and more: see [what this fork changes](FORK-CHANGES.md). The Ahziael download here is this version; the original is on [Niduus's page](https://github.com/Niduus/Imlight). Please report problems with this version here, not to Niduus.
 
 > [!CAUTION]
 > **Please read before using Ahziael**
@@ -55,11 +55,11 @@ It's built on [Imlight](https://github.com/Revive101/Imlight), the open source s
 
 ## One page, two apps
 
-This page is now shared by two apps that work together. Both are made by Niduus and come out here, on the [releases page](https://github.com/Niduus/Imlight/releases).
+This page is now shared by two apps that work together. Both are made by Niduus. This version of Ahziael comes out on [this fork's releases page](https://github.com/KsarkesL9/Imlight/releases), Hellhound on [Niduus's](https://github.com/Niduus/Imlight/releases).
 
 | App | What it is | Download |
 |---|---|---|
-| **Ahziael** | The server app: it sets up, runs and updates your own server, and opens the game on it. Start here. | `ImlightManager.exe` from the [latest version](https://github.com/Niduus/Imlight/releases/latest) |
+| **Ahziael** | The server app: it sets up, runs and updates your own server, and opens the game on it. Start here. | `ImlightManager.exe` from the [latest version](https://github.com/KsarkesL9/Imlight/releases/latest) |
 | **Hellhound** | The bots' app: computer-played wizards that quest and battle on your server, and everything you need to watch and run them. Optional. | `Hellhound.exe` from the [Hellhound releases](https://github.com/Niduus/Imlight/releases?q=hellhound&expanded=true) |
 
 You only need Ahziael to play. Hellhound is an extra you can add any time.
@@ -69,7 +69,7 @@ You only need Ahziael to play. Hellhound is an extra you can add any time.
 
 You need a Windows PC with **the game installed** and opened at least once.
 
-1. Download **`ImlightManager.exe`** from the [latest version](https://github.com/Niduus/Imlight/releases/latest).
+1. Download **`ImlightManager.exe`** from the [latest version](https://github.com/KsarkesL9/Imlight/releases/latest).
 2. Open it. The first setup takes a few minutes. It finds your game, builds your server, asks you to make an admin account, and puts an **Ahziael** shortcut on your desktop.
 3. Open **Ahziael** and press **Play**.
 
@@ -160,7 +160,7 @@ When the log says `Imlight may now be connected to.`, start the game with `-L 12
 <br>
 
 ```bash
-git clone --recurse-submodules https://github.com/Niduus/Imlight.git
+git clone --recurse-submodules https://github.com/KsarkesL9/Imlight.git
 ```
 
 [Imcodec](https://github.com/Jooty/Imcodec) (a submodule) generates code from the game's own definitions, which aren't shared here. Before building:

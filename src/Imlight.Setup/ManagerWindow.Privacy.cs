@@ -34,7 +34,7 @@ internal sealed partial class ManagerWindow {
     private Control PrivacyCard() {
         return Fold("lock", "Tools", "Privacy",
             "What Ahziael sends and keeps, and a button that cleans up after it.",
-            Sub("Ahziael has no tracking and sends nothing to KingsIsle. It only goes online to GitHub (Niduus/Imlight), " +
+            Sub("Ahziael has no tracking and sends nothing to KingsIsle. It only goes online to GitHub (" + SelfUpdate.RELEASE_REPOSITORY + "), " +
                 "to check for updates and to read What's new. Your internet address is only looked up when you click " +
                 "\"Let friends connect\" or \"Copy address\" on the Play tab. Ahziael and its server never change any Wizard101 file."),
             WithHint(Row(Action(Primary("Clean up"), CleanUpAsync), Action(Plain("Stop letting friends connect"), StopFriendsAsync)),

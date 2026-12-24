@@ -418,7 +418,7 @@ internal static class InstalledCommands {
     internal static void RegisterUninstaller(string installFolder, string version) {
         var exe = Path.Combine(installFolder, INSTALLED_EXE);
         using var key = Registry.CurrentUser.CreateSubKey(UNINSTALL_KEY);
-        key.SetValue("DisplayName", Edition.NAME);
+        key.SetValue("DisplayName", $"{Edition.NAME} ({Edition.MODIFIED_BY})");
         key.SetValue("DisplayVersion", version);
         key.SetValue("Publisher", "Imlight");
         key.SetValue("InstallLocation", installFolder);

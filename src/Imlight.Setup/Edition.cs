@@ -20,10 +20,13 @@ namespace Imlight.Setup;
 
 /// <summary>
 /// The two builds of this program. ImlightSetup installs original Imlight; ImlightManager (built with
-/// -p:ImlightEdition=Manager) installs the Niduus/Imlight fork, which adds the randomizer and ID lookup.
+/// -p:ImlightEdition=Manager) installs the KsarkesL9/Imlight fork of Niduus/Imlight, which adds the randomizer and ID lookup.
 /// They install side by side under different names.
 /// </summary>
 internal static class Edition {
+
+    /// <summary>Shown beside the app's name, so nobody takes this modified copy for Niduus's own release.</summary>
+    internal const string MODIFIED_BY = "modified by KsarkesL9";
 
 #if HELLHOUND
     // Hellhound, the bots' own app: Ahziael's bot pages in a window of their own. It reads the server Ahziael installed,
@@ -42,7 +45,7 @@ internal static class Edition {
     internal const string NAME = "Ahziael";
     // Names it went by before, whose desktop shortcuts are swapped for the new one.
     internal static readonly string[] OLD_NAMES = ["Imlight Manager"];
-    internal const string DEFAULT_REPOSITORY = "Niduus/Imlight";
+    internal const string DEFAULT_REPOSITORY = "KsarkesL9/Imlight";
     internal const string INSTALL_FOLDER_NAME = "ImlightManager";
     internal const string RELEASE_ASSET = "ImlightManager.exe";
     internal const string REGISTRY_KEY = "ImlightManager";

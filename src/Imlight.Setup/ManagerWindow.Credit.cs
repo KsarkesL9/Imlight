@@ -60,7 +60,7 @@ internal sealed partial class ManagerWindow {
                 Children = {
                     avatar,
                     new TextBlock {
-                        Text = "Created by Niduus", FontSize = ManagerTheme.FONT_SMALL, FontWeight = FontWeight.SemiBold,
+                        Text = "Created by Niduus, " + Edition.MODIFIED_BY, FontSize = ManagerTheme.FONT_SMALL, FontWeight = FontWeight.SemiBold,
                         Foreground = ManagerTheme.Brush(ManagerTheme.TEXT_SOFT), VerticalAlignment = VerticalAlignment.Center,
                     },
                 },

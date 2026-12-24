@@ -28,7 +28,7 @@ namespace Imlight.Setup;
 
 /// <summary>Where the server the app runs comes from (the Server source card on the Server tab).</summary>
 internal enum ServerSourceKind {
-    /// <summary>The edition's own repository (Niduus/Imlight for the Manager), the way it always was.</summary>
+    /// <summary>The edition's own repository (KsarkesL9/Imlight for the Manager), the way it always was.</summary>
     Default,
     /// <summary>Another GitHub copy of Imlight: an owner/repo and a branch.</summary>
     GitHub,
@@ -61,7 +61,7 @@ internal sealed partial class ServerSource {
     internal string? Folder { get; init; }
 
     /// <summary>What the default is called in the app.</summary>
-    internal static string DefaultName => Edition.IS_MANAGER ? "Niduus's server" : "Original Imlight";
+    internal static string DefaultName => Edition.IS_MANAGER ? "KsarkesL9's server" : "Original Imlight";
 
     // Read on every path to the server (the status check runs every 2 seconds), so kept until the file changes.
     private sealed record Cached(string Path, DateTime Written, ServerSource Source);
