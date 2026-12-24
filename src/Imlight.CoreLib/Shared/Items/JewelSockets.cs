@@ -74,8 +74,7 @@ internal static class JewelSockets {
             return false;
         }
 
-        if (GetShape(template) is JewelSocketType.SOCKETTYPE_PINSQUAREPIP or JewelSocketType.SOCKETTYPE_PINSQUARESHIELD
-            or JewelSocketType.SOCKETTYPE_PINSQUARESWORD) {
+        if (IsPin(GetShape(template))) {
             return true;
         }
 
@@ -87,6 +86,10 @@ internal static class JewelSockets {
             || behaviors.Contains("DeletedBehavior")
             || behaviors.Count(b => b == "PetJewelBehavior") > 1;
     }
+
+    private static bool IsPin(JewelSocketType? shape)
+        => shape is JewelSocketType.SOCKETTYPE_PINSQUAREPIP or JewelSocketType.SOCKETTYPE_PINSQUARESHIELD
+            or JewelSocketType.SOCKETTYPE_PINSQUARESWORD;
 
     internal static JewelSocketType? GetShape(WizItemTemplate template) {
         foreach (var adjective in template?.m_adjectiveList ?? []) {
@@ -191,7 +194,13 @@ internal static class JewelSockets {
     /// Checks whether a jewel can go in a socket.
     /// </summary>
     /// <returns>Null when it can, otherwise the reason in plain words.</returns>
-    internal static string CheckSocket(Wizard wizard, WizClientObjectItem item, WizItemTemplate jewelTemplate, int socketNumber) {
+    internal static string CheckSocket(Wizard wizard, WizClientObjectItem item, WizItemTemplate jewelTemplate, int socketNumber)
+        => CheckSocket(wizard, item, jewelTemplate, socketNumber, anySchoolPins: false);
+
+    /// <summary>
+    /// The same check; with <paramref name="anySchoolPins"/>, a pin made for another school passes (jewels do not).
+    /// </summary>
+    internal static string CheckSocket(Wizard wizard, WizClientObjectItem item, WizItemTemplate jewelTemplate, int socketNumber, bool anySchoolPins) {
         var itemTemplate = ItemHelper.GetItemTemplate(item);
         var sockets = GetSockets(itemTemplate);
         if (sockets.Count == 0) {
@@ -215,7 +224,7 @@ internal static class JewelSockets {
             return "That socket already has a jewel in it. Take it out first.";
         }
 
-        var requirementProblem = CheckRequirements(wizard, jewelTemplate.m_equipRequirements);
+        var requirementProblem = CheckRequirements(wizard, jewelTemplate.m_equipRequirements, anySchool: anySchoolPins && IsPin(shape));
         if (requirementProblem is not null) {
             return requirementProblem;
         }
@@ -260,12 +269,12 @@ internal static class JewelSockets {
         return pair.m_jewelTemplateID;
     }
 
-    private static string CheckRequirements(Wizard wizard, RequirementList requirements) {
+    private static string CheckRequirements(Wizard wizard, RequirementList requirements, bool anySchool) {
         foreach (var requirement in requirements?.m_requirements ?? []) {
             switch (requirement) {
                 case ReqMagicLevel level when !level.m_applyNOT && wizard.MagicSchoolBehavior.Level < level.m_numericValue:
                     return $"You must be level {level.m_numericValue} to use that jewel.";
-                case ReqSchoolOfFocus school when !school.m_applyNOT && !string.IsNullOrEmpty(school.m_magicSchool)
+                case ReqSchoolOfFocus school when !anySchool && !school.m_applyNOT && !string.IsNullOrEmpty(school.m_magicSchool)
                         && !string.Equals(school.m_magicSchool, wizard.MagicSchoolBehavior.MagicSchool.ToString(), StringComparison.OrdinalIgnoreCase):
                     return $"Only {school.m_magicSchool} wizards can use that jewel.";
             }

@@ -76,13 +76,14 @@ internal class CommandJewelProtocol : CommandProtocol {
             return;
         }
 
-        // The first jewel that fits an empty socket on something you wear.
+        // The first jewel that fits an empty socket on something you wear. Pins of other schools fit too, but come last,
+        // so a name that several schools share still gives your own school's pin.
         string lastProblem = null;
-        foreach (var jewel in jewels) {
+        foreach (var (jewel, anySchoolPins) in jewels.Select(j => (j, false)).Concat(jewels.Select(j => (j, true)))) {
             foreach (var item in wizard.EquipmentBehavior.EquippedItems) {
                 var sockets = JewelSockets.GetSockets(ItemHelper.GetItemTemplate(item));
                 for (var socket = 0; socket < sockets.Count; socket++) {
-                    var problem = JewelSockets.CheckSocket(wizard, item, jewel, socket);
+                    var problem = JewelSockets.CheckSocket(wizard, item, jewel, socket, anySchoolPins);
                     if (problem is not null) {
                         if (sockets[socket]?.m_socketType == JewelSockets.GetShape(jewel)) {
                             lastProblem = problem;
