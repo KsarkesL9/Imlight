@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Imlight.AgentScript</AssemblyName>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs;../Review/ResourceContainer.cs"/>
+    <Reference Include="../../Server/Imlight.Common.dll;../../Server/Imlight.CoreLib.dll;../../Server/Imcodec*.dll;../../Server/Akka*.dll;../../Server/Raven*.dll;../../Server/Newtonsoft.Json.dll;../../Server/Serilog*.dll;../../Server/LiteDB.dll;../../Server/Nito.*.dll;../../Server/ICSharpCode.SharpZipLib.dll;../../Server/Ionic*.dll"/>
+  </ItemGroup>
+</Project>
+

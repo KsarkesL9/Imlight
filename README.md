@@ -30,6 +30,9 @@
 
 ---
 
+> [!NOTE]
+> **This is KsarkesL9's modified version of Ahziael, based on 0.10.997.** It repairs the quests from Celestia to Khrysalis, adds `.trio` battle helpers and more: see [what this fork changes](FORK-CHANGES.md). The download links below lead to the original by Niduus, without these changes.
+
 > [!CAUTION]
 > **Please read before using Ahziael**
 >
