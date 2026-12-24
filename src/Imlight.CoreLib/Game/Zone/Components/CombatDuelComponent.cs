@@ -854,6 +854,10 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
             return;
         }
 
+        if (BotDoor.Side?.TakesClick(this, message.Actor, null) == true) {
+            return;
+        }
+
         // Draw a random treasure card from the vault.
         var drawnSpell = caster.DrawFromVault();
         if (drawnSpell != null) {
@@ -916,6 +920,11 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
             Logger.Warning("Duel {0} | Slot {1} | Received combat move while not expecting it.",
                 Logger.Args(Duel.m_duelID.Full, caster.SlotIndex));
 
+            return;
+        }
+
+        // A player picking for their helper (.trio manual): the bots play the click as the helper's.
+        if (BotDoor.Side?.TakesClick(this, message.Actor, message) == true) {
             return;
         }
 
@@ -2637,27 +2646,7 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
                 return;
             }
 
-            var current = circle.CombatParticipant.m_pipCount;
-            var participantPipData = new ParticipantPipData {
-                // PipAquiredByEnum: 2 for a power pip this round, else 1 (a pip, or none with every slot full).
-                m_acq = circle.PipAcquired == 2 ? 2u : 1u,
-                m_partID = (GID) circle.ParticipantObject.m_globalID,
-                m_arch = circle.ArchmasterySchool,
-                m_archPoints = circle.ArchmasteryPoints,
-                m_pips = new PipCount() {
-                    m_genericPips = current.m_genericPips,
-                    m_powerPips = current.m_powerPips,
-                    m_balancePips = current.m_balancePips,
-                    m_deathPips = current.m_deathPips,
-                    m_firePips = current.m_firePips,
-                    m_icePips = current.m_icePips,
-                    m_lifePips = current.m_lifePips,
-                    m_mythPips = current.m_mythPips,
-                    m_stormPips = current.m_stormPips,
-                    m_shadowPips = current.m_shadowPips,
-                }
-            };
-            pips.m_pipList.Add(participantPipData);
+            pips.m_pipList.Add(PipDataOf(circle, circle.CombatParticipant.m_pipCount));
         });
 
         // Serialize the combat pips and send it to each participant.
@@ -2672,6 +2661,30 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
             DuelID = SigilId,
             PipData = buffer,
         });
+        KeepShownPips();
+    }
+
+    // What the game shows as a circle's pips; not its own ones while the player picks for a helper.
+    private static ParticipantPipData PipDataOf(CombatDuelSubCircle circle, PipCount current) {
+        return new ParticipantPipData {
+            // PipAquiredByEnum: 2 for a power pip this round, else 1 (a pip, or none with every slot full).
+            m_acq = circle.PipAcquired == 2 ? 2u : 1u,
+            m_partID = (GID) circle.ParticipantObject.m_globalID,
+            m_arch = circle.ArchmasterySchool,
+            m_archPoints = circle.ArchmasteryPoints,
+            m_pips = new PipCount() {
+                m_genericPips = current.m_genericPips,
+                m_powerPips = current.m_powerPips,
+                m_balancePips = current.m_balancePips,
+                m_deathPips = current.m_deathPips,
+                m_firePips = current.m_firePips,
+                m_icePips = current.m_icePips,
+                m_lifePips = current.m_lifePips,
+                m_mythPips = current.m_mythPips,
+                m_stormPips = current.m_stormPips,
+                m_shadowPips = current.m_shadowPips,
+            }
+        };
     }
 
     private void SendCombatHealth() {

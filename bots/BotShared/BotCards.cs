@@ -44,6 +44,8 @@ internal static class BotCards {
 
         internal static readonly Situation Unknown = new("", false, 0);
 
+        internal bool PreferEarlyAreaHit { get; init; }
+
         /// <summary>The schools the enemies' decks can hit with, most first (Ultimus reads them: UltimusScout); empty when not known.</summary>
         internal IReadOnlyList<string> HitSchools { get; init; } = [];
 
@@ -490,10 +492,15 @@ internal static class BotCards {
 
     private static List<Card> Order(Kind kind, List<Card> cards, string school, BotStyle style, Situation situation) {
         var enemy = situation.EnemySchool ?? "";
+        // Keep a low-cost group attack in a trio deck even after three more expensive ones unlock.
+        var earlyArea = kind == Kind.Hit && situation.PreferEarlyAreaHit && situation.Enemies > 1
+            ? cards.Where(c => c.HitsAll).OrderBy(c => c.Rank).ThenByDescending(c => c.BaseDamage).FirstOrDefault()
+            : null;
         return kind switch {
             // Hits: on everyone first against a crowd (two or more, or most fights lately); the enemy's own school (which it resists) last; newest first, but
             // the cheapest one stays for the first rounds.
-            Kind.Hit => [.. cards.OrderByDescending(c => situation.CrowdLikely && c.HitsAll ? 1 : 0)
+            Kind.Hit => [.. cards.OrderByDescending(c => c == earlyArea)
+                .ThenByDescending(c => situation.CrowdLikely && c.HitsAll ? 1 : 0)
                 .ThenBy(c => enemy.Length > 0 && RewrittenAI.Same(c.DamageSchool, enemy) ? 1 : 0)
                 .ThenByDescending(c => c == cards.MinBy(x => x.Rank) ? 1 : 0)
                 .ThenByDescending(c => c.Rank).ThenByDescending(c => c.BaseDamage)],

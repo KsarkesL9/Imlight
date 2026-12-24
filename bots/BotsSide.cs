@@ -33,6 +33,7 @@ using Imlight.CoreLib.Game.QuestTeam;
 using Imlight.CoreLib.Game.Tools;
 using Imlight.CoreLib.Game.Ultimus;
 using Imlight.CoreLib.Game.Zone.Components;
+using Imlight.CoreLib.Shared.Packets;
 using Imlight.CoreLib.WizardData.Models.Player;
 
 namespace Imlight.CoreLib.Game;
@@ -314,6 +315,9 @@ internal sealed class BotsSide : BotSide {
     internal override void PlanningBegins(CombatDuelComponent duel) => DuelBots.Of(duel).PlanningBegins();
 
     internal override void NoticeMove(CombatDuelComponent duel, CombatDuelSubCircle caster) => DuelBots.Of(duel).NoticeMove(caster);
+
+    internal override bool TakesClick(CombatDuelComponent duel, IActorRef actor, COMBAT_106_PROTOCOL.MSG_ACTORCOMBATMOVE move)
+        => DuelBots.Of(duel).ManualTakesClick(actor, move);
 
     internal override void JoinedPlanning(CombatDuelComponent duel, CombatDuelSubCircle circle, double secondsLeft)
         => DuelBots.Of(duel).JoinedPlanning(circle, secondsLeft);

@@ -56,6 +56,7 @@ internal sealed partial class DuelBots {
     internal void PlanningBegins() {
         // How many enemies the server's own wizards face, for the crowd share their decks plan for.
         BotFightSizes();
+        GiveHandBack();
         // Bot Players think once the real players have picked.
         BotsPlanningBegins();
         // The Quest Team's picks are made here too.
@@ -65,6 +66,7 @@ internal sealed partial class DuelBots {
     }
 
     internal void NoticeMove(CombatDuelSubCircle caster) {
+        ManualNoticeMove(caster);
         BotsNoticeMove(caster);
         QuestTeamNoticeMove(caster);
         UltimusNoticeMove(caster);
@@ -80,6 +82,10 @@ internal sealed partial class DuelBots {
     /// <summary>A message only the bots understand, handed on by the battle (BotDoorMessage).</summary>
     internal void Receive(object payload) {
         switch (payload) {
+            case Commands.Protocols.TrioCall call: CallTrio(call); break;
+            case BotPlayers.TrioReady ready: SeatHelper(ready); break;
+            case BotPlayers.TrioGone gone: HelperGone(gone); break;
+            case BotPlayers.TrioCancel cancel: EndTrio(cancel.Request); break;
             case BotPlayers.BotJoinBattle m: ReceiveBotJoinBattle(m); break;
             case BotPlayers.BotKickFromBattle m: ReceiveBotKickFromBattle(m); break;
             case BotThink m: ReceiveBotThink(m); break;

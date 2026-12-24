@@ -295,8 +295,18 @@ internal static class BotGear {
                 || file.Contains("/Polymorph", StringComparison.OrdinalIgnoreCase);
             // Stats added up per kind, and a stat line repeated three times or more, which no player's piece has.
             var stats = StatsOf(template);
-            var tooStrong = stats.Any(TooStrong)
-                || stats.GroupBy(st => (st.Kind, st.School)).Any(g => TooStrong(new Stat(g.Key.Kind, g.Key.School, g.Sum(st => st.Value))))
+            // Balaur's two level 180 drops grant 46% for their own school.
+            bool OverLimit(Stat stat) {
+                if (stat.Kind == "Damage" && stat.Value <= 46.001f && (id, objectName, stat.School) is
+                    (1707665, "Drop-DM-Shoes-L180-DS-003-01", "Death") or
+                    (1707666, "Drop-DM-Shoes-L180-FS-003-01", "Fire")) {
+                    return false;
+                }
+                return TooStrong(stat);
+            }
+
+            var tooStrong = stats.Any(OverLimit)
+                || stats.GroupBy(st => (st.Kind, st.School)).Any(g => OverLimit(new Stat(g.Key.Kind, g.Key.School, g.Sum(st => st.Value))))
                 || stats.GroupBy(st => (st.Kind, st.School, st.Value)).Any(g => g.Count() >= 3);
 
             return dev || deckathalon || creature || tooStrong;

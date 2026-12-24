@@ -136,6 +136,8 @@ internal sealed partial class DuelBots {
 
     // What each bot picked this round (slot -> card and target), so the same pick is not sent twice.
     private readonly Dictionary<int, string> _botPicks = [];
+    // The spell and target of each bot's cast this round, for the bots deciding after it (its click lands later).
+    private readonly Dictionary<int, (Imcodec.ObjectProperty.TypeCache.Spell Spell, CombatDuelSubCircle Target)> _botPlanned = [];
     private readonly HashSet<(int Round, int Slot)> _botDiscarded = [];
     private int _botDeadlineRound = -1;
 
@@ -144,6 +146,7 @@ internal sealed partial class DuelBots {
 
     private void BotsPlanningBegins() {
         _botPicks.Clear();
+        _botPlanned.Clear();
         if (D.IsPvPDuel || !D._awaitingCombatMoves || !BotCircles.Any()) {
             return;
         }
@@ -158,7 +161,7 @@ internal sealed partial class DuelBots {
 
         // A first look a moment in (when no real player is on their side, that is when they pick), and a last call before
         // the planning ends for a player who never picks.
-        ScheduleBotThink(TimeSpan.FromSeconds(1.5 + Random.Shared.NextDouble() * 2));
+        ScheduleBotThink(_trio is null ? TimeSpan.FromSeconds(1.5 + Random.Shared.NextDouble() * 2) : TimeSpan.FromMilliseconds(180));
         D.BotTimer(BOT_DEADLINE_KEY, new BotThink(D.Duel.m_roundNum, true),
             TimeSpan.FromSeconds(Math.Max(3, D.PlanningSeconds - BOT_DEADLINE_BEFORE_END)));
     }
@@ -170,7 +173,7 @@ internal sealed partial class DuelBots {
             return;
         }
 
-        ScheduleBotThink(TimeSpan.FromSeconds(0.5 + Random.Shared.NextDouble() * 0.6));
+        ScheduleBotThink(_trio is null ? TimeSpan.FromSeconds(0.5 + Random.Shared.NextDouble() * 0.6) : TimeSpan.FromMilliseconds(120));
     }
 
     private void ScheduleBotThink(TimeSpan after) {
@@ -191,9 +194,16 @@ internal sealed partial class DuelBots {
 
         var circles = D.ActiveSubCircles.ToList();
         foreach (var bot in BotCircles.OrderBy(c => c.SlotIndex).ToList()) {
+            if (!D._awaitingCombatMoves || D.Duel?.m_roundNum != message.Round) {
+                break;
+            }
+            var trio = TrioBody.Active.TryGetValue(bot.ParticipantObject.m_globalID.Full, out var companion);
+            if (trio && ManualKeepsAiAway(bot, message.Round)) {
+                continue;
+            }
             // It waits for the real players before it on its side (lower circles), until the last call; players after it
             // it adapts to when they pick.
-            var waiting = circles.Any(c => c.OccupiedTeam == bot.OccupiedTeam && c.SlotIndex < bot.SlotIndex && c.IsHumanPlayer
+            var waiting = circles.Any(c => c.OccupiedTeam == bot.OccupiedTeam && (trio || c.SlotIndex < bot.SlotIndex) && c.IsHumanPlayer
                                            && c.IsAlive && c.AddedToDuel && !IsBot(c) && D.CombatResolver.GetQueuedAction(c) is null);
             if (waiting && _botDeadlineRound != message.Round) {
                 continue;
@@ -206,11 +216,30 @@ internal sealed partial class DuelBots {
 
             BotTactics.Choice choice;
             try {
-                choice = BotTactics.Decide(bot, circles, D.CombatResolver, _botTargets.GetValueOrDefault(bot.SlotIndex, -1), IsBot);
+                choice = BotTactics.Decide(bot, circles, D.CombatResolver, _botTargets.GetValueOrDefault(bot.SlotIndex, -1), IsBot, _botPlanned);
             }
             catch (Exception e) {
                 Logger.Warning("Duel {0} | Slot {1} | Bot could not decide: {2}", Logger.Args(D.Duel.m_duelID.Full, bot.SlotIndex, e.Message));
                 choice = new(BotTactics.Move.Pass, 0, -1, "could not decide");
+            }
+
+            if (trio) {
+                try {
+                    PlayHelper(bot, choice, circles, companion.Level, companion.Style);
+                }
+                catch (Exception ex) {
+                    Logger.Warning("Trio | Slot {0} could not play: {1}", Logger.Args(bot.SlotIndex, ex));
+                    if (D._awaitingCombatMoves && D.CombatResolver.GetQueuedAction(bot) is null) {
+                        D.ReceiveCombatMove(BotBattle.ToBattleMessage(BotBattle.Move.Pass("hand changed"), bot.ParticipantActor));
+                    }
+                }
+                continue;
+            }
+
+            if (choice.Move == BotTactics.Move.Cast && bot.GetSpellFromLastHand((byte) choice.Card) is { } planned) {
+                _botPlanned[bot.SlotIndex] = (planned, circles.FirstOrDefault(c => c.SlotIndex == choice.Target));
+            } else {
+                _botPlanned.Remove(bot.SlotIndex);
             }
 
             var pick = $"{choice.Move}:{choice.Card}:{choice.Target}";
@@ -243,6 +272,52 @@ internal sealed partial class DuelBots {
 
             moves.Add(ToBattleMove(choice));
             PlayBotClicks(bot, moves, choice, changed, quick: message.Deadline);
+        }
+    }
+
+    // Keep this hand transaction on the duel actor. Every discard and enchant shifts subsequent slots.
+    private void PlayHelper(CombatDuelSubCircle bot, BotTactics.Choice choice, List<CombatDuelSubCircle> circles, int level, BotStyle style) {
+        var cast = choice.Move == BotTactics.Move.Cast ? bot.GetSpellFromLastHand((byte)choice.Card) : null;
+        var queued = D.CombatResolver.GetQueuedAction(bot);
+        if (queued is not null && _botPicks.ContainsKey(bot.SlotIndex) && ReferenceEquals(queued.Spell, cast)
+            && (cast is null || (queued.SelectedTarget?.SlotIndex ?? -1) == (choice.Target < 0 ? bot.SlotIndex : choice.Target))) {
+            return;
+        }
+        var round = D.Duel.m_roundNum;
+        var moves = new List<BotBattle.Move>();
+        if (_botDiscarded.Add((round, bot.SlotIndex))) {
+            foreach (var i in TrioSpells.Discards(bot, circles, style, cast is null ? -1 : choice.Card)) {
+                moves.Add(BotBattle.Move.Discard(i, "cycles the hand"));
+            }
+        }
+        var enchant = cast is null ? -1 : TrioSpells.EnchantFor(bot, choice.Card, level);
+        if (enchant >= 0) {
+            moves.Add(BotBattle.Move.Enchant(enchant, choice.Card, "enchants the selected spell"));
+        }
+        moves.Add(ToBattleMove(choice));
+        PlayBotChoice(bot, choice, queued is not null);
+        _botPicks[bot.SlotIndex] = choice.Why;
+        if (choice.TargetSlotKept >= 0) {
+            _botTargets[bot.SlotIndex] = choice.TargetSlotKept;
+        }
+        foreach (var click in BotBattle.InHandOrder(moves)) {
+            if (!D._awaitingCombatMoves || D.Duel?.m_roundNum != round || !bot.IsAlive) {
+                return;
+            }
+            var move = click;
+            if (cast is not null && !click.OnCard && click.Type == CombatMoveType.Attack) {
+                var index = bot._combatDeck.LastGivenHand.FindIndex(s => ReferenceEquals(s, cast));
+                move = index < 0 ? BotBattle.Move.Pass("card left hand") : click with { Card = index };
+            }
+            D.ReceiveCombatMove(BotBattle.ToBattleMessage(move, bot.ParticipantActor));
+        }
+        if (TrioBody.Active.TryGetValue(bot.ParticipantObject.m_globalID.Full, out var companion)) {
+            var history = companion.BuffRounds;
+            history.RemoveWhere(r => r == round || r < round - 2);
+            if (cast is not null && ReferenceEquals(D.CombatResolver.GetQueuedAction(bot)?.Spell, cast) &&
+                RewrittenAI.Read(cast) is { Hit: false } card && (card.Blade || companion.Preset && card.Trap)) {
+                history.Add(round);
+            }
         }
     }
 

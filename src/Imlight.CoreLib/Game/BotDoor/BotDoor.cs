@@ -27,6 +27,7 @@ using Imlight.CoreLib.Game.Combat;
 using Imlight.CoreLib.Game.Commands;
 using Imlight.CoreLib.Game.Tools;
 using Imlight.CoreLib.Game.Zone.Components;
+using Imlight.CoreLib.Shared.Packets;
 using Imlight.CoreLib.WizardData.Models.Player;
 
 namespace Imlight.CoreLib.Game;
@@ -238,6 +239,12 @@ internal abstract class BotSide {
 
     /// <summary>Someone in the battle picked a card or changed their mind.</summary>
     internal virtual void NoticeMove(CombatDuelComponent duel, CombatDuelSubCircle caster) { }
+
+    /// <summary>
+    /// A player's click in the battle (null: a treasure card draw). True when it was meant for a helper they pick for, so
+    /// the battle leaves it alone.
+    /// </summary>
+    internal virtual bool TakesClick(CombatDuelComponent duel, IActorRef actor, COMBAT_106_PROTOCOL.MSG_ACTORCOMBATMOVE move) => false;
 
     /// <summary>A wizard stepped into the battle while planning runs, with this many seconds left.</summary>
     internal virtual void JoinedPlanning(CombatDuelComponent duel, CombatDuelSubCircle circle, double secondsLeft) { }

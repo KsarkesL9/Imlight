@@ -1369,6 +1369,40 @@ public partial class CombatDuelSubCircle {
     }
 
     /// <summary>
+    /// The pips this player's game shows while they pick a helper's card: enough for every card the helper can pay for,
+    /// and where possible no more than that. Their power, school and shadow pips stay (a card that costs some raises
+    /// them): a new one of those makes the game announce a gained pip, normal ones coming one at a time do not (read from
+    /// the client's MSG_CombatPips handler, r815541). The game must have the helper's masteries by then.
+    /// </summary>
+    internal PipCount PipsToPickFor(CombatDuelSubCircle helper) {
+        var pips = CombatParticipant.m_pipCount;
+        int least = 0, most = pips.m_genericPips;
+        var shown = pips with { };
+        foreach (var spell in helper.GetCurrentHand().m_spellList ?? []) {
+            var school = spell.m_magicSchoolID;
+            var mastered = (uint) CombatParticipant.m_primaryMagicSchoolID == school
+                           || (s_pipSchools.Contains((MagicSchool) school) && helper.HasSchoolMastery(school));
+            var (own, other) = SpareSchoolPips(spell);
+            var missing = (CombatActionResolver.IsXPipSpell(spell) ? 1 : spell.m_pipCost?.m_spellRank ?? 0)
+                          - (pips.m_powerPips + own) * (mastered ? 2 : 1) - other;
+            if (!helper.HasPipsForSpell(spell)) {
+                most = Math.Min(most, missing - 1);
+                continue;
+            }
+
+            least = Math.Max(least, missing);
+            shown.m_shadowPips = Math.Max(shown.m_shadowPips, spell.m_pipCost?.m_shadowPips ?? 0);
+            foreach (var (costSchool, cost) in SchoolPipCosts(spell.m_pipCost)) {
+                SetSchoolPips(shown, costSchool, Math.Max(SchoolPips(shown, costSchool) ?? 0, cost));
+            }
+        }
+
+        shown.m_genericPips = (byte) Math.Max(least, most);
+
+        return shown;
+    }
+
+    /// <summary>
     /// Whether the game itself counts power pips as 2 for a school. It does that only for the wizard's own school
     /// (CombatParticipant m_primaryMagicSchoolID) and for the 7 schools with a mastery stat (an amulet). Taken from the
     /// client's CombatParticipant::CanCastSpell (r806919, 0x14202aaa0 and 0x141c78730). Moon, Sun, Star and Shadow have

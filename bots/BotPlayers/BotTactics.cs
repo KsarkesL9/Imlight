@@ -33,6 +33,7 @@ namespace Imlight.CoreLib.Game.BotPlayers;
 /// How a bot plays its turn, read with the Rewritten AI's tools (RewrittenAI.cs). It looks at the cards the real
 /// players on its side have picked this round and plays around them:
 /// 1. A teammate in danger gets a heal, real players first.
+///    Trio helpers prepare distinct damage buffs before hitting the group.
 /// 2. An enemy it can finish off, it finishes, unless a player's hit already does.
 /// 3. It helps a player's hit: a blade on the player, or a trap on the player's target only when that turns the hit into
 ///    a defeat (it does not feint a mob for nothing).
@@ -41,7 +42,7 @@ namespace Imlight.CoreLib.Game.BotPlayers;
 /// 5. It builds up (a blade on itself, a trap on its target), or passes.
 /// Out of mana with nothing to cast, it flees.
 /// </summary>
-internal static class BotTactics {
+internal static partial class BotTactics {
 
     internal enum Move { Cast, Pass, Flee }
 
@@ -55,10 +56,12 @@ internal static class BotTactics {
 
     /// <summary>
     /// The bot's move. <paramref name="kept"/> is the enemy it hit last (its slot, or -1). <paramref name="isBot"/> tells
-    /// a bot from a real player.
+    /// a bot from a real player. <paramref name="planned"/> holds the other bots' picks this round (slot -> spell and target)
+    /// whose clicks have not landed yet.
     /// </summary>
     internal static Choice Decide(CombatDuelSubCircle me, IReadOnlyList<CombatDuelSubCircle> circles, CombatResolver resolver,
-                                  int kept, Func<CombatDuelSubCircle, bool> isBot) {
+                                  int kept, Func<CombatDuelSubCircle, bool> isBot,
+                                  IReadOnlyDictionary<int, (Spell Spell, CombatDuelSubCircle Target)> planned = null) {
         // The boss playbooks of the creatures here (BotBossPlaybook, shared with Ultimus and the Quest Team): a card one of
         // them punishes is held back, unless it heals someone in danger or ends the one who would answer.
         var watch = BotBossPlaybook.Watch(circles.Where(c => c.OccupiedTeam != me.OccupiedTeam && c.IsAlive));
@@ -66,7 +69,7 @@ internal static class BotTactics {
         var held = new List<string>();
         var danger = circles.Any(c => c.OccupiedTeam == me.OccupiedTeam && c.IsAlive && RewrittenAI.HealthShare(c) < 0.35f);
         for (var tries = 0; ; tries++) {
-            var choice = DecideWith(me, circles, resolver, kept, isBot, skip);
+            var choice = DecideWith(me, circles, resolver, kept, isBot, skip, planned);
             if (watch.Count == 0 || tries >= 8 || choice.Move != Move.Cast || me.GetSpellFromLastHand((byte) choice.Card) is not { } spell
                 || RewrittenAI.Read(spell) is not { } card) {
                 return held.Count == 0 ? choice : choice with { Why = $"{choice.Why} (held back: {string.Join("; ", held.Distinct().Take(2))})" };
@@ -84,7 +87,14 @@ internal static class BotTactics {
     }
 
     private static Choice DecideWith(CombatDuelSubCircle me, IReadOnlyList<CombatDuelSubCircle> circles, CombatResolver resolver,
-                                     int kept, Func<CombatDuelSubCircle, bool> isBot, HashSet<int> skip) {
+                                     int kept, Func<CombatDuelSubCircle, bool> isBot, HashSet<int> skip,
+                                     IReadOnlyDictionary<int, (Spell Spell, CombatDuelSubCircle Target)> planned) {
+        // Another caster's move this round: queued, or picked by another bot whose click comes a person's moment later
+        // (the bots pick together, so without this two of them heal or blade the same wizard).
+        (Spell Spell, CombatDuelSubCircle Target)? MoveOf(CombatDuelSubCircle c)
+            => resolver.GetQueuedAction(c) is { Spell: { } s } q ? (s, q.SelectedTarget)
+                : planned is not null && planned.TryGetValue(c.SlotIndex, out var p) && p.Spell is not null ? p : null;
+
         var allies = circles.Where(c => c.OccupiedTeam == me.OccupiedTeam && c.IsAlive).ToList();
         var enemies = circles.Where(c => c.OccupiedTeam != me.OccupiedTeam && c.IsAlive).ToList();
         if (enemies.Count == 0) {
@@ -92,7 +102,9 @@ internal static class BotTactics {
         }
 
         var hand = Hand(me);
-        var castable = hand.Where(h => h.Castable && !skip.Contains(h.Index)).ToList();
+        var companion = TrioBody.Active.TryGetValue(me.ParticipantObject.m_globalID.Full, out var helper);
+        var castable = hand.Where(h => h.Castable && !skip.Contains(h.Index)
+            && (!companion || !BotCards.IsDevSpell(h.Card.Id))).ToList();
         if (castable.Count == 0) {
             var mana = me.ParticipantGameStats?.m_currentMana ?? 0;
             return mana < 2 && hand.Any(h => h.Card.Rank > 0)
@@ -100,18 +112,26 @@ internal static class BotTactics {
                 : new(Move.Pass, 0, -1, "nothing it can cast yet");
         }
 
+        if (companion) {
+            var round = me._duelActor?.Duel?.m_roundNum ?? 0;
+            var prepared = helper.BuffRounds.Contains(round - 1) && helper.BuffRounds.Contains(round - 2);
+            return TrioTurn(me, circles, allies, enemies, kept, hand, castable, helper.Owner, helper.Style, prepared,
+                helper.Preset ? helper.Level : 0, isBot, MoveOf);
+        }
+
         var plans = allies.Where(a => a != me && a.IsHumanPlayer && !isBot(a))
             .Select(p => resolver.GetQueuedAction(p) is { Spell: { } spell } queued && RewrittenAI.Read(spell) is { } card
                 ? new PlayerPlan(p, card, queued.SelectedTarget, card.Hit ? RewrittenAI.Estimate(card, p, queued.SelectedTarget) : 0)
                 : null)
             .Where(p => p is not null).ToList();
-        var healedThisRound = circles.Select(c => resolver.GetQueuedAction(c))
-            .Where(q => q?.Spell is not null && q.SpellCaster != me && RewrittenAI.Read(q.Spell) is { Heal: true, Hit: false })
-            .Select(q => q.SelectedTarget).ToHashSet();
+        var healedThisRound = circles.Where(c => c != me).Select(MoveOf)
+            .Where(m => m is { } x && RewrittenAI.Read(x.Spell) is { Heal: true, Hit: false })
+            .Select(m => m.Value.Target).ToHashSet();
 
         // 1. A heal for whoever needs it most; a real player counts for more.
         var hurt = allies.Where(a => !healedThisRound.Contains(a)
-                                     && RewrittenAI.HealthShare(a) < (a.IsHumanPlayer && !isBot(a) ? PLAYER_HEAL_AT : BOT_HEAL_AT))
+                                     && RewrittenAI.HealthShare(a) < (a.IsHumanPlayer && !isBot(a)
+                                         ? PLAYER_HEAL_AT : BOT_HEAL_AT))
             .OrderBy(a => RewrittenAI.HealthShare(a) * (a.IsHumanPlayer && !isBot(a) ? 0.75f : 1f)).FirstOrDefault();
         if (hurt is not null) {
             var heal = castable.Where(h => h.Card.Heal && !h.Card.Hit && (hurt == me || h.Card.HealForTeammate || h.Card.HealWholeTeam))
@@ -125,7 +145,7 @@ internal static class BotTactics {
         var attacks = castable.Where(h => h.Card.Hit && !h.Card.Natural).ToList();
         var killedByPlayers = plans.Where(p => p.Card.Hit && p.Target is not null && p.Damage >= RewrittenAI.Health(p.Target))
             .Select(p => p.Target).ToHashSet();
-
+        var playerTargets = plans.Where(p => p.Card.Hit && p.Target is not null).Select(p => p.Target).ToHashSet();
         // 2. A defeat it can make, on an enemy no player is already finishing.
         foreach (var enemy in enemies.Where(e => !killedByPlayers.Contains(e)).OrderBy(RewrittenAI.Health)) {
             var finisher = attacks.Where(h => !h.Card.HitsAll && RewrittenAI.Estimate(h.Card, me, enemy) >= RewrittenAI.Health(enemy))
@@ -154,7 +174,6 @@ internal static class BotTactics {
         }
 
         // 4. Its own target, kept while it stands. An enemy a player is about to hit through traps is left to that player.
-        var playerTargets = plans.Where(p => p.Card.Hit && p.Target is not null).Select(p => p.Target).ToHashSet();
         bool LeaveAlone(CombatDuelSubCircle enemy, Card card)
             => playerTargets.Contains(enemy) && RewrittenAI.TrapsOn(enemy, card.DamageSchool) > 0
                && RewrittenAI.Estimate(card, me, enemy) < RewrittenAI.Health(enemy);
