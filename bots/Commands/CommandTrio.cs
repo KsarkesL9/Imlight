@@ -34,7 +34,9 @@
 using System;
 using System.Linq;
 using Akka.Actor;
+using Imcodec.MessageLayer.Generated;
 using Imlight.CoreLib.Game.BotPlayers;
+using Imlight.CoreLib.Game.Services;
 using Imlight.CoreLib.Game.Zone.Components;
 using Imlight.CoreLib.Shared.Behaviors;
 using Imlight.CoreLib.Shared.Character;
@@ -91,11 +93,29 @@ internal sealed class CommandTrio : CommandProtocol {
         return (schools, mode, (byte)level, preset);
     }
 
+    /// <summary>Puts the battle window's button (tools/trio-button) on a player's screen; it goes when the battle ends.</summary>
+    internal static void ShowButton(IActorRef session, ulong owner) {
+        // The last one is stopped first, so there is never more than one button.
+        session.Tell(new GAME_5_PROTOCOL.MSG_KILL_CLIENT_PROCESS { JobID = MinigameService.TRIO_BUTTON_PROCESS });
+        session.Tell(new GAME_5_PROTOCOL.MSG_START_CLIENT_PROCESS {
+            OwnerGID = owner,
+            JobID = MinigameService.TRIO_BUTTON_PROCESS,
+            // The game runs scripts from Root.wad only, so install.ps1 puts ours in place of this one. The original only
+            // defines a function: a game without our script does nothing.
+            ScriptName = "HelperScripts/GetPath.lua"
+        });
+    }
+
     [Command("trio")]
     private void Call([Remainder] string words = "") {
         var owner = Context.Character;
         if (owner is null || CombatDuelComponent.DuelOf(owner.GameObjectID) is not { IsPvPDuel: false, Duel: { } state } duel) {
             InformSenderClient("Trio: start a PvE battle first.");
+            return;
+        }
+
+        if (words.Trim().Equals("button", StringComparison.OrdinalIgnoreCase)) {
+            ShowButton(Context.SessionActor, owner.GameObjectID);
             return;
         }
 

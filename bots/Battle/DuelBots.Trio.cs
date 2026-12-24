@@ -41,6 +41,7 @@ using Imlight.CoreLib.Game.BotPlayers;
 using Imlight.CoreLib.Game.BotShared;
 using Imlight.CoreLib.Game.Commands;
 using Imlight.CoreLib.Game.Commands.Protocols;
+using Imlight.CoreLib.Game.Tools;
 using Imlight.CoreLib.Shared.Behaviors;
 using Imlight.CoreLib.Shared.Packets;
 
@@ -51,6 +52,22 @@ internal sealed partial class DuelBots {
     private readonly Dictionary<IActorRef, MagicSchool> _companions = [];
     private readonly Queue<MagicSchool> _pending = new();
     private IActorRef _making;
+
+    private readonly HashSet<ulong> _buttonShown = [];
+
+    // Each real player gets the button once per stay: one who leaves loses it in their game and gets it again on return.
+    private void TrioPlanningBegins() {
+        if (D.IsPvPDuel || D.IsTutorialDuel) {
+            return;
+        }
+
+        var players = D.SubCircles.Where(c => c is { Occupied: true, IsHumanPlayer: true, ParticipantActor: not null } && !IsBot(c)
+            && !(c._wizard is { } wizard && OnlineList.IsBotWizard(wizard.CharId))).ToList();
+        _buttonShown.IntersectWith(players.Select(c => c.ParticipantObject.m_globalID.Full));
+        foreach (var player in players.Where(c => _buttonShown.Add(c.ParticipantObject.m_globalID.Full))) {
+            CommandTrio.ShowButton(player.ParticipantActor, player.ParticipantObject.m_globalID.Full);
+        }
+    }
 
     private static void Reply(TrioCall request, string text)
         => request.Session.Tell(new EXTENDEDBASE_2_PROTOCOL.MSG_SERVERMESSAGE { Message = "Trio: " + text });

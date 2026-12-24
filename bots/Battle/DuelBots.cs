@@ -63,6 +63,7 @@ internal sealed partial class DuelBots {
         QuestTeamPlanningBegins();
         // Ultimus's picks too.
         UltimusPlanningBegins();
+        TrioPlanningBegins();
     }
 
     internal void NoticeMove(CombatDuelSubCircle caster) {

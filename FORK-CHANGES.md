@@ -26,6 +26,13 @@ The license stays the same: [GNU AGPL v3.0](LICENSE). The changes were made with
   | `.trio leave` | Sends the helpers away |
 
   For the preset levels you can write your own decks in `Config/trio-decks.json`: `{"Storm 60": {"<card ID>": <copies>}}`.
+- **A helpers' button in battle.** An icon under the friends button opens a window in the game: choose schools, level and who picks the cards, then Call or Dismiss. It comes up by itself in every PvE battle. The game runs scripts from its own archive only, so with the game and server closed, run this once in the server's folder, and again after a game update (`-Remove` undoes it; do that before playing on the official server):
+
+  ```
+  powershell -ExecutionPolicy Bypass -File Source/tools/trio-button/install.ps1
+  ```
+
+  Without it nothing changes in the game, and `.trio` works as before.
 - **Pins of other schools with `.jewel add`.** The command (for testers and admins) can put another school's pin in a pin socket. Your own school's pin still comes first, and jewels keep their school rule.
 - **Katherine RockHammer sells more.** 257 jewels instead of 18, and a new equipment shop with 439 items.
 - **Its own app and updates.** `ImlightManager.exe` from this fork builds and updates the server from here, and says in its title that it is modified. Versions are numbered 0.(Niduus's release).(this fork's release): 0.997.1 is the first one based on 0.10.997.

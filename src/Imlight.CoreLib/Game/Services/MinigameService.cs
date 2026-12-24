@@ -38,11 +38,13 @@
 
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using Akka.Actor;
 using Imcodec.IO;
 using Imcodec.MessageLayer;
 using Imcodec.MessageLayer.Generated;
 using Imlight.Common;
+using Imlight.CoreLib.Game.Commands;
 using Imlight.CoreLib.Game.Minigames;
 using Imlight.CoreLib.Game.Zone.Components;
 using Imlight.CoreLib.Shared.Networking;
@@ -56,6 +58,9 @@ internal class MinigameService(SessionActor sessionActor) : MessageService(sessi
     private const ushort MAGIC_HEADER = (ushort) 0xF00Du;
     private const int FrameLengthOverhead = 5;
     private const int MaxProcessPayloadLength = ushort.MaxValue - FrameLengthOverhead;
+
+    /// <summary>The process of the ".trio button" script. Above int.MaxValue, so no mini game is ever given it.</summary>
+    internal const uint TRIO_BUTTON_PROCESS = 0xF0000001;
 
     private const string START_CHECK = "minigame-start-check";
     private static readonly TimeSpan s_firstStartCheck = TimeSpan.FromSeconds(15);
@@ -266,14 +271,17 @@ internal class MinigameService(SessionActor sessionActor) : MessageService(sessi
         // However, it does not include the magic header or body.
         // It immediately begins with the DML header, detailing the service ID, message ID, length, and finally the payload.
         // Find more @ https://revive101.github.io/Imlight-docs/internals/systems/dml/serialization.html#dml-header.
-        if (_minigameJob is null || message.JobID != _minigameProcessId) {
+        var isTrioButton = message.JobID == TRIO_BUTTON_PROCESS;
+        if (!isTrioButton && (_minigameJob is null || message.JobID != _minigameProcessId)) {
             Logger.Warning("Dropped a minigame message for process {JobId}, the active process is {ProcessId}",
                 Logger.Args(message.JobID, _minigameProcessId));
 
             return;
         }
 
-        NoteProcessAnswered();
+        if (!isTrioButton) {
+            NoteProcessAnswered();
+        }
 
         byte[] messageRawBytes = message.Message;
         if (messageRawBytes is null || messageRawBytes.Length == 0 || messageRawBytes.Length > MaxProcessPayloadLength) {
@@ -306,10 +314,53 @@ internal class MinigameService(SessionActor sessionActor) : MessageService(sessi
         }
 
         foreach (var msg in deserializedMsg) {
+            if (isTrioButton) {
+                RunTrioButton(msg);
+                continue;
+            }
+
             // Forward the message to the minigame job.
             _minigameJob.Tell(msg, SessionActor.ActorRef);
         }
     }
+
+    /// <summary>
+    /// The battle window that calls helpers (tools/trio-button/Client.lua): what it sends is run as the player's own
+    /// ".trio" command, so the command's rules hold for it too. Score 0 only says the button is up.
+    /// </summary>
+    private void RunTrioButton(IMessage message) {
+        if (message is not SKULLRIDERS_MESSAGES_40_PROTOCOL.MSG_SKULLRIDERS_REWARDS report
+            || TrioWords(report.gameName) is not { } words) {
+            Logger.Warning("Dropped a message of the trio button that is not a trio command");
+
+            return;
+        }
+
+        if (report.score == 0) {
+            Logger.Information("{Wizard}: the trio button is up",
+                Logger.Args(GetActiveWizard()?.PlayerNameBehavior.GetWizardName()));
+
+            return;
+        }
+
+        if (GetActiveWizard() is null || GetActiveGameObject() is null || GetActiveAccount() is null) {
+            return;
+        }
+
+        CommandDispatcher.Instance.Tell(new SERVER_100_PROTOCOL.MSG_COMMAND {
+            CommandText = $"trio {words}",
+            ActorRef = SessionActor.ActorRef,
+            CoreObject = GetActiveGameObject(),
+            Wizard = GetActiveWizard(),
+            Account = GetActiveAccount(),
+            ZoneActor = SessionActor.GetZoneActor(),
+            ServerActor = SessionActor.ServerRef
+        });
+    }
+
+    /// <summary>The words of a ".trio" command as the window sends them, or null for anything else.</summary>
+    internal static string TrioWords(string sent)
+        => sent is null ? "" : sent.Length <= 40 && sent.All(c => char.IsAsciiLetterOrDigit(c) || c == ' ') ? sent.Trim() : null;
 
     private static byte[] BuildProcessFrame(byte[] messageRawBytes) {
         // Our message serializer doesn't quite support the bare DML header yet, so we'll be using a shortcut:

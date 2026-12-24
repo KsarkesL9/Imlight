@@ -383,6 +383,21 @@ Must(Sent() is [GAME_5_PROTOCOL.MSG_NEWOBJECT, GAME_5_PROTOCOL.MSG_SERVERMOVE { 
     "a monster seen mid-leg comes first, then where it walks to");
 path.Stop();
 Must(Sent() is [GAME_5_PROTOCOL.MSG_NEWOBJECT], "a monster in a battle is not sent walking");
+// The helpers' button: up by itself when the cards are first chosen, for the player alone.
+int Buttons() { Thread.Sleep(200); return got.OfType<GAME_5_PROTOCOL.MSG_START_CLIENT_PROCESS>().Count(m => m.JobID == Imlight.CoreLib.Game.Services.MinigameService.TRIO_BUTTON_PROCESS); }
+async Task<int> Planning(ulong duel) {
+    d.Duel.m_duelID = duel;
+    got.Clear();
+    await InDuel(() => side.PlanningBegins(d));
+    return Buttons();
+}
+d.BotState = null;
+Must(await Planning(50006UL) == 1, "the button comes up by itself in a new battle");
+Must(await Planning(50006UL) == 0, "it is not started again the next round");
+Set(me, "ParticipantObject", null);
+Must(await Planning(50006UL) == 0, "no button without a player");
+Set(me, "ParticipantObject", obj);
+Must(await Planning(50006UL) == 1, "a player who left and came back gets it again");
 Console.WriteLine("ALL PASS");
 Environment.Exit(0);
 
