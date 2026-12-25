@@ -37,6 +37,7 @@ The license stays the same: [GNU AGPL v3.0](LICENSE). The changes were made with
 - **Katherine RockHammer sells more.** 257 jewels instead of 18, and a new equipment shop with 439 items.
 - **Its own app and updates.** `ImlightManager.exe` from this fork builds and updates the server from here, and says in its title that it is modified. Versions are numbered 0.(Niduus's release).(this fork's release): 0.997.1 is the first one based on 0.10.997.
 - **Bots plan together.** A bot sees what the bots before it chose this round, so two of them no longer heal the same wizard. Bots may also wear Balaur's two level 180 boots.
+- **Zoom can start scouting at a quest you choose.** `StartQuest` under `[Zoom]` in `Imlight.ini` takes a quest's code, such as `CL-MAIN-C01-001` for Celestia's first. The story before it counts as done for Zoom alone. Empty leaves Zoom where it is.
 
 ## Known limits
 

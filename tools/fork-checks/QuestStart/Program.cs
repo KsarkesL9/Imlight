@@ -8,13 +8,16 @@ using Imlight.Common;
 using Imlight.CoreLib.Game.Madlibs;
 using Imlight.CoreLib.Game.Services;
 using Imlight.CoreLib.Game.Tools;
+using Imlight.CoreLib.Shared.Behaviors;
 using Imlight.CoreLib.Shared.Resources;
 using Imlight.CoreLib.WizardData;
 using Imlight.CoreLib.WizardData.Collections;
+using Imlight.CoreLib.WizardData.Models.Player;
 
 const BindingFlags Any = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
 var server = Path.GetFullPath("Server");
 var list = Path.GetFullPath(args[0]);
+System.Runtime.Loader.AssemblyLoadContext.Default.Resolving += (c, n) => File.Exists(Path.Combine(server, n.Name + ".dll")) ? c.LoadFromAssemblyPath(Path.Combine(server, n.Name + ".dll")) : null;
 Directory.SetCurrentDirectory("Trio/QuestStart");
 // The server's own settings, with this folder's data and nothing fetched.
 var own = new Dictionary<string, string> {
@@ -51,4 +54,21 @@ Must(how["AZ-THREE-C04-001"] == "itself needs[AZ-THREE-C03-001]", "King of Fang 
 var stuck = how.Where(h => Regex.IsMatch(h.Key, "^(CL|ZF|AV|AZ|KR|AQ)-") && h.Value == "NOTHING").Select(h => h.Key).ToList();
 Must(stuck.Count == 0, $"Celestia to Aquila: every quest can start (stuck: {string.Join(", ", stuck.Take(20))})");
 Must(how["WC-MAIN-C01-003"] == "NOTHING", "An old version of a Wizard City quest is still not offered");
+// No database: a bot's wizard is never saved.
+var db = Imlight.CoreLib.WizardData.Databases.PlayerDatabase.Instance;
+db.GetType().BaseType!.GetField("_store", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(db, new Raven.Client.Documents.DocumentStore());
+// Zoom's StartQuest: the story before Celestia counts as done, and nothing of it is offered again.
+var zoom = Wizard.NewBot(Imlight.CoreLib.Game.BotPlayers.BotIds.CharIdOf(1), MagicSchool.Storm, new WizardCharacterBehavior(), 0, 190);
+var celestia = QuestTemplateCollection.GetQuestByName("CL-MAIN-C01-001");
+Must(!MapService.IsOfferedTo(celestia, zoom), "Celestia's first quest is closed to a wizard with no story done");
+var start = Assembly.LoadFrom(Path.Combine(server, "bots", "Imlight.Bots.dll")).GetType("Imlight.CoreLib.Game.Ultimus.ZoomStart")!;
+var marked = (int) start.GetMethod("StoryBefore", Any)!.Invoke(null, [zoom, celestia])!;
+Must(marked > 100 && MapService.IsOfferedTo(celestia, zoom), $"Marking the {marked} quests before it opens it");
+var wrong = quests.Where(q => zoom.HasCompletedQuest(q.m_questName) && !Regex.IsMatch(q.m_questName, "^(WC(?!-PrePL)|KT|MB|MS|DS|QT|GH|PA)-")).Select(q => (string) q.m_questName).ToList();
+Must(wrong.Count == 0, $"Nothing of Celestia or a later world is marked done ({string.Join(", ", wrong.Take(20))})");
+var back = QuestService.QuestFinderGivers().Where(g => QuestStory.IsStory(g.Quest) && MapService.IsOfferedTo(g.Quest, zoom)
+    && Regex.IsMatch(QuestGuide.GiverZone(g.Quest), "^(WizardCity|Krokotopia|Marleybone|MooShu|DragonSpire)/")).Select(g => (string) g.Quest.m_questName).ToList();
+Must(back.Count == 0, $"No story quest of an earlier world is offered any more ({string.Join(", ", back)})");
+zoom.QuestBehavior.AddQuest(new QuestInstance(celestia, zoom.CharId));
+Must(zoom.QuestBehavior.CurrentQuestInstances.Single().IsGoalActive(celestia.m_startGoals[0]), "He holds it on its first step");
 Environment.Exit(ok ? 0 : 1);

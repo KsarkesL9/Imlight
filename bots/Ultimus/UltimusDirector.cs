@@ -365,6 +365,9 @@ internal sealed partial class UltimusDirectorActor : ReceiveActor, IWithTimers {
                     if (UltimusSeat.Current.IsSavitar) {
                         SavitarStart.FromUltimus(member.CharId);
                     }
+                    else {
+                        ZoomStart.AtQuest(member.CharId);
+                    }
                 }
             }
 

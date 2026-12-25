@@ -144,7 +144,7 @@ internal static class BotStory {
         return best;
     }
 
-    private static string InZone(QuestTemplate quest) {
+    internal static string InZone(QuestTemplate quest) {
         foreach (var requirement in quest?.m_requirements?.m_requirements ?? []) {
             if (requirement is ReqInZone { m_applyNOT: false } inZone && !string.IsNullOrEmpty((string) inZone.m_zoneName)) {
                 return ((string) inZone.m_zoneName).Trim();

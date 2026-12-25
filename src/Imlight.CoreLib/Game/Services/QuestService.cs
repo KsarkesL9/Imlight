@@ -1421,7 +1421,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         }
 
         string questName = template.m_questName;
-        var earlier = MarkEarlierQuestsDone(wizard, template);
+        var earlier = MarkEarlierQuestsDone(wizard, template, SendRemoveQuest);
 
         // Start over even when the quest is active or already done. What it already rewarded is noted (QuestSafety).
         QuestSafety.RememberRewardsBeforeReset(wizard, questName);
@@ -1518,9 +1518,10 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
 
     /// <summary>
     /// Marks every quest the given one needs done, and the quests those need, setting the flags their
-    /// rewards set. Returns how many were newly marked.
+    /// rewards set. Returns how many were newly marked. <paramref name="removed"/> hears of each held quest taken out (the
+    /// player's game is told); null for a wizard who is logged out.
     /// </summary>
-    private int MarkEarlierQuestsDone(Wizard wizard, QuestTemplate target) {
+    internal static int MarkEarlierQuestsDone(Wizard wizard, QuestTemplate target, Action<ulong> removed = null) {
         var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { target.m_questName };
         var queue = new Queue<QuestTemplate>([target]);
         var marked = 0;
@@ -1556,7 +1557,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                     QuestSafety.RememberRewardsBeforeReset(wizard, active.QuestName);
                 }
                 if (active is not null && wizard.RemoveQuest(active.QuestName)) {
-                    SendRemoveQuest(active.ID);
+                    removed?.Invoke(active.ID);
                 }
 
                 wizard.SetQuestRegistryValue(earlierName, string.IsNullOrEmpty(needed.m_entryName) ? QUEST_COMPLETED_ENTRY : needed.m_entryName, 1);
