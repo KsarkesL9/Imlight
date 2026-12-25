@@ -37,6 +37,7 @@
  * Last Updated: 10/14/2026
  */
 
+using System;
 using Akka.Actor;
 using Imlight.CoreLib.Shared.Networking;
 using Imlight.CoreLib.Shared.Packets;
@@ -190,11 +191,21 @@ internal class TrainService(SessionActor sessionActor) : MessageService(sessionA
     }
 
     // Once a spell is learned the game drops the trainer's Press X, while its training window stays open. The trainer
-    // offers itself again with the spells still left, so more spells can be trained without walking away and back.
-    private void OfferTrainerAgain(ZoneEntity trainer)
-        => trainer?.GetComponentOfType<InteractServiceMementoComponent>()?.ActorRef.Tell(
-            new ZONE_102_PROTOCOL.MSG_REFRESHSERVICEOPTIONS { PlayerActor = SessionActor.ActorRef, KeepSpellList = true });
+    // offers itself again with the spells still left, so more spells can be trained without walking away and back. Not at
+    // once: the game shows the learned spell's card for 4 seconds, and new options put the spell list back over it.
+    private static readonly TimeSpan s_learnedCardTime = TimeSpan.FromSeconds(4.5);
+    private ICancelable _offerAgain;
 
+    private void OfferTrainerAgain(ZoneEntity trainer) {
+        if (trainer?.GetComponentOfType<InteractServiceMementoComponent>()?.ActorRef is not { } npc) {
+            return;
+        }
+
+        // The next lesson shows its own card: the refresh of the one before must not cut it short.
+        _offerAgain?.Cancel();
+        _offerAgain = Context.System.Scheduler.ScheduleTellOnceCancelable(s_learnedCardTime, npc,
+            new ZONE_102_PROTOCOL.MSG_REFRESHSERVICEOPTIONS { PlayerActor = SessionActor.ActorRef, KeepSpellList = true }, Self);
+    }
 
     private void TrainVanilla(Wizard wizard, InteractTrainerComponent trainer, int index, uint spellId, ZoneEntity trainerEntity) {
         var wizardName = wizard.PlayerNameBehavior.GetWizardName();

@@ -11,6 +11,7 @@ The license stays the same: [GNU AGPL v3.0](LICENSE). The changes were made with
 - **Creatures no longer stand still when you enter a zone.** Your game is told at once where each one is walking, not only when its next leg begins.
 - **Gardening shows the right times.** The plant tooltip said there were hundreds of thousands of hours to harvest.
 - **Plant All works.** The seed is read from the item when the game sends the spell's ID in its place.
+- **A trainer shows the card of the spell you learned.** The server sent the trainer's spell list again at once, which put it back over the card. It now waits until the game has shown the card for its 4 seconds.
 
 ## Additions
 
