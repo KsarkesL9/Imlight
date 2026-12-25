@@ -1,0 +1,1582 @@
+shop,school,tab,level,item,count,price,name
+Jewels,Balance,1,15,1352726,1,1,Cracked Damage Citrine +6
+Jewels,Balance,1,35,1352730,1,2,Flawed Damage Citrine +10
+Jewels,Balance,1,55,1352734,1,3,Dull Damage Citrine +14
+Jewels,Balance,1,55,1352804,1,3,Dull Piercing Citrine +2%
+Jewels,Balance,1,65,1352805,1,3,Plain Piercing Citrine +3%
+Jewels,Balance,1,75,1352738,1,4,Opaque Damage Citrine +18
+Jewels,Balance,1,75,1352806,1,4,Opaque Piercing Citrine +4%
+Jewels,Balance,1,85,1352807,1,4,Clear Piercing Citrine +5%
+Jewels,Balance,1,95,1352742,1,5,Polished Damage Citrine +22
+Jewels,Balance,1,95,1352808,1,5,Polished Piercing Citrine +6%
+Jewels,Balance,1,125,1462436,1,6,Sparkling Damage Citrine +28
+Jewels,Balance,1,155,1578843,1,8,Flawless Damage Citrine +34
+Jewels,Balance,1,155,1578829,1,8,Flawless Critical Citrine +24
+Jewels,Balance,1,170,1626550,1,10,Unearthly Damage Citrine +10%
+Jewels,Balance,1,170,1626501,1,10,Unearthly Critical Citrine +48
+Jewels,Balance,1,180,1714795,1,11,Bright Damage Citrine +11%
+Jewels,Balance,1,180,1705648,1,11,Bright Critical Citrine +54
+Jewels,Balance,1,190,1759831,1,12,Glossy Damage Citrine +12%
+Jewels,Balance,1,190,1759783,1,12,Glossy Critical Citrine +61
+Jewels,Balance,2,15,1358571,1,1,Cracked Defense Opal +6
+Jewels,Balance,2,35,1358575,1,2,Flawed Defense Opal +10
+Jewels,Balance,2,35,1352935,1,2,Flawed Resilient Opal +2%
+Jewels,Balance,2,55,1358579,1,3,Dull Defense Opal +14
+Jewels,Balance,2,55,1352936,1,3,Dull Resilient Opal +3%
+Jewels,Balance,2,75,1358583,1,4,Opaque Defense Opal +18
+Jewels,Balance,2,75,1352937,1,4,Opaque Resilient Opal +4%
+Jewels,Balance,2,95,1358587,1,5,Polished Defense Opal +22
+Jewels,Balance,2,95,1352938,1,5,Polished Resilient Opal +5%
+Jewels,Balance,2,95,1357033,1,5,Polished Blocking Citrine +12
+Jewels,Balance,2,115,1405697,1,6,Shiny Defense Opal +26
+Jewels,Balance,2,125,1462471,1,6,Sparkling Blocking Citrine +18
+Jewels,Balance,2,135,1514543,1,7,Dazzling Defense Opal +30
+Jewels,Balance,2,155,1578857,1,8,Flawless Defense Opal +34
+Jewels,Balance,2,155,1578874,1,8,Flawless Blocking Citrine +24
+Jewels,Balance,2,170,1626179,1,10,Unearthly Health Citrine +670
+Jewels,Balance,2,180,1705713,1,11,Bright Health Citrine +765
+Jewels,Balance,2,190,1759875,1,12,Glossy Health Citrine +850
+Jewels,Balance,3,15,1357149,1,1,Cracked Accurate Citrine +2%
+Jewels,Balance,3,25,1357126,1,2,Chipped PIP Opal +2%
+Jewels,Balance,3,35,1357111,1,2,Flawed Accurate Citrine +4%
+Jewels,Balance,3,45,1357128,1,2,Blemished PIP Opal +4%
+Jewels,Balance,3,55,1357113,1,3,Dull Accurate Citrine +6%
+Jewels,Balance,3,65,1357130,1,3,Plain PIP Opal +6%
+Jewels,Balance,3,75,1357115,1,4,Opaque Accurate Citrine +8%
+Jewels,Balance,3,85,1357132,1,4,Clear PIP Opal +8%
+Jewels,Balance,3,95,1357117,1,5,Polished Accurate Citrine +10%
+Jewels,Balance,3,105,1357134,1,5,Lustrous PIP Opal +10%
+Jewels,Balance,3,125,1462488,1,6,Sparkling Accurate Citrine +13%
+Jewels,Balance,3,155,1578813,1,8,Flawless Accurate Citrine +16%
+Jewels,Balance,3,170,1626156,1,10,Unearthly Conversion Citrine +62
+Jewels,Balance,3,170,1626163,1,10,Unearthly Archmastery Opal +45
+Jewels,Balance,3,170,1626164,1,10,Unearthly Shadow Hematite +10
+Jewels,Balance,3,180,1705727,1,11,Bright Conversion Citrine +67
+Jewels,Balance,3,180,1705647,1,11,Bright Archmastery Opal +48
+Jewels,Balance,3,180,1789202,1,11,Bright Shadow Hematite +11
+Jewels,Balance,3,190,1759775,1,12,Glossy Conversion Citrine +72
+Jewels,Balance,3,190,1759782,1,12,Glossy Archmastery Opal +51
+Jewels,Balance,3,190,1789201,1,12,Glossy Shadow Hematite +12
+Jewels,Balance,4,15,1352341,1,1,Cracked Health Opal +15
+Jewels,Balance,4,15,1352477,1,3,Cracked Energy Opal +5
+Jewels,Balance,4,35,1352361,1,2,Flawed Health Opal +35
+Jewels,Balance,4,35,1352444,1,2,Flawed Mana Opal +16
+Jewels,Balance,4,55,1352381,1,3,Dull Health Opal +55
+Jewels,Balance,4,75,1352401,1,4,Opaque Health Opal +75
+Jewels,Balance,4,75,1352460,1,4,Opaque Mana Opal +32
+Jewels,Balance,4,95,1352421,1,5,Polished Health Opal +95
+Jewels,Balance,4,115,1405785,1,6,Shiny Health Opal +115
+Jewels,Balance,4,115,1407049,1,6,Shiny Mana Opal +48
+Jewels,Balance,4,135,1514570,1,7,Dazzling Health Opal +135
+Jewels,Balance,4,155,1578808,1,8,Flawless Health Opal +155
+Jewels,Balance,4,155,1578812,1,8,Flawless Mana Opal +64
+Jewels,Balance,4,170,1654186,1,10,Balance Blade Citrine
+Jewels,Balance,4,170,1654193,1,10,Elemental Blade Citrine
+Jewels,Balance,4,170,1654199,1,10,Potent Trap Opal
+Jewels,Balance,4,170,1654198,1,10,Sharpened Blade Opal
+Jewels,Balance,4,170,1654194,1,10,Spirit Blade Citrine
+Jewels,Balance,4,190,1759768,1,12,Eldritch Ritual Citrine
+Jewels,Balance,5,15,1360579,1,8,Balance-Dealer Citrine
+Jewels,Balance,5,15,1360507,1,6,Balance-Giver Citrine
+Jewels,Balance,5,15,1360622,1,8,Spell-Proof Opal
+Jewels,Balance,5,15,1360544,1,6,Spell-Defying Opal
+Jewels,Balance,5,15,1360600,1,8,Mighty Opal
+Jewels,Balance,5,15,1360599,1,6,Powerful Opal
+Jewels,Balance,5,15,1360601,1,6,Thinkin' Cap Opal
+Jewels,Balance,5,15,1360609,1,6,Cautious Opal
+Jewels,Balance,5,15,1360608,1,6,Vigorous Opal
+Jewels,Balance,5,15,1360607,1,6,Best of Show Opal
+Jewels,Balance,5,15,1360826,1,6,Pip o'Plenty Opal
+Jewels,Balance,5,15,1360623,1,6,Stun Recalcitrant Opal
+Jewels,Balance,5,15,1360588,1,6,Medic Opal
+Jewels,Balance,5,15,1360587,1,6,Lively Opal
+Jewels,Balance,5,50,1360611,1,8,Armor Breaker Opal
+Jewels,Balance,5,50,1360613,1,6,Critical Striker Opal
+Jewels,Balance,5,50,1360612,1,6,Defender Opal
+Jewels,Balance,6,50,1648506,1,5,Death Disabling Pin (50)
+Jewels,Balance,6,50,1648512,1,5,Death Punishing Pin (50)
+Jewels,Balance,6,50,1648507,1,5,Fire Disabling Pin (50)
+Jewels,Balance,6,50,1648513,1,5,Fire Punishing Pin (50)
+Jewels,Balance,6,50,1648508,1,5,Ice Disabling Pin (50)
+Jewels,Balance,6,50,1648514,1,5,Ice Punishing Pin (50)
+Jewels,Balance,6,50,1648509,1,5,Life Disabling Pin (50)
+Jewels,Balance,6,50,1648515,1,5,Life Punishing Pin (50)
+Jewels,Balance,6,50,1648510,1,5,Myth Disabling Pin (50)
+Jewels,Balance,6,50,1648516,1,5,Myth Punishing Pin (50)
+Jewels,Balance,6,50,1648511,1,5,Storm Disabling Pin (50)
+Jewels,Balance,6,50,1648517,1,5,Storm Punishing Pin (50)
+Jewels,Balance,6,100,1648329,1,7,Death Disabling Pin (100)
+Jewels,Balance,6,100,1648335,1,7,Death Punishing Pin (100)
+Jewels,Balance,6,100,1648330,1,7,Fire Disabling Pin (100)
+Jewels,Balance,6,100,1648336,1,7,Fire Punishing Pin (100)
+Jewels,Balance,6,100,1648331,1,7,Ice Disabling Pin (100)
+Jewels,Balance,6,100,1648337,1,7,Ice Punishing Pin (100)
+Jewels,Balance,6,100,1648332,1,7,Life Disabling Pin (100)
+Jewels,Balance,6,100,1648338,1,7,Life Punishing Pin (100)
+Jewels,Balance,6,100,1648333,1,7,Myth Disabling Pin (100)
+Jewels,Balance,6,100,1648339,1,7,Myth Punishing Pin (100)
+Jewels,Balance,6,100,1648334,1,7,Storm Disabling Pin (100)
+Jewels,Balance,6,100,1648340,1,7,Storm Punishing Pin (100)
+Jewels,Balance,6,140,1578291,1,9,Death Disabling Pin (140)
+Jewels,Balance,6,140,1578297,1,9,Death Punishing Pin (140)
+Jewels,Balance,6,140,1578292,1,9,Fire Disabling Pin (140)
+Jewels,Balance,6,140,1578298,1,9,Fire Punishing Pin (140)
+Jewels,Balance,6,140,1578293,1,9,Ice Disabling Pin (140)
+Jewels,Balance,6,140,1578299,1,9,Ice Punishing Pin (140)
+Jewels,Balance,6,140,1578294,1,9,Life Disabling Pin (140)
+Jewels,Balance,6,140,1578300,1,9,Life Punishing Pin (140)
+Jewels,Balance,6,140,1578295,1,9,Myth Disabling Pin (140)
+Jewels,Balance,6,140,1578301,1,9,Myth Punishing Pin (140)
+Jewels,Balance,6,140,1578296,1,9,Storm Disabling Pin (140)
+Jewels,Balance,6,140,1578302,1,9,Storm Punishing Pin (140)
+Jewels,Balance,6,170,1626041,1,12,Death Disabling Pin (170)
+Jewels,Balance,6,170,1626047,1,12,Death Punishing Pin (170)
+Jewels,Balance,6,170,1626042,1,12,Fire Disabling Pin (170)
+Jewels,Balance,6,170,1626048,1,12,Fire Punishing Pin (170)
+Jewels,Balance,6,170,1626043,1,12,Ice Disabling Pin (170)
+Jewels,Balance,6,170,1626049,1,12,Ice Punishing Pin (170)
+Jewels,Balance,6,170,1626044,1,12,Life Disabling Pin (170)
+Jewels,Balance,6,170,1626050,1,12,Life Punishing Pin (170)
+Jewels,Balance,6,170,1626045,1,12,Myth Disabling Pin (170)
+Jewels,Balance,6,170,1626051,1,12,Myth Punishing Pin (170)
+Jewels,Balance,6,170,1626046,1,12,Storm Disabling Pin (170)
+Jewels,Balance,6,170,1626052,1,12,Storm Punishing Pin (170)
+Jewels,Balance,6,190,1759633,1,14,Death Disabling Pin (190)
+Jewels,Balance,6,190,1759639,1,14,Death Punishing Pin (190)
+Jewels,Balance,6,190,1759634,1,14,Fire Disabling Pin (190)
+Jewels,Balance,6,190,1759640,1,14,Fire Punishing Pin (190)
+Jewels,Balance,6,190,1759635,1,14,Ice Disabling Pin (190)
+Jewels,Balance,6,190,1759641,1,14,Ice Punishing Pin (190)
+Jewels,Balance,6,190,1759636,1,14,Life Disabling Pin (190)
+Jewels,Balance,6,190,1759642,1,14,Life Punishing Pin (190)
+Jewels,Balance,6,190,1759637,1,14,Myth Disabling Pin (190)
+Jewels,Balance,6,190,1759643,1,14,Myth Punishing Pin (190)
+Jewels,Balance,6,190,1759638,1,14,Storm Disabling Pin (190)
+Jewels,Balance,7,50,1648639,1,5,Balance Mending Pin (50)
+Jewels,Balance,7,50,1648643,1,5,Death Resist Pin (50)
+Jewels,Balance,7,50,1648644,1,5,Fire Resist Pin (50)
+Jewels,Balance,7,50,1648645,1,5,Ice Resist Pin (50)
+Jewels,Balance,7,50,1648646,1,5,Life Resist Pin (50)
+Jewels,Balance,7,50,1648647,1,5,Myth Resist Pin (50)
+Jewels,Balance,7,50,1648648,1,5,Storm Resist Pin (50)
+Jewels,Balance,7,100,1692426,1,7,Balance Mending Pin (100)
+Jewels,Balance,7,100,1648458,1,7,Death Resist Pin (100)
+Jewels,Balance,7,100,1648459,1,7,Fire Resist Pin (100)
+Jewels,Balance,7,100,1648460,1,7,Ice Resist Pin (100)
+Jewels,Balance,7,100,1648461,1,7,Life Resist Pin (100)
+Jewels,Balance,7,100,1648462,1,7,Myth Resist Pin (100)
+Jewels,Balance,7,100,1648463,1,7,Storm Resist Pin (100)
+Jewels,Balance,7,140,1587010,1,9,Balance Mending Pin (140)
+Jewels,Balance,7,140,1587414,1,9,Fire Resist Pin (140)
+Jewels,Balance,7,140,1587342,1,9,Ice Resist Pin (140)
+Jewels,Balance,7,140,1587415,1,9,Life Resist Pin (140)
+Jewels,Balance,7,140,1587416,1,9,Myth Resist Pin (140)
+Jewels,Balance,7,170,1713127,1,12,Balance Mending Pin (170)
+Jewels,Balance,7,180,1705871,1,12,Balance Mending Pin (180)
+Jewels,Balance,7,190,1759762,1,14,Balance Mending Pin (190)
+Jewels,Balance,8,30,1669353,1,3,Balance Accurate Pin (30)
+Jewels,Balance,8,60,1689757,1,5,Balance Accurate Pin (60)
+Jewels,Balance,8,100,1587352,1,7,Balance Accurate Pin (100)
+Jewels,Balance,8,140,1578417,1,9,Balance Conversion Pin (140)
+Jewels,Balance,8,150,1578584,1,9,Balance Conversion Pin (150)
+Jewels,Balance,8,160,1587394,1,9,Balance Conversion Pin (160)
+Jewels,Balance,8,170,1626034,1,12,Balance Conversion Pin (170)
+Jewels,Balance,8,180,1705864,1,12,Balance Conversion Pin (180)
+Jewels,Balance,8,190,1759755,1,14,Balance Conversion Pin (190)
+Jewels,Death,1,15,1352702,1,1,Cracked Damage Onyx +6
+Jewels,Death,1,35,1352706,1,2,Flawed Damage Onyx +10
+Jewels,Death,1,55,1352710,1,3,Dull Damage Onyx +14
+Jewels,Death,1,55,1352797,1,3,Dull Piercing Onyx +2%
+Jewels,Death,1,65,1352798,1,3,Plain Piercing Onyx +3%
+Jewels,Death,1,75,1352714,1,4,Opaque Damage Onyx +18
+Jewels,Death,1,75,1352799,1,4,Opaque Piercing Onyx +4%
+Jewels,Death,1,85,1352800,1,4,Clear Piercing Onyx +5%
+Jewels,Death,1,95,1352718,1,5,Polished Damage Onyx +22
+Jewels,Death,1,95,1352801,1,5,Polished Piercing Onyx +6%
+Jewels,Death,1,125,1462435,1,6,Sparkling Damage Onyx +28
+Jewels,Death,1,155,1578845,1,8,Flawless Damage Onyx +34
+Jewels,Death,1,155,1578831,1,8,Flawless Critical Onyx +24
+Jewels,Death,1,170,1626558,1,10,Unearthly Damage Onyx +11%
+Jewels,Death,1,170,1626509,1,10,Unearthly Critical Onyx +46
+Jewels,Death,1,180,1705654,1,11,Bright Critical Onyx +52
+Jewels,Death,1,190,1759839,1,12,Glossy Damage Onyx +12%
+Jewels,Death,1,190,1759791,1,12,Glossy Critical Onyx +59
+Jewels,Death,2,15,1358571,1,1,Cracked Defense Opal +6
+Jewels,Death,2,35,1358575,1,2,Flawed Defense Opal +10
+Jewels,Death,2,35,1352935,1,2,Flawed Resilient Opal +2%
+Jewels,Death,2,55,1358579,1,3,Dull Defense Opal +14
+Jewels,Death,2,55,1352936,1,3,Dull Resilient Opal +3%
+Jewels,Death,2,75,1358583,1,4,Opaque Defense Opal +18
+Jewels,Death,2,75,1352937,1,4,Opaque Resilient Opal +4%
+Jewels,Death,2,95,1358587,1,5,Polished Defense Opal +22
+Jewels,Death,2,95,1352938,1,5,Polished Resilient Opal +5%
+Jewels,Death,2,95,1357020,1,5,Polished Blocking Onyx +12
+Jewels,Death,2,115,1405697,1,6,Shiny Defense Opal +26
+Jewels,Death,2,125,1462470,1,6,Sparkling Blocking Onyx +18
+Jewels,Death,2,135,1514543,1,7,Dazzling Defense Opal +30
+Jewels,Death,2,155,1578857,1,8,Flawless Defense Opal +34
+Jewels,Death,2,155,1578876,1,8,Flawless Blocking Onyx +24
+Jewels,Death,2,170,1626180,1,10,Unearthly Health Onyx +650
+Jewels,Death,2,180,1714877,1,11,Bright Health Onyx +700
+Jewels,Death,2,190,1759876,1,12,Glossy Health Onyx +740
+Jewels,Death,3,15,1357147,1,1,Cracked Accurate Onyx +2%
+Jewels,Death,3,25,1357126,1,2,Chipped PIP Opal +2%
+Jewels,Death,3,35,1357102,1,2,Flawed Accurate Onyx +4%
+Jewels,Death,3,45,1357128,1,2,Blemished PIP Opal +4%
+Jewels,Death,3,55,1357104,1,3,Dull Accurate Onyx +6%
+Jewels,Death,3,65,1357130,1,3,Plain PIP Opal +6%
+Jewels,Death,3,75,1357106,1,4,Opaque Accurate Onyx +8%
+Jewels,Death,3,85,1357132,1,4,Clear PIP Opal +8%
+Jewels,Death,3,95,1357108,1,5,Polished Accurate Onyx +10%
+Jewels,Death,3,105,1357134,1,5,Lustrous PIP Opal +10%
+Jewels,Death,3,125,1462487,1,6,Sparkling Accurate Onyx +13%
+Jewels,Death,3,155,1578814,1,8,Flawless Accurate Onyx +16%
+Jewels,Death,3,170,1626157,1,10,Unearthly Conversion Onyx +62
+Jewels,Death,3,170,1626163,1,10,Unearthly Archmastery Opal +45
+Jewels,Death,3,170,1626164,1,10,Unearthly Shadow Hematite +10
+Jewels,Death,3,180,1705644,1,11,Bright Conversion Onyx +67
+Jewels,Death,3,180,1705647,1,11,Bright Archmastery Opal +48
+Jewels,Death,3,180,1789202,1,11,Bright Shadow Hematite +11
+Jewels,Death,3,190,1759776,1,12,Glossy Conversion Onyx +72
+Jewels,Death,3,190,1759782,1,12,Glossy Archmastery Opal +51
+Jewels,Death,3,190,1789201,1,12,Glossy Shadow Hematite +12
+Jewels,Death,4,15,1352341,1,1,Cracked Health Opal +15
+Jewels,Death,4,15,1352477,1,3,Cracked Energy Opal +5
+Jewels,Death,4,35,1352361,1,2,Flawed Health Opal +35
+Jewels,Death,4,35,1352444,1,2,Flawed Mana Opal +16
+Jewels,Death,4,55,1352381,1,3,Dull Health Opal +55
+Jewels,Death,4,75,1352401,1,4,Opaque Health Opal +75
+Jewels,Death,4,75,1352460,1,4,Opaque Mana Opal +32
+Jewels,Death,4,95,1352421,1,5,Polished Health Opal +95
+Jewels,Death,4,115,1405785,1,6,Shiny Health Opal +115
+Jewels,Death,4,115,1407049,1,6,Shiny Mana Opal +48
+Jewels,Death,4,135,1514570,1,7,Dazzling Health Opal +135
+Jewels,Death,4,155,1578808,1,8,Flawless Health Opal +155
+Jewels,Death,4,155,1578812,1,8,Flawless Mana Opal +64
+Jewels,Death,4,170,1654187,1,10,Death Blade Onyx
+Jewels,Death,4,170,1654199,1,10,Potent Trap Opal
+Jewels,Death,4,170,1654198,1,10,Sharpened Blade Opal
+Jewels,Death,4,190,1759769,1,12,Ravenous Swarm Onyx
+Jewels,Death,5,15,1360580,1,8,Death-Dealer Onyx
+Jewels,Death,5,15,1360508,1,6,Death-Giver Onyx
+Jewels,Death,5,15,1360622,1,8,Spell-Proof Opal
+Jewels,Death,5,15,1360544,1,6,Spell-Defying Opal
+Jewels,Death,5,15,1360600,1,8,Mighty Opal
+Jewels,Death,5,15,1360599,1,6,Powerful Opal
+Jewels,Death,5,15,1360601,1,6,Thinkin' Cap Opal
+Jewels,Death,5,15,1360609,1,6,Cautious Opal
+Jewels,Death,5,15,1360608,1,6,Vigorous Opal
+Jewels,Death,5,15,1360607,1,6,Best of Show Opal
+Jewels,Death,5,15,1360826,1,6,Pip o'Plenty Opal
+Jewels,Death,5,15,1360623,1,6,Stun Recalcitrant Opal
+Jewels,Death,5,15,1360588,1,6,Medic Opal
+Jewels,Death,5,15,1360587,1,6,Lively Opal
+Jewels,Death,5,50,1360611,1,8,Armor Breaker Opal
+Jewels,Death,5,50,1360613,1,6,Critical Striker Opal
+Jewels,Death,5,50,1360612,1,6,Defender Opal
+Jewels,Death,6,50,1648524,1,5,Balance Disabling Pin (50)
+Jewels,Death,6,50,1648530,1,5,Balance Punishing Pin (50)
+Jewels,Death,6,50,1648525,1,5,Fire Disabling Pin (50)
+Jewels,Death,6,50,1648531,1,5,Fire Punishing Pin (50)
+Jewels,Death,6,50,1648526,1,5,Ice Disabling Pin (50)
+Jewels,Death,6,50,1648532,1,5,Ice Punishing Pin (50)
+Jewels,Death,6,50,1648527,1,5,Life Disabling Pin (50)
+Jewels,Death,6,50,1648533,1,5,Life Punishing Pin (50)
+Jewels,Death,6,50,1648528,1,5,Myth Disabling Pin (50)
+Jewels,Death,6,50,1648534,1,5,Myth Punishing Pin (50)
+Jewels,Death,6,50,1648529,1,5,Storm Disabling Pin (50)
+Jewels,Death,6,50,1648535,1,5,Storm Punishing Pin (50)
+Jewels,Death,6,100,1648347,1,7,Balance Disabling Pin (100)
+Jewels,Death,6,100,1713144,1,7,Balance Punishing Pin (100)
+Jewels,Death,6,100,1648348,1,7,Fire Disabling Pin (100)
+Jewels,Death,6,100,1713145,1,7,Fire Punishing Pin (100)
+Jewels,Death,6,100,1648349,1,7,Ice Disabling Pin (100)
+Jewels,Death,6,100,1713146,1,7,Ice Punishing Pin (100)
+Jewels,Death,6,100,1648350,1,7,Life Disabling Pin (100)
+Jewels,Death,6,100,1713147,1,7,Life Punishing Pin (100)
+Jewels,Death,6,100,1648351,1,7,Myth Disabling Pin (100)
+Jewels,Death,6,100,1713148,1,7,Myth Punishing Pin (100)
+Jewels,Death,6,100,1648352,1,7,Storm Disabling Pin (100)
+Jewels,Death,6,100,1713149,1,7,Storm Punishing Pin (100)
+Jewels,Death,6,140,1578309,1,9,Balance Disabling Pin (140)
+Jewels,Death,6,140,1578315,1,9,Balance Punishing Pin (140)
+Jewels,Death,6,140,1578310,1,9,Fire Disabling Pin (140)
+Jewels,Death,6,140,1578316,1,9,Fire Punishing Pin (140)
+Jewels,Death,6,140,1578311,1,9,Ice Disabling Pin (140)
+Jewels,Death,6,140,1578317,1,9,Ice Punishing Pin (140)
+Jewels,Death,6,140,1578312,1,9,Life Disabling Pin (140)
+Jewels,Death,6,140,1578318,1,9,Life Punishing Pin (140)
+Jewels,Death,6,140,1578313,1,9,Myth Disabling Pin (140)
+Jewels,Death,6,140,1578319,1,9,Myth Punishing Pin (140)
+Jewels,Death,6,140,1578314,1,9,Storm Disabling Pin (140)
+Jewels,Death,6,140,1578320,1,9,Storm Punishing Pin (140)
+Jewels,Death,6,170,1626059,1,12,Balance Disabling Pin (170)
+Jewels,Death,6,170,1626065,1,12,Balance Punishing Pin (170)
+Jewels,Death,6,170,1626060,1,12,Fire Disabling Pin (170)
+Jewels,Death,6,170,1626066,1,12,Fire Punishing Pin (170)
+Jewels,Death,6,170,1626061,1,12,Ice Disabling Pin (170)
+Jewels,Death,6,170,1626067,1,12,Ice Punishing Pin (170)
+Jewels,Death,6,170,1626062,1,12,Life Disabling Pin (170)
+Jewels,Death,6,170,1626068,1,12,Life Punishing Pin (170)
+Jewels,Death,6,170,1626063,1,12,Myth Disabling Pin (170)
+Jewels,Death,6,170,1626069,1,12,Myth Punishing Pin (170)
+Jewels,Death,6,170,1626064,1,12,Storm Disabling Pin (170)
+Jewels,Death,6,170,1626070,1,12,Storm Punishing Pin (170)
+Jewels,Death,6,190,1759650,1,14,Balance Disabling Pin (190)
+Jewels,Death,6,190,1759651,1,14,Fire Disabling Pin (190)
+Jewels,Death,6,190,1759652,1,14,Ice Disabling Pin (190)
+Jewels,Death,6,190,1759653,1,14,Life Disabling Pin (190)
+Jewels,Death,6,190,1759654,1,14,Myth Disabling Pin (190)
+Jewels,Death,6,190,1759655,1,14,Storm Disabling Pin (190)
+Jewels,Death,7,50,1648649,1,5,Balance Resist Pin (50)
+Jewels,Death,7,50,1713167,1,5,Death Mending Pin (50)
+Jewels,Death,7,50,1648650,1,5,Life Resist Pin (50)
+Jewels,Death,7,50,1648651,1,5,Storm Resist Pin (50)
+Jewels,Death,7,100,1648470,1,7,Balance Resist Pin (100)
+Jewels,Death,7,100,1713150,1,7,Death Mending Pin (100)
+Jewels,Death,7,100,1648471,1,7,Life Resist Pin (100)
+Jewels,Death,7,100,1648472,1,7,Storm Resist Pin (100)
+Jewels,Death,7,140,1587343,1,9,Balance Resist Pin (140)
+Jewels,Death,7,140,1713141,1,9,Death Mending Pin (140)
+Jewels,Death,7,140,1587417,1,9,Life Resist Pin (140)
+Jewels,Death,7,170,1713128,1,12,Death Mending Pin (170)
+Jewels,Death,7,180,1714202,1,12,Death Mending Pin (180)
+Jewels,Death,7,190,1759763,1,14,Death Mending Pin (190)
+Jewels,Death,8,30,1648632,1,3,Death Accurate Pin (30)
+Jewels,Death,8,60,1689758,1,5,Death Accurate Pin (60)
+Jewels,Death,8,100,1587353,1,7,Death Accurate Pin (100)
+Jewels,Death,8,140,1578418,1,9,Death Conversion Pin (140)
+Jewels,Death,8,150,1578585,1,9,Death Conversion Pin (150)
+Jewels,Death,8,160,1587395,1,9,Death Conversion Pin (160)
+Jewels,Death,8,170,1626035,1,12,Death Conversion Pin (170)
+Jewels,Death,8,180,1705865,1,12,Death Conversion Pin (180)
+Jewels,Death,8,190,1759756,1,14,Death Conversion Pin (190)
+Jewels,Fire,1,15,1352582,1,1,Cracked Damage Ruby +6
+Jewels,Fire,1,35,1352586,1,2,Flawed Damage Ruby +10
+Jewels,Fire,1,55,1352590,1,3,Dull Damage Ruby +14
+Jewels,Fire,1,55,1352762,1,3,Dull Piercing Ruby +2%
+Jewels,Fire,1,65,1352763,1,3,Plain Piercing Ruby +3%
+Jewels,Fire,1,75,1352594,1,4,Opaque Damage Ruby +18
+Jewels,Fire,1,75,1352764,1,4,Opaque Piercing Ruby +4%
+Jewels,Fire,1,85,1352765,1,4,Clear Piercing Ruby +5%
+Jewels,Fire,1,95,1352598,1,5,Polished Damage Ruby +22
+Jewels,Fire,1,95,1352766,1,5,Polished Piercing Ruby +6%
+Jewels,Fire,1,125,1462430,1,6,Sparkling Damage Ruby +28
+Jewels,Fire,1,155,1578847,1,8,Flawless Damage Ruby +34
+Jewels,Fire,1,155,1578833,1,8,Flawless Critical Ruby +24
+Jewels,Fire,1,170,1626566,1,10,Unearthly Damage Ruby +10%
+Jewels,Fire,1,170,1626517,1,10,Unearthly Critical Ruby +50
+Jewels,Fire,1,180,1714801,1,11,Bright Damage Ruby +11%
+Jewels,Fire,1,180,1705660,1,11,Bright Critical Ruby +57
+Jewels,Fire,1,190,1759847,1,12,Glossy Damage Ruby +12%
+Jewels,Fire,1,190,1759799,1,12,Glossy Critical Ruby +65
+Jewels,Fire,2,15,1358571,1,1,Cracked Defense Opal +6
+Jewels,Fire,2,35,1358575,1,2,Flawed Defense Opal +10
+Jewels,Fire,2,35,1352935,1,2,Flawed Resilient Opal +2%
+Jewels,Fire,2,55,1358579,1,3,Dull Defense Opal +14
+Jewels,Fire,2,55,1352936,1,3,Dull Resilient Opal +3%
+Jewels,Fire,2,75,1358583,1,4,Opaque Defense Opal +18
+Jewels,Fire,2,75,1352937,1,4,Opaque Resilient Opal +4%
+Jewels,Fire,2,95,1358587,1,5,Polished Defense Opal +22
+Jewels,Fire,2,95,1352938,1,5,Polished Resilient Opal +5%
+Jewels,Fire,2,95,1352955,1,5,Polished Blocking Ruby +12
+Jewels,Fire,2,115,1405697,1,6,Shiny Defense Opal +26
+Jewels,Fire,2,125,1462465,1,6,Sparkling Blocking Ruby +18
+Jewels,Fire,2,135,1514543,1,7,Dazzling Defense Opal +30
+Jewels,Fire,2,155,1578857,1,8,Flawless Defense Opal +34
+Jewels,Fire,2,155,1578878,1,8,Flawless Blocking Ruby +24
+Jewels,Fire,2,170,1626181,1,10,Unearthly Health Ruby +595
+Jewels,Fire,2,180,1705715,1,11,Bright Health Ruby +625
+Jewels,Fire,2,190,1759877,1,12,Glossy Health Ruby +645
+Jewels,Fire,3,15,1357137,1,1,Cracked Accurate Ruby +2%
+Jewels,Fire,3,25,1357126,1,2,Chipped PIP Opal +2%
+Jewels,Fire,3,35,1357057,1,2,Flawed Accurate Ruby +4%
+Jewels,Fire,3,45,1357128,1,2,Blemished PIP Opal +4%
+Jewels,Fire,3,55,1357059,1,3,Dull Accurate Ruby +6%
+Jewels,Fire,3,65,1357130,1,3,Plain PIP Opal +6%
+Jewels,Fire,3,75,1357061,1,4,Opaque Accurate Ruby +8%
+Jewels,Fire,3,85,1357132,1,4,Clear PIP Opal +8%
+Jewels,Fire,3,95,1357063,1,5,Polished Accurate Ruby +10%
+Jewels,Fire,3,105,1357134,1,5,Lustrous PIP Opal +10%
+Jewels,Fire,3,125,1462482,1,6,Sparkling Accurate Ruby +13%
+Jewels,Fire,3,155,1578815,1,8,Flawless Accurate Ruby +16%
+Jewels,Fire,3,170,1626158,1,10,Unearthly Conversion Ruby +60
+Jewels,Fire,3,170,1626163,1,10,Unearthly Archmastery Opal +45
+Jewels,Fire,3,170,1626164,1,10,Unearthly Shadow Hematite +10
+Jewels,Fire,3,180,1705645,1,11,Bright Conversion Ruby +65
+Jewels,Fire,3,180,1705647,1,11,Bright Archmastery Opal +48
+Jewels,Fire,3,180,1789202,1,11,Bright Shadow Hematite +11
+Jewels,Fire,3,190,1759777,1,12,Glossy Conversion Ruby +70
+Jewels,Fire,3,190,1759782,1,12,Glossy Archmastery Opal +51
+Jewels,Fire,3,190,1789201,1,12,Glossy Shadow Hematite +12
+Jewels,Fire,4,15,1352341,1,1,Cracked Health Opal +15
+Jewels,Fire,4,15,1352477,1,3,Cracked Energy Opal +5
+Jewels,Fire,4,35,1352361,1,2,Flawed Health Opal +35
+Jewels,Fire,4,35,1352444,1,2,Flawed Mana Opal +16
+Jewels,Fire,4,55,1352381,1,3,Dull Health Opal +55
+Jewels,Fire,4,75,1352401,1,4,Opaque Health Opal +75
+Jewels,Fire,4,75,1352460,1,4,Opaque Mana Opal +32
+Jewels,Fire,4,95,1352421,1,5,Polished Health Opal +95
+Jewels,Fire,4,115,1405785,1,6,Shiny Health Opal +115
+Jewels,Fire,4,115,1407049,1,6,Shiny Mana Opal +48
+Jewels,Fire,4,135,1514570,1,7,Dazzling Health Opal +135
+Jewels,Fire,4,155,1578808,1,8,Flawless Health Opal +155
+Jewels,Fire,4,155,1578812,1,8,Flawless Mana Opal +64
+Jewels,Fire,4,170,1654188,1,10,Fire Blade Ruby
+Jewels,Fire,4,170,1654199,1,10,Potent Trap Opal
+Jewels,Fire,4,170,1654198,1,10,Sharpened Blade Opal
+Jewels,Fire,4,190,1759770,1,12,Flamelash Squid Ruby
+Jewels,Fire,5,15,1360581,1,8,Fire-Dealer Ruby
+Jewels,Fire,5,15,1360509,1,6,Fire-Giver Ruby
+Jewels,Fire,5,15,1360622,1,8,Spell-Proof Opal
+Jewels,Fire,5,15,1360544,1,6,Spell-Defying Opal
+Jewels,Fire,5,15,1360600,1,8,Mighty Opal
+Jewels,Fire,5,15,1360599,1,6,Powerful Opal
+Jewels,Fire,5,15,1360601,1,6,Thinkin' Cap Opal
+Jewels,Fire,5,15,1360609,1,6,Cautious Opal
+Jewels,Fire,5,15,1360608,1,6,Vigorous Opal
+Jewels,Fire,5,15,1360607,1,6,Best of Show Opal
+Jewels,Fire,5,15,1360826,1,6,Pip o'Plenty Opal
+Jewels,Fire,5,15,1360623,1,6,Stun Recalcitrant Opal
+Jewels,Fire,5,15,1360588,1,6,Medic Opal
+Jewels,Fire,5,15,1360587,1,6,Lively Opal
+Jewels,Fire,5,50,1360611,1,8,Armor Breaker Opal
+Jewels,Fire,5,50,1360613,1,6,Critical Striker Opal
+Jewels,Fire,5,50,1360612,1,6,Defender Opal
+Jewels,Fire,6,50,1648542,1,5,Balance Disabling Pin (50)
+Jewels,Fire,6,50,1648548,1,5,Balance Punishing Pin (50)
+Jewels,Fire,6,50,1648543,1,5,Death Disabling Pin (50)
+Jewels,Fire,6,50,1648549,1,5,Death Punishing Pin (50)
+Jewels,Fire,6,50,1648544,1,5,Ice Disabling Pin (50)
+Jewels,Fire,6,50,1648550,1,5,Ice Punishing Pin (50)
+Jewels,Fire,6,50,1648545,1,5,Life Disabling Pin (50)
+Jewels,Fire,6,50,1648551,1,5,Life Punishing Pin (50)
+Jewels,Fire,6,50,1648546,1,5,Myth Disabling Pin (50)
+Jewels,Fire,6,50,1648552,1,5,Myth Punishing Pin (50)
+Jewels,Fire,6,50,1648547,1,5,Storm Disabling Pin (50)
+Jewels,Fire,6,50,1648553,1,5,Storm Punishing Pin (50)
+Jewels,Fire,6,100,1648365,1,7,Balance Disabling Pin (100)
+Jewels,Fire,6,100,1648371,1,7,Balance Punishing Pin (100)
+Jewels,Fire,6,100,1648366,1,7,Death Disabling Pin (100)
+Jewels,Fire,6,100,1648372,1,7,Death Punishing Pin (100)
+Jewels,Fire,6,100,1648367,1,7,Ice Disabling Pin (100)
+Jewels,Fire,6,100,1648373,1,7,Ice Punishing Pin (100)
+Jewels,Fire,6,100,1648368,1,7,Life Disabling Pin (100)
+Jewels,Fire,6,100,1648374,1,7,Life Punishing Pin (100)
+Jewels,Fire,6,100,1648369,1,7,Myth Disabling Pin (100)
+Jewels,Fire,6,100,1648375,1,7,Myth Punishing Pin (100)
+Jewels,Fire,6,100,1648370,1,7,Storm Disabling Pin (100)
+Jewels,Fire,6,100,1648376,1,7,Storm Punishing Pin (100)
+Jewels,Fire,6,140,1578327,1,9,Balance Disabling Pin (140)
+Jewels,Fire,6,140,1578333,1,9,Balance Punishing Pin (140)
+Jewels,Fire,6,140,1578328,1,9,Death Disabling Pin (140)
+Jewels,Fire,6,140,1578334,1,9,Death Punishing Pin (140)
+Jewels,Fire,6,140,1578329,1,9,Ice Disabling Pin (140)
+Jewels,Fire,6,140,1578335,1,9,Ice Punishing Pin (140)
+Jewels,Fire,6,140,1578330,1,9,Life Disabling Pin (140)
+Jewels,Fire,6,140,1578336,1,9,Life Punishing Pin (140)
+Jewels,Fire,6,140,1578331,1,9,Myth Disabling Pin (140)
+Jewels,Fire,6,140,1578337,1,9,Myth Punishing Pin (140)
+Jewels,Fire,6,140,1578332,1,9,Storm Disabling Pin (140)
+Jewels,Fire,6,140,1578338,1,9,Storm Punishing Pin (140)
+Jewels,Fire,6,170,1626077,1,12,Balance Disabling Pin (170)
+Jewels,Fire,6,170,1626083,1,12,Balance Punishing Pin (170)
+Jewels,Fire,6,170,1626078,1,12,Death Disabling Pin (170)
+Jewels,Fire,6,170,1626084,1,12,Death Punishing Pin (170)
+Jewels,Fire,6,170,1626079,1,12,Ice Disabling Pin (170)
+Jewels,Fire,6,170,1626085,1,12,Ice Punishing Pin (170)
+Jewels,Fire,6,170,1626080,1,12,Life Disabling Pin (170)
+Jewels,Fire,6,170,1626086,1,12,Life Punishing Pin (170)
+Jewels,Fire,6,170,1626081,1,12,Myth Disabling Pin (170)
+Jewels,Fire,6,170,1626087,1,12,Myth Punishing Pin (170)
+Jewels,Fire,6,170,1626082,1,12,Storm Disabling Pin (170)
+Jewels,Fire,6,170,1626088,1,12,Storm Punishing Pin (170)
+Jewels,Fire,6,190,1759662,1,14,Balance Disabling Pin (190)
+Jewels,Fire,6,190,1759668,1,14,Balance Punishing Pin (190)
+Jewels,Fire,6,190,1759663,1,14,Death Disabling Pin (190)
+Jewels,Fire,6,190,1759669,1,14,Death Punishing Pin (190)
+Jewels,Fire,6,190,1759664,1,14,Ice Disabling Pin (190)
+Jewels,Fire,6,190,1759670,1,14,Ice Punishing Pin (190)
+Jewels,Fire,6,190,1759665,1,14,Life Disabling Pin (190)
+Jewels,Fire,6,190,1759671,1,14,Life Punishing Pin (190)
+Jewels,Fire,6,190,1759666,1,14,Myth Disabling Pin (190)
+Jewels,Fire,6,190,1759672,1,14,Myth Punishing Pin (190)
+Jewels,Fire,6,190,1759667,1,14,Storm Disabling Pin (190)
+Jewels,Fire,6,190,1759673,1,14,Storm Punishing Pin (190)
+Jewels,Fire,7,50,1648652,1,5,Balance Resist Pin (50)
+Jewels,Fire,7,50,1648640,1,5,Fire Mending Pin (50)
+Jewels,Fire,7,50,1648653,1,5,Ice Resist Pin (50)
+Jewels,Fire,7,50,1648654,1,5,Myth Resist Pin (50)
+Jewels,Fire,7,100,1648476,1,7,Balance Resist Pin (100)
+Jewels,Fire,7,100,1648455,1,7,Fire Mending Pin (100)
+Jewels,Fire,7,100,1648477,1,7,Ice Resist Pin (100)
+Jewels,Fire,7,100,1648478,1,7,Myth Resist Pin (100)
+Jewels,Fire,7,140,1587344,1,9,Balance Resist Pin (140)
+Jewels,Fire,7,140,1587011,1,9,Fire Mending Pin (140)
+Jewels,Fire,7,140,1587345,1,9,Ice Resist Pin (140)
+Jewels,Fire,7,140,1587418,1,9,Myth Resist Pin (140)
+Jewels,Fire,7,170,1713129,1,12,Fire Mending Pin (170)
+Jewels,Fire,7,180,1705872,1,12,Fire Mending Pin (180)
+Jewels,Fire,7,190,1759764,1,14,Fire Mending Pin (190)
+Jewels,Fire,8,30,1648633,1,3,Fire Accurate Pin (30)
+Jewels,Fire,8,50,1648634,1,5,Fire Accurate Pin (50)
+Jewels,Fire,8,100,1587354,1,7,Fire Accurate Pin (100)
+Jewels,Fire,8,140,1578419,1,9,Fire Conversion Pin (140)
+Jewels,Fire,8,150,1578586,1,9,Fire Conversion Pin (150)
+Jewels,Fire,8,160,1587396,1,9,Fire Conversion Pin (160)
+Jewels,Fire,8,170,1626036,1,12,Fire Conversion Pin (170)
+Jewels,Fire,8,180,1705866,1,12,Fire Conversion Pin (180)
+Jewels,Fire,8,190,1759752,1,14,Fire Accurate Pin (190)
+Jewels,Fire,8,190,1759757,1,14,Fire Conversion Pin (190)
+Jewels,Ice,1,15,1352606,1,1,Cracked Damage Sapphire +6
+Jewels,Ice,1,35,1352610,1,2,Flawed Damage Sapphire +10
+Jewels,Ice,1,55,1352614,1,3,Dull Damage Sapphire +14
+Jewels,Ice,1,55,1352769,1,3,Dull Piercing Sapphire +2%
+Jewels,Ice,1,65,1352770,1,3,Plain Piercing Sapphire +3%
+Jewels,Ice,1,75,1352618,1,4,Opaque Damage Sapphire +18
+Jewels,Ice,1,75,1352771,1,4,Opaque Piercing Sapphire +4%
+Jewels,Ice,1,85,1352772,1,4,Clear Piercing Sapphire +5%
+Jewels,Ice,1,95,1352622,1,5,Polished Damage Sapphire +22
+Jewels,Ice,1,95,1352773,1,5,Polished Piercing Sapphire +6%
+Jewels,Ice,1,125,1462431,1,6,Sparkling Damage Sapphire +28
+Jewels,Ice,1,155,1578849,1,8,Flawless Damage Sapphire +34
+Jewels,Ice,1,155,1578835,1,8,Flawless Critical Sapphire +24
+Jewels,Ice,1,170,1626574,1,10,Unearthly Damage Sapphire +9%
+Jewels,Ice,1,170,1626525,1,10,Unearthly Critical Sapphire +42
+Jewels,Ice,1,180,1714806,1,11,Bright Damage Sapphire +10%
+Jewels,Ice,1,180,1705736,1,11,Bright Critical Sapphire +44
+Jewels,Ice,1,190,1759852,1,12,Glossy Damage Sapphire +11%
+Jewels,Ice,1,190,1759807,1,12,Glossy Critical Sapphire +46
+Jewels,Ice,2,15,1358571,1,1,Cracked Defense Opal +6
+Jewels,Ice,2,35,1358575,1,2,Flawed Defense Opal +10
+Jewels,Ice,2,35,1352935,1,2,Flawed Resilient Opal +2%
+Jewels,Ice,2,55,1358579,1,3,Dull Defense Opal +14
+Jewels,Ice,2,55,1352936,1,3,Dull Resilient Opal +3%
+Jewels,Ice,2,75,1358583,1,4,Opaque Defense Opal +18
+Jewels,Ice,2,75,1352937,1,4,Opaque Resilient Opal +4%
+Jewels,Ice,2,95,1358587,1,5,Polished Defense Opal +22
+Jewels,Ice,2,95,1352938,1,5,Polished Resilient Opal +5%
+Jewels,Ice,2,95,1352968,1,5,Polished Blocking Sapphire +12
+Jewels,Ice,2,115,1405697,1,6,Shiny Defense Opal +26
+Jewels,Ice,2,125,1462466,1,6,Sparkling Blocking Sapphire +18
+Jewels,Ice,2,135,1514543,1,7,Dazzling Defense Opal +30
+Jewels,Ice,2,155,1578857,1,8,Flawless Defense Opal +34
+Jewels,Ice,2,155,1578880,1,8,Flawless Blocking Sapphire +24
+Jewels,Ice,2,170,1626182,1,10,Unearthly Health Sapphire +735
+Jewels,Ice,2,180,1714878,1,11,Bright Health Sapphire +795
+Jewels,Ice,2,190,1759878,1,12,Glossy Health Sapphire +845
+Jewels,Ice,3,15,1357139,1,1,Cracked Accurate Sapphire +2%
+Jewels,Ice,3,25,1357126,1,2,Chipped PIP Opal +2%
+Jewels,Ice,3,35,1357066,1,2,Flawed Accurate Sapphire +4%
+Jewels,Ice,3,45,1357128,1,2,Blemished PIP Opal +4%
+Jewels,Ice,3,55,1357068,1,3,Dull Accurate Sapphire +6%
+Jewels,Ice,3,65,1357130,1,3,Plain PIP Opal +6%
+Jewels,Ice,3,75,1357070,1,4,Opaque Accurate Sapphire +8%
+Jewels,Ice,3,85,1357132,1,4,Clear PIP Opal +8%
+Jewels,Ice,3,95,1357072,1,5,Polished Accurate Sapphire +10%
+Jewels,Ice,3,105,1357134,1,5,Lustrous PIP Opal +10%
+Jewels,Ice,3,125,1462483,1,6,Sparkling Accurate Sapphire +13%
+Jewels,Ice,3,155,1578816,1,8,Flawless Accurate Sapphire +16%
+Jewels,Ice,3,170,1626159,1,10,Unearthly Conversion Sapphire +61
+Jewels,Ice,3,170,1626163,1,10,Unearthly Archmastery Opal +45
+Jewels,Ice,3,170,1626164,1,10,Unearthly Shadow Hematite +10
+Jewels,Ice,3,180,1705728,1,11,Bright Conversion Sapphire +66
+Jewels,Ice,3,180,1705647,1,11,Bright Archmastery Opal +48
+Jewels,Ice,3,180,1789202,1,11,Bright Shadow Hematite +11
+Jewels,Ice,3,190,1759778,1,12,Glossy Conversion Sapphire +71
+Jewels,Ice,3,190,1759782,1,12,Glossy Archmastery Opal +51
+Jewels,Ice,3,190,1789201,1,12,Glossy Shadow Hematite +12
+Jewels,Ice,4,15,1352341,1,1,Cracked Health Opal +15
+Jewels,Ice,4,15,1352477,1,3,Cracked Energy Opal +5
+Jewels,Ice,4,35,1352361,1,2,Flawed Health Opal +35
+Jewels,Ice,4,35,1352444,1,2,Flawed Mana Opal +16
+Jewels,Ice,4,55,1352381,1,3,Dull Health Opal +55
+Jewels,Ice,4,75,1352401,1,4,Opaque Health Opal +75
+Jewels,Ice,4,75,1352460,1,4,Opaque Mana Opal +32
+Jewels,Ice,4,95,1352421,1,5,Polished Health Opal +95
+Jewels,Ice,4,115,1405785,1,6,Shiny Health Opal +115
+Jewels,Ice,4,115,1407049,1,6,Shiny Mana Opal +48
+Jewels,Ice,4,135,1514570,1,7,Dazzling Health Opal +135
+Jewels,Ice,4,155,1578808,1,8,Flawless Health Opal +155
+Jewels,Ice,4,155,1578812,1,8,Flawless Mana Opal +64
+Jewels,Ice,4,170,1654189,1,10,Ice Blade Sapphire
+Jewels,Ice,4,170,1654199,1,10,Potent Trap Opal
+Jewels,Ice,4,170,1654198,1,10,Sharpened Blade Opal
+Jewels,Ice,4,190,1759771,1,12,Great Tri-Roga Sapphire
+Jewels,Ice,5,15,1360582,1,8,Ice-Dealer Sapphire
+Jewels,Ice,5,15,1360510,1,6,Ice-Giver Sapphire
+Jewels,Ice,5,15,1360622,1,8,Spell-Proof Opal
+Jewels,Ice,5,15,1360544,1,6,Spell-Defying Opal
+Jewels,Ice,5,15,1360600,1,8,Mighty Opal
+Jewels,Ice,5,15,1360599,1,6,Powerful Opal
+Jewels,Ice,5,15,1360601,1,6,Thinkin' Cap Opal
+Jewels,Ice,5,15,1360609,1,6,Cautious Opal
+Jewels,Ice,5,15,1360608,1,6,Vigorous Opal
+Jewels,Ice,5,15,1360607,1,6,Best of Show Opal
+Jewels,Ice,5,15,1360826,1,6,Pip o'Plenty Opal
+Jewels,Ice,5,15,1360623,1,6,Stun Recalcitrant Opal
+Jewels,Ice,5,15,1360588,1,6,Medic Opal
+Jewels,Ice,5,15,1360587,1,6,Lively Opal
+Jewels,Ice,5,50,1360611,1,8,Armor Breaker Opal
+Jewels,Ice,5,50,1360613,1,6,Critical Striker Opal
+Jewels,Ice,5,50,1360612,1,6,Defender Opal
+Jewels,Ice,6,50,1648560,1,5,Balance Disabling Pin (50)
+Jewels,Ice,6,50,1648566,1,5,Balance Punishing Pin (50)
+Jewels,Ice,6,50,1648561,1,5,Death Disabling Pin (50)
+Jewels,Ice,6,50,1648567,1,5,Death Punishing Pin (50)
+Jewels,Ice,6,50,1648562,1,5,Fire Disabling Pin (50)
+Jewels,Ice,6,50,1648568,1,5,Fire Punishing Pin (50)
+Jewels,Ice,6,50,1648563,1,5,Life Disabling Pin (50)
+Jewels,Ice,6,50,1648569,1,5,Life Punishing Pin (50)
+Jewels,Ice,6,50,1648564,1,5,Myth Disabling Pin (50)
+Jewels,Ice,6,50,1648570,1,5,Myth Punishing Pin (50)
+Jewels,Ice,6,50,1648565,1,5,Storm Disabling Pin (50)
+Jewels,Ice,6,50,1648571,1,5,Storm Punishing Pin (50)
+Jewels,Ice,6,100,1648383,1,7,Balance Disabling Pin (100)
+Jewels,Ice,6,100,1648389,1,7,Balance Punishing Pin (100)
+Jewels,Ice,6,100,1648384,1,7,Death Disabling Pin (100)
+Jewels,Ice,6,100,1648390,1,7,Death Punishing Pin (100)
+Jewels,Ice,6,100,1648385,1,7,Fire Disabling Pin (100)
+Jewels,Ice,6,100,1648391,1,7,Fire Punishing Pin (100)
+Jewels,Ice,6,100,1648386,1,7,Life Disabling Pin (100)
+Jewels,Ice,6,100,1648392,1,7,Life Punishing Pin (100)
+Jewels,Ice,6,100,1648387,1,7,Myth Disabling Pin (100)
+Jewels,Ice,6,100,1648393,1,7,Myth Punishing Pin (100)
+Jewels,Ice,6,100,1648388,1,7,Storm Disabling Pin (100)
+Jewels,Ice,6,100,1648394,1,7,Storm Punishing Pin (100)
+Jewels,Ice,6,140,1578345,1,9,Balance Disabling Pin (140)
+Jewels,Ice,6,140,1578351,1,9,Balance Punishing Pin (140)
+Jewels,Ice,6,140,1578346,1,9,Death Disabling Pin (140)
+Jewels,Ice,6,140,1578352,1,9,Death Punishing Pin (140)
+Jewels,Ice,6,140,1578347,1,9,Fire Disabling Pin (140)
+Jewels,Ice,6,140,1578353,1,9,Fire Punishing Pin (140)
+Jewels,Ice,6,140,1578348,1,9,Life Disabling Pin (140)
+Jewels,Ice,6,140,1578354,1,9,Life Punishing Pin (140)
+Jewels,Ice,6,140,1578349,1,9,Myth Disabling Pin (140)
+Jewels,Ice,6,140,1578355,1,9,Myth Punishing Pin (140)
+Jewels,Ice,6,140,1578350,1,9,Storm Disabling Pin (140)
+Jewels,Ice,6,140,1578356,1,9,Storm Punishing Pin (140)
+Jewels,Ice,6,170,1626095,1,12,Balance Disabling Pin (170)
+Jewels,Ice,6,170,1626096,1,12,Death Disabling Pin (170)
+Jewels,Ice,6,170,1626097,1,12,Fire Disabling Pin (170)
+Jewels,Ice,6,170,1626098,1,12,Life Disabling Pin (170)
+Jewels,Ice,6,170,1626099,1,12,Myth Disabling Pin (170)
+Jewels,Ice,6,170,1626100,1,12,Storm Disabling Pin (170)
+Jewels,Ice,6,190,1759680,1,14,Balance Disabling Pin (190)
+Jewels,Ice,6,190,1759686,1,14,Balance Punishing Pin (190)
+Jewels,Ice,6,190,1759681,1,14,Death Disabling Pin (190)
+Jewels,Ice,6,190,1759687,1,14,Death Punishing Pin (190)
+Jewels,Ice,6,190,1759682,1,14,Fire Disabling Pin (190)
+Jewels,Ice,6,190,1759688,1,14,Fire Punishing Pin (190)
+Jewels,Ice,6,190,1759683,1,14,Life Disabling Pin (190)
+Jewels,Ice,6,190,1759689,1,14,Life Punishing Pin (190)
+Jewels,Ice,6,190,1759684,1,14,Myth Disabling Pin (190)
+Jewels,Ice,6,190,1759690,1,14,Myth Punishing Pin (190)
+Jewels,Ice,6,190,1759685,1,14,Storm Disabling Pin (190)
+Jewels,Ice,6,190,1759691,1,14,Storm Punishing Pin (190)
+Jewels,Ice,7,50,1648655,1,5,Balance Resist Pin (50)
+Jewels,Ice,7,50,1648657,1,5,Death Resist Pin (50)
+Jewels,Ice,7,50,1713168,1,5,Ice Mending Pin (50)
+Jewels,Ice,7,50,1648656,1,5,Storm Resist Pin (50)
+Jewels,Ice,7,100,1648482,1,7,Balance Resist Pin (100)
+Jewels,Ice,7,100,1648484,1,7,Death Resist Pin (100)
+Jewels,Ice,7,100,1713151,1,7,Ice Mending Pin (100)
+Jewels,Ice,7,100,1648483,1,7,Storm Resist Pin (100)
+Jewels,Ice,7,140,1587346,1,9,Balance Resist Pin (140)
+Jewels,Ice,7,140,1713142,1,9,Ice Mending Pin (140)
+Jewels,Ice,7,170,1713130,1,12,Ice Mending Pin (170)
+Jewels,Ice,7,180,1714203,1,12,Ice Mending Pin (180)
+Jewels,Ice,7,190,1759765,1,14,Ice Mending Pin (190)
+Jewels,Ice,8,30,1648635,1,3,Ice Accurate Pin (30)
+Jewels,Ice,8,60,1669354,1,5,Ice Accurate Pin (60)
+Jewels,Ice,8,110,1587351,1,7,Ice Accurate Pin (110)
+Jewels,Ice,8,140,1578420,1,9,Ice Conversion Pin (140)
+Jewels,Ice,8,150,1578587,1,9,Ice Conversion Pin (150)
+Jewels,Ice,8,160,1587397,1,9,Ice Conversion Pin (160)
+Jewels,Ice,8,170,1626037,1,12,Ice Conversion Pin (170)
+Jewels,Ice,8,180,1705867,1,12,Ice Conversion Pin (180)
+Jewels,Ice,8,190,1759753,1,14,Ice Accurate Pin (190)
+Jewels,Ice,8,190,1759758,1,14,Ice Conversion Pin (190)
+Jewels,Life,1,15,1352678,1,1,Cracked Damage Jade +6
+Jewels,Life,1,15,1352817,1,1,Cracked Mending Opal +1%
+Jewels,Life,1,35,1352682,1,2,Flawed Damage Jade +10
+Jewels,Life,1,35,1352818,1,2,Flawed Mending Opal +2%
+Jewels,Life,1,55,1352686,1,3,Dull Damage Jade +14
+Jewels,Life,1,55,1352790,1,3,Dull Piercing Jade +2%
+Jewels,Life,1,55,1352819,1,3,Dull Mending Opal +3%
+Jewels,Life,1,65,1352791,1,3,Plain Piercing Jade +3%
+Jewels,Life,1,75,1352690,1,4,Opaque Damage Jade +18
+Jewels,Life,1,75,1352792,1,4,Opaque Piercing Jade +4%
+Jewels,Life,1,75,1352820,1,4,Opaque Mending Opal +4%
+Jewels,Life,1,85,1352793,1,4,Clear Piercing Jade +5%
+Jewels,Life,1,95,1352694,1,5,Polished Damage Jade +22
+Jewels,Life,1,95,1352794,1,5,Polished Piercing Jade +6%
+Jewels,Life,1,95,1352821,1,5,Polished Mending Opal +5%
+Jewels,Life,1,115,1358837,1,6,Shiny Mending Opal +6%
+Jewels,Life,1,125,1462434,1,6,Sparkling Damage Jade +28
+Jewels,Life,1,135,1514458,1,7,Dazzling Mending Opal +7%
+Jewels,Life,1,155,1578851,1,8,Flawless Damage Jade +34
+Jewels,Life,1,155,1578837,1,8,Flawless Critical Jade +24
+Jewels,Life,1,155,1578827,1,8,Flawless Mending Opal +8%
+Jewels,Life,1,170,1626582,1,10,Unearthly Damage Jade +9%
+Jewels,Life,1,170,1626533,1,10,Unearthly Critical Jade +44
+Jewels,Life,1,180,1714811,1,11,Bright Damage Jade +10%
+Jewels,Life,1,180,1705669,1,11,Bright Critical Jade +48
+Jewels,Life,1,190,1759858,1,12,Glossy Damage Jade +12%
+Jewels,Life,1,190,1759814,1,12,Glossy Critical Jade +52
+Jewels,Life,2,15,1358571,1,1,Cracked Defense Opal +6
+Jewels,Life,2,35,1358575,1,2,Flawed Defense Opal +10
+Jewels,Life,2,35,1352935,1,2,Flawed Resilient Opal +2%
+Jewels,Life,2,55,1358579,1,3,Dull Defense Opal +14
+Jewels,Life,2,55,1352936,1,3,Dull Resilient Opal +3%
+Jewels,Life,2,75,1358583,1,4,Opaque Defense Opal +18
+Jewels,Life,2,75,1352937,1,4,Opaque Resilient Opal +4%
+Jewels,Life,2,95,1358587,1,5,Polished Defense Opal +22
+Jewels,Life,2,95,1352938,1,5,Polished Resilient Opal +5%
+Jewels,Life,2,95,1357007,1,5,Polished Blocking Jade +12
+Jewels,Life,2,115,1405697,1,6,Shiny Defense Opal +26
+Jewels,Life,2,125,1462469,1,6,Sparkling Blocking Jade +18
+Jewels,Life,2,135,1514543,1,7,Dazzling Defense Opal +30
+Jewels,Life,2,155,1578857,1,8,Flawless Defense Opal +34
+Jewels,Life,2,155,1578882,1,8,Flawless Blocking Jade +24
+Jewels,Life,2,170,1626183,1,10,Unearthly Health Jade +775
+Jewels,Life,2,170,1626186,1,10,Unearthly Mending Opal +8%
+Jewels,Life,2,180,1714879,1,11,Bright Health Jade +890
+Jewels,Life,2,190,1759879,1,12,Glossy Health Jade +970
+Jewels,Life,3,15,1357145,1,1,Cracked Accurate Jade +2%
+Jewels,Life,3,25,1357126,1,2,Chipped PIP Opal +2%
+Jewels,Life,3,35,1357093,1,2,Flawed Accurate Jade +4%
+Jewels,Life,3,45,1357128,1,2,Blemished PIP Opal +4%
+Jewels,Life,3,55,1357095,1,3,Dull Accurate Jade +6%
+Jewels,Life,3,65,1357130,1,3,Plain PIP Opal +6%
+Jewels,Life,3,75,1357097,1,4,Opaque Accurate Jade +8%
+Jewels,Life,3,85,1357132,1,4,Clear PIP Opal +8%
+Jewels,Life,3,95,1357099,1,5,Polished Accurate Jade +10%
+Jewels,Life,3,105,1357134,1,5,Lustrous PIP Opal +10%
+Jewels,Life,3,125,1462486,1,6,Sparkling Accurate Jade +13%
+Jewels,Life,3,155,1578817,1,8,Flawless Accurate Jade +16%
+Jewels,Life,3,170,1626160,1,10,Unearthly Conversion Jade +62
+Jewels,Life,3,170,1626163,1,10,Unearthly Archmastery Opal +45
+Jewels,Life,3,170,1626164,1,10,Unearthly Shadow Hematite +10
+Jewels,Life,3,180,1705646,1,11,Bright Conversion Jade +67
+Jewels,Life,3,180,1705647,1,11,Bright Archmastery Opal +48
+Jewels,Life,3,180,1789202,1,11,Bright Shadow Hematite +11
+Jewels,Life,3,190,1759779,1,12,Glossy Conversion Jade +72
+Jewels,Life,3,190,1759782,1,12,Glossy Archmastery Opal +51
+Jewels,Life,3,190,1789201,1,12,Glossy Shadow Hematite +12
+Jewels,Life,4,15,1352341,1,1,Cracked Health Opal +15
+Jewels,Life,4,15,1352477,1,3,Cracked Energy Opal +5
+Jewels,Life,4,35,1352361,1,2,Flawed Health Opal +35
+Jewels,Life,4,35,1352444,1,2,Flawed Mana Opal +16
+Jewels,Life,4,55,1352381,1,3,Dull Health Opal +55
+Jewels,Life,4,75,1352401,1,4,Opaque Health Opal +75
+Jewels,Life,4,75,1352460,1,4,Opaque Mana Opal +32
+Jewels,Life,4,95,1352421,1,5,Polished Health Opal +95
+Jewels,Life,4,115,1405785,1,6,Shiny Health Opal +115
+Jewels,Life,4,115,1407049,1,6,Shiny Mana Opal +48
+Jewels,Life,4,135,1514570,1,7,Dazzling Health Opal +135
+Jewels,Life,4,155,1578808,1,8,Flawless Health Opal +155
+Jewels,Life,4,155,1578812,1,8,Flawless Mana Opal +64
+Jewels,Life,4,170,1654190,1,10,Life Blade Jade
+Jewels,Life,4,170,1654199,1,10,Potent Trap Opal
+Jewels,Life,4,170,1654198,1,10,Sharpened Blade Opal
+Jewels,Life,4,190,1759772,1,12,Resurrected Lament Jade
+Jewels,Life,5,15,1360583,1,8,Life-Bringer Jade
+Jewels,Life,5,15,1360511,1,6,Life-Giver Jade
+Jewels,Life,5,15,1360622,1,8,Spell-Proof Opal
+Jewels,Life,5,15,1360544,1,6,Spell-Defying Opal
+Jewels,Life,5,15,1360600,1,8,Mighty Opal
+Jewels,Life,5,15,1360599,1,6,Powerful Opal
+Jewels,Life,5,15,1360601,1,6,Thinkin' Cap Opal
+Jewels,Life,5,15,1360609,1,6,Cautious Opal
+Jewels,Life,5,15,1360608,1,6,Vigorous Opal
+Jewels,Life,5,15,1360607,1,6,Best of Show Opal
+Jewels,Life,5,15,1360826,1,6,Pip o'Plenty Opal
+Jewels,Life,5,15,1360623,1,6,Stun Recalcitrant Opal
+Jewels,Life,5,15,1360588,1,6,Medic Opal
+Jewels,Life,5,15,1360587,1,6,Lively Opal
+Jewels,Life,5,15,1481459,1,8,Fairy Friend Jade
+Jewels,Life,5,15,1688319,1,8,Spritely Jade
+Jewels,Life,5,15,1549476,1,8,Unicorn Jade
+Jewels,Life,5,50,1360611,1,8,Armor Breaker Opal
+Jewels,Life,5,50,1360613,1,6,Critical Striker Opal
+Jewels,Life,5,50,1360612,1,6,Defender Opal
+Jewels,Life,6,50,1648578,1,5,Balance Disabling Pin (50)
+Jewels,Life,6,50,1648584,1,5,Balance Punishing Pin (50)
+Jewels,Life,6,50,1648579,1,5,Death Disabling Pin (50)
+Jewels,Life,6,50,1648585,1,5,Death Punishing Pin (50)
+Jewels,Life,6,50,1648580,1,5,Fire Disabling Pin (50)
+Jewels,Life,6,50,1648586,1,5,Fire Punishing Pin (50)
+Jewels,Life,6,50,1648581,1,5,Ice Disabling Pin (50)
+Jewels,Life,6,50,1648587,1,5,Ice Punishing Pin (50)
+Jewels,Life,6,50,1648582,1,5,Myth Disabling Pin (50)
+Jewels,Life,6,50,1648588,1,5,Myth Punishing Pin (50)
+Jewels,Life,6,50,1648583,1,5,Storm Disabling Pin (50)
+Jewels,Life,6,50,1648589,1,5,Storm Punishing Pin (50)
+Jewels,Life,6,100,1648401,1,7,Balance Disabling Pin (100)
+Jewels,Life,6,100,1648407,1,7,Balance Punishing Pin (100)
+Jewels,Life,6,100,1648402,1,7,Death Disabling Pin (100)
+Jewels,Life,6,100,1648408,1,7,Death Punishing Pin (100)
+Jewels,Life,6,100,1648403,1,7,Fire Disabling Pin (100)
+Jewels,Life,6,100,1648409,1,7,Fire Punishing Pin (100)
+Jewels,Life,6,100,1648404,1,7,Ice Disabling Pin (100)
+Jewels,Life,6,100,1648410,1,7,Ice Punishing Pin (100)
+Jewels,Life,6,100,1648405,1,7,Myth Disabling Pin (100)
+Jewels,Life,6,100,1648411,1,7,Myth Punishing Pin (100)
+Jewels,Life,6,100,1648406,1,7,Storm Disabling Pin (100)
+Jewels,Life,6,100,1648412,1,7,Storm Punishing Pin (100)
+Jewels,Life,6,140,1578363,1,9,Balance Disabling Pin (140)
+Jewels,Life,6,140,1578369,1,9,Balance Punishing Pin (140)
+Jewels,Life,6,140,1578364,1,9,Death Disabling Pin (140)
+Jewels,Life,6,140,1578370,1,9,Death Punishing Pin (140)
+Jewels,Life,6,140,1578365,1,9,Fire Disabling Pin (140)
+Jewels,Life,6,140,1578371,1,9,Fire Punishing Pin (140)
+Jewels,Life,6,140,1578366,1,9,Ice Disabling Pin (140)
+Jewels,Life,6,140,1578372,1,9,Ice Punishing Pin (140)
+Jewels,Life,6,140,1578367,1,9,Myth Disabling Pin (140)
+Jewels,Life,6,140,1578373,1,9,Myth Punishing Pin (140)
+Jewels,Life,6,140,1578368,1,9,Storm Disabling Pin (140)
+Jewels,Life,6,140,1578374,1,9,Storm Punishing Pin (140)
+Jewels,Life,6,170,1626107,1,12,Balance Disabling Pin (170)
+Jewels,Life,6,170,1626108,1,12,Death Disabling Pin (170)
+Jewels,Life,6,170,1626109,1,12,Fire Disabling Pin (170)
+Jewels,Life,6,170,1626110,1,12,Ice Disabling Pin (170)
+Jewels,Life,6,170,1626111,1,12,Myth Disabling Pin (170)
+Jewels,Life,6,170,1626112,1,12,Storm Disabling Pin (170)
+Jewels,Life,6,190,1759698,1,14,Balance Disabling Pin (190)
+Jewels,Life,6,190,1759704,1,14,Balance Punishing Pin (190)
+Jewels,Life,6,190,1759699,1,14,Death Disabling Pin (190)
+Jewels,Life,6,190,1759705,1,14,Death Punishing Pin (190)
+Jewels,Life,6,190,1759700,1,14,Fire Disabling Pin (190)
+Jewels,Life,6,190,1759706,1,14,Fire Punishing Pin (190)
+Jewels,Life,6,190,1759701,1,14,Ice Disabling Pin (190)
+Jewels,Life,6,190,1759707,1,14,Ice Punishing Pin (190)
+Jewels,Life,6,190,1759702,1,14,Myth Disabling Pin (190)
+Jewels,Life,6,190,1759708,1,14,Myth Punishing Pin (190)
+Jewels,Life,6,190,1759703,1,14,Storm Disabling Pin (190)
+Jewels,Life,6,190,1759709,1,14,Storm Punishing Pin (190)
+Jewels,Life,7,50,1648658,1,5,Balance Resist Pin (50)
+Jewels,Life,7,50,1648660,1,5,Fire Resist Pin (50)
+Jewels,Life,7,50,1713169,1,5,Life Mending Pin (50)
+Jewels,Life,7,50,1648659,1,5,Myth Resist Pin (50)
+Jewels,Life,7,100,1648488,1,7,Balance Resist Pin (100)
+Jewels,Life,7,100,1648490,1,7,Fire Resist Pin (100)
+Jewels,Life,7,100,1713152,1,7,Life Mending Pin (100)
+Jewels,Life,7,100,1648489,1,7,Myth Resist Pin (100)
+Jewels,Life,7,140,1587347,1,9,Balance Resist Pin (140)
+Jewels,Life,7,140,1587420,1,9,Fire Resist Pin (140)
+Jewels,Life,7,140,1587645,1,9,Life Mending Pin (140)
+Jewels,Life,7,140,1587419,1,9,Myth Resist Pin (140)
+Jewels,Life,7,170,1713131,1,12,Life Mending Pin (170)
+Jewels,Life,7,180,1705873,1,12,Life Mending Pin (180)
+Jewels,Life,7,190,1759766,1,14,Life Mending Pin (190)
+Jewels,Life,8,20,1648636,1,3,Life Accurate Pin (20)
+Jewels,Life,8,60,1689760,1,5,Life Accurate Pin (60)
+Jewels,Life,8,100,1587355,1,7,Life Accurate Pin (100)
+Jewels,Life,8,140,1578421,1,9,Life Conversion Pin (140)
+Jewels,Life,8,150,1578588,1,9,Life Conversion Pin (150)
+Jewels,Life,8,160,1587398,1,9,Life Conversion Pin (160)
+Jewels,Life,8,170,1626038,1,12,Life Conversion Pin (170)
+Jewels,Life,8,180,1705868,1,12,Life Conversion Pin (180)
+Jewels,Life,8,190,1759759,1,14,Life Conversion Pin (190)
+Jewels,Myth,1,15,1352654,1,1,Cracked Damage Peridot +6
+Jewels,Myth,1,35,1352658,1,2,Flawed Damage Peridot +10
+Jewels,Myth,1,55,1352662,1,3,Dull Damage Peridot +14
+Jewels,Myth,1,55,1352783,1,3,Dull Piercing Peridot +2%
+Jewels,Myth,1,65,1352784,1,3,Plain Piercing Peridot +3%
+Jewels,Myth,1,75,1352666,1,4,Opaque Damage Peridot +18
+Jewels,Myth,1,75,1352785,1,4,Opaque Piercing Peridot +4%
+Jewels,Myth,1,85,1352786,1,4,Clear Piercing Peridot +5%
+Jewels,Myth,1,95,1352670,1,5,Polished Damage Peridot +22
+Jewels,Myth,1,95,1352787,1,5,Polished Piercing Peridot +6%
+Jewels,Myth,1,125,1462433,1,6,Sparkling Damage Peridot +28
+Jewels,Myth,1,155,1578853,1,8,Flawless Damage Peridot +34
+Jewels,Myth,1,155,1578839,1,8,Flawless Critical Peridot +24
+Jewels,Myth,1,170,1626590,1,10,Unearthly Damage Peridot +10%
+Jewels,Myth,1,170,1626541,1,10,Unearthly Critical Peridot +51
+Jewels,Myth,1,180,1714817,1,11,Bright Damage Peridot +11%
+Jewels,Myth,1,180,1705675,1,11,Bright Critical Peridot +56
+Jewels,Myth,1,190,1759866,1,12,Glossy Damage Peridot +12%
+Jewels,Myth,1,190,1759822,1,12,Glossy Critical Peridot +62
+Jewels,Myth,2,15,1358571,1,1,Cracked Defense Opal +6
+Jewels,Myth,2,35,1358575,1,2,Flawed Defense Opal +10
+Jewels,Myth,2,35,1352935,1,2,Flawed Resilient Opal +2%
+Jewels,Myth,2,55,1358579,1,3,Dull Defense Opal +14
+Jewels,Myth,2,55,1352936,1,3,Dull Resilient Opal +3%
+Jewels,Myth,2,75,1358583,1,4,Opaque Defense Opal +18
+Jewels,Myth,2,75,1352937,1,4,Opaque Resilient Opal +4%
+Jewels,Myth,2,95,1358587,1,5,Polished Defense Opal +22
+Jewels,Myth,2,95,1352938,1,5,Polished Resilient Opal +5%
+Jewels,Myth,2,95,1352994,1,5,Polished Blocking Peridot +12
+Jewels,Myth,2,115,1405697,1,6,Shiny Defense Opal +26
+Jewels,Myth,2,125,1462468,1,6,Sparkling Blocking Peridot +18
+Jewels,Myth,2,135,1514543,1,7,Dazzling Defense Opal +30
+Jewels,Myth,2,155,1578857,1,8,Flawless Defense Opal +34
+Jewels,Myth,2,155,1578884,1,8,Flawless Blocking Peridot +24
+Jewels,Myth,2,170,1626184,1,10,Unearthly Health Peridot +595
+Jewels,Myth,2,180,1714880,1,11,Bright Health Peridot +655
+Jewels,Myth,2,190,1759880,1,12,Glossy Health Peridot +700
+Jewels,Myth,3,15,1357143,1,1,Cracked Accurate Peridot +2%
+Jewels,Myth,3,25,1357126,1,2,Chipped PIP Opal +2%
+Jewels,Myth,3,35,1357084,1,2,Flawed Accurate Peridot +4%
+Jewels,Myth,3,45,1357128,1,2,Blemished PIP Opal +4%
+Jewels,Myth,3,55,1357086,1,3,Dull Accurate Peridot +6%
+Jewels,Myth,3,65,1357130,1,3,Plain PIP Opal +6%
+Jewels,Myth,3,75,1357088,1,4,Opaque Accurate Peridot +8%
+Jewels,Myth,3,85,1357132,1,4,Clear PIP Opal +8%
+Jewels,Myth,3,95,1357090,1,5,Polished Accurate Peridot +10%
+Jewels,Myth,3,105,1357134,1,5,Lustrous PIP Opal +10%
+Jewels,Myth,3,125,1462485,1,6,Sparkling Accurate Peridot +13%
+Jewels,Myth,3,155,1578818,1,8,Flawless Accurate Peridot +16%
+Jewels,Myth,3,170,1626161,1,10,Unearthly Conversion Peridot +61
+Jewels,Myth,3,170,1626163,1,10,Unearthly Archmastery Opal +45
+Jewels,Myth,3,170,1626164,1,10,Unearthly Shadow Hematite +10
+Jewels,Myth,3,180,1705729,1,11,Bright Conversion Peridot +66
+Jewels,Myth,3,180,1705647,1,11,Bright Archmastery Opal +48
+Jewels,Myth,3,180,1789202,1,11,Bright Shadow Hematite +11
+Jewels,Myth,3,190,1759780,1,12,Glossy Conversion Peridot +71
+Jewels,Myth,3,190,1759782,1,12,Glossy Archmastery Opal +51
+Jewels,Myth,3,190,1789201,1,12,Glossy Shadow Hematite +12
+Jewels,Myth,4,15,1352341,1,1,Cracked Health Opal +15
+Jewels,Myth,4,15,1352477,1,3,Cracked Energy Opal +5
+Jewels,Myth,4,35,1352361,1,2,Flawed Health Opal +35
+Jewels,Myth,4,35,1352444,1,2,Flawed Mana Opal +16
+Jewels,Myth,4,55,1352381,1,3,Dull Health Opal +55
+Jewels,Myth,4,75,1352401,1,4,Opaque Health Opal +75
+Jewels,Myth,4,75,1352460,1,4,Opaque Mana Opal +32
+Jewels,Myth,4,95,1352421,1,5,Polished Health Opal +95
+Jewels,Myth,4,115,1405785,1,6,Shiny Health Opal +115
+Jewels,Myth,4,115,1407049,1,6,Shiny Mana Opal +48
+Jewels,Myth,4,135,1514570,1,7,Dazzling Health Opal +135
+Jewels,Myth,4,155,1578808,1,8,Flawless Health Opal +155
+Jewels,Myth,4,155,1578812,1,8,Flawless Mana Opal +64
+Jewels,Myth,4,170,1654191,1,10,Myth Blade Peridot
+Jewels,Myth,4,170,1654199,1,10,Potent Trap Opal
+Jewels,Myth,4,170,1654198,1,10,Sharpened Blade Opal
+Jewels,Myth,4,190,1759773,1,12,Akashic Library Peridot
+Jewels,Myth,5,15,1360584,1,8,Myth-Dealer Peridot
+Jewels,Myth,5,15,1360512,1,6,Myth-Giver Peridot
+Jewels,Myth,5,15,1360622,1,8,Spell-Proof Opal
+Jewels,Myth,5,15,1360544,1,6,Spell-Defying Opal
+Jewels,Myth,5,15,1360600,1,8,Mighty Opal
+Jewels,Myth,5,15,1360599,1,6,Powerful Opal
+Jewels,Myth,5,15,1360601,1,6,Thinkin' Cap Opal
+Jewels,Myth,5,15,1360609,1,6,Cautious Opal
+Jewels,Myth,5,15,1360608,1,6,Vigorous Opal
+Jewels,Myth,5,15,1360607,1,6,Best of Show Opal
+Jewels,Myth,5,15,1360826,1,6,Pip o'Plenty Opal
+Jewels,Myth,5,15,1360623,1,6,Stun Recalcitrant Opal
+Jewels,Myth,5,15,1360588,1,6,Medic Opal
+Jewels,Myth,5,15,1360587,1,6,Lively Opal
+Jewels,Myth,5,50,1360611,1,8,Armor Breaker Opal
+Jewels,Myth,5,50,1360613,1,6,Critical Striker Opal
+Jewels,Myth,5,50,1360612,1,6,Defender Opal
+Jewels,Myth,6,50,1648596,1,5,Balance Disabling Pin (50)
+Jewels,Myth,6,50,1648602,1,5,Balance Punishing Pin (50)
+Jewels,Myth,6,50,1648597,1,5,Death Disabling Pin (50)
+Jewels,Myth,6,50,1648603,1,5,Death Punishing Pin (50)
+Jewels,Myth,6,50,1648598,1,5,Fire Disabling Pin (50)
+Jewels,Myth,6,50,1648604,1,5,Fire Punishing Pin (50)
+Jewels,Myth,6,50,1648599,1,5,Ice Disabling Pin (50)
+Jewels,Myth,6,50,1648605,1,5,Ice Punishing Pin (50)
+Jewels,Myth,6,50,1648600,1,5,Life Disabling Pin (50)
+Jewels,Myth,6,50,1648606,1,5,Life Punishing Pin (50)
+Jewels,Myth,6,50,1648601,1,5,Storm Disabling Pin (50)
+Jewels,Myth,6,50,1648607,1,5,Storm Punishing Pin (50)
+Jewels,Myth,6,100,1648419,1,7,Balance Disabling Pin (100)
+Jewels,Myth,6,100,1648425,1,7,Balance Punishing Pin (100)
+Jewels,Myth,6,100,1648420,1,7,Death Disabling Pin (100)
+Jewels,Myth,6,100,1648426,1,7,Death Punishing Pin (100)
+Jewels,Myth,6,100,1648421,1,7,Fire Disabling Pin (100)
+Jewels,Myth,6,100,1648427,1,7,Fire Punishing Pin (100)
+Jewels,Myth,6,100,1648422,1,7,Ice Disabling Pin (100)
+Jewels,Myth,6,100,1648428,1,7,Ice Punishing Pin (100)
+Jewels,Myth,6,100,1648423,1,7,Life Disabling Pin (100)
+Jewels,Myth,6,100,1648429,1,7,Life Punishing Pin (100)
+Jewels,Myth,6,100,1648424,1,7,Storm Disabling Pin (100)
+Jewels,Myth,6,100,1648430,1,7,Storm Punishing Pin (100)
+Jewels,Myth,6,140,1578381,1,9,Balance Disabling Pin (140)
+Jewels,Myth,6,140,1578387,1,9,Balance Punishing Pin (140)
+Jewels,Myth,6,140,1578382,1,9,Death Disabling Pin (140)
+Jewels,Myth,6,140,1578388,1,9,Death Punishing Pin (140)
+Jewels,Myth,6,140,1578383,1,9,Fire Disabling Pin (140)
+Jewels,Myth,6,140,1578389,1,9,Fire Punishing Pin (140)
+Jewels,Myth,6,140,1578384,1,9,Ice Disabling Pin (140)
+Jewels,Myth,6,140,1578390,1,9,Ice Punishing Pin (140)
+Jewels,Myth,6,140,1578385,1,9,Life Disabling Pin (140)
+Jewels,Myth,6,140,1578391,1,9,Life Punishing Pin (140)
+Jewels,Myth,6,140,1578386,1,9,Storm Disabling Pin (140)
+Jewels,Myth,6,140,1578392,1,9,Storm Punishing Pin (140)
+Jewels,Myth,6,170,1626119,1,12,Balance Disabling Pin (170)
+Jewels,Myth,6,170,1626125,1,12,Balance Punishing Pin (170)
+Jewels,Myth,6,170,1626120,1,12,Death Disabling Pin (170)
+Jewels,Myth,6,170,1626126,1,12,Death Punishing Pin (170)
+Jewels,Myth,6,170,1626121,1,12,Fire Disabling Pin (170)
+Jewels,Myth,6,170,1626127,1,12,Fire Punishing Pin (170)
+Jewels,Myth,6,170,1626122,1,12,Ice Disabling Pin (170)
+Jewels,Myth,6,170,1626128,1,12,Ice Punishing Pin (170)
+Jewels,Myth,6,170,1626123,1,12,Life Disabling Pin (170)
+Jewels,Myth,6,170,1626129,1,12,Life Punishing Pin (170)
+Jewels,Myth,6,170,1626124,1,12,Storm Disabling Pin (170)
+Jewels,Myth,6,170,1626130,1,12,Storm Punishing Pin (170)
+Jewels,Myth,6,190,1759716,1,14,Balance Disabling Pin (190)
+Jewels,Myth,6,190,1759722,1,14,Balance Punishing Pin (190)
+Jewels,Myth,6,190,1759717,1,14,Death Disabling Pin (190)
+Jewels,Myth,6,190,1759723,1,14,Death Punishing Pin (190)
+Jewels,Myth,6,190,1759718,1,14,Fire Disabling Pin (190)
+Jewels,Myth,6,190,1759724,1,14,Fire Punishing Pin (190)
+Jewels,Myth,6,190,1759719,1,14,Ice Disabling Pin (190)
+Jewels,Myth,6,190,1759725,1,14,Ice Punishing Pin (190)
+Jewels,Myth,6,190,1759720,1,14,Life Disabling Pin (190)
+Jewels,Myth,6,190,1759726,1,14,Life Punishing Pin (190)
+Jewels,Myth,6,190,1759721,1,14,Storm Disabling Pin (190)
+Jewels,Myth,6,190,1759727,1,14,Storm Punishing Pin (190)
+Jewels,Myth,7,50,1648661,1,5,Balance Resist Pin (50)
+Jewels,Myth,7,50,1648662,1,5,Death Resist Pin (50)
+Jewels,Myth,7,50,1648663,1,5,Ice Resist Pin (50)
+Jewels,Myth,7,100,1648494,1,7,Balance Resist Pin (100)
+Jewels,Myth,7,100,1648495,1,7,Death Resist Pin (100)
+Jewels,Myth,7,100,1648496,1,7,Ice Resist Pin (100)
+Jewels,Myth,7,100,1713153,1,7,Myth Mending Pin (100)
+Jewels,Myth,7,140,1587348,1,9,Balance Resist Pin (140)
+Jewels,Myth,7,140,1587349,1,9,Ice Resist Pin (140)
+Jewels,Myth,7,140,1713143,1,9,Myth Mending Pin (140)
+Jewels,Myth,7,170,1713132,1,12,Myth Mending Pin (170)
+Jewels,Myth,7,180,1714204,1,12,Myth Mending Pin (180)
+Jewels,Myth,7,190,1759767,1,14,Myth Mending Pin (190)
+Jewels,Myth,8,50,1648637,1,5,Myth Accurate Pin (50)
+Jewels,Myth,8,60,1689761,1,5,Myth Accurate Pin (60)
+Jewels,Myth,8,100,1587356,1,7,Myth Accurate Pin (100)
+Jewels,Myth,8,140,1578422,1,9,Myth Conversion Pin (140)
+Jewels,Myth,8,150,1578589,1,9,Myth Conversion Pin (150)
+Jewels,Myth,8,160,1587399,1,9,Myth Conversion Pin (160)
+Jewels,Myth,8,170,1626039,1,12,Myth Conversion Pin (170)
+Jewels,Myth,8,180,1705869,1,12,Myth Conversion Pin (180)
+Jewels,Myth,8,190,1792427,1,14,Myth Accurate Pin (190)
+Jewels,Myth,8,190,1759760,1,14,Myth Conversion Pin (190)
+Jewels,Storm,1,15,1352630,1,1,Cracked Damage Amethyst +6
+Jewels,Storm,1,35,1352634,1,2,Flawed Damage Amethyst +10
+Jewels,Storm,1,55,1352638,1,3,Dull Damage Amethyst +14
+Jewels,Storm,1,55,1352776,1,3,Dull Piercing Amethyst +2%
+Jewels,Storm,1,65,1352777,1,3,Plain Piercing Amethyst +3%
+Jewels,Storm,1,75,1352642,1,4,Opaque Damage Amethyst +18
+Jewels,Storm,1,75,1352778,1,4,Opaque Piercing Amethyst +4%
+Jewels,Storm,1,85,1352779,1,4,Clear Piercing Amethyst +5%
+Jewels,Storm,1,95,1352646,1,5,Polished Damage Amethyst +22
+Jewels,Storm,1,95,1352780,1,5,Polished Piercing Amethyst +6%
+Jewels,Storm,1,125,1462432,1,6,Sparkling Damage Amethyst +28
+Jewels,Storm,1,155,1578855,1,8,Flawless Damage Amethyst +34
+Jewels,Storm,1,155,1578841,1,8,Flawless Critical Amethyst +24
+Jewels,Storm,1,170,1626598,1,10,Unearthly Damage Amethyst +11%
+Jewels,Storm,1,170,1626549,1,10,Unearthly Critical Amethyst +54
+Jewels,Storm,1,180,1705743,1,11,Bright Critical Amethyst +63
+Jewels,Storm,1,190,1759874,1,12,Glossy Damage Amethyst +13%
+Jewels,Storm,1,190,1759830,1,12,Glossy Critical Amethyst +74
+Jewels,Storm,2,15,1358571,1,1,Cracked Defense Opal +6
+Jewels,Storm,2,35,1358575,1,2,Flawed Defense Opal +10
+Jewels,Storm,2,35,1352935,1,2,Flawed Resilient Opal +2%
+Jewels,Storm,2,55,1358579,1,3,Dull Defense Opal +14
+Jewels,Storm,2,55,1352936,1,3,Dull Resilient Opal +3%
+Jewels,Storm,2,75,1358583,1,4,Opaque Defense Opal +18
+Jewels,Storm,2,75,1352937,1,4,Opaque Resilient Opal +4%
+Jewels,Storm,2,95,1358587,1,5,Polished Defense Opal +22
+Jewels,Storm,2,95,1352938,1,5,Polished Resilient Opal +5%
+Jewels,Storm,2,95,1352981,1,5,Polished Blocking Amethyst +12
+Jewels,Storm,2,115,1405697,1,6,Shiny Defense Opal +26
+Jewels,Storm,2,125,1462467,1,6,Sparkling Blocking Amethyst +18
+Jewels,Storm,2,135,1514543,1,7,Dazzling Defense Opal +30
+Jewels,Storm,2,155,1578857,1,8,Flawless Defense Opal +34
+Jewels,Storm,2,155,1578886,1,8,Flawless Blocking Amethyst +24
+Jewels,Storm,2,170,1626185,1,10,Unearthly Health Amethyst +525
+Jewels,Storm,2,180,1714881,1,11,Bright Health Amethyst +560
+Jewels,Storm,2,190,1759881,1,12,Glossy Health Amethyst +595
+Jewels,Storm,3,15,1357141,1,1,Cracked Accurate Amethyst +2%
+Jewels,Storm,3,25,1357126,1,2,Chipped PIP Opal +2%
+Jewels,Storm,3,35,1357075,1,2,Flawed Accurate Amethyst +4%
+Jewels,Storm,3,45,1357128,1,2,Blemished PIP Opal +4%
+Jewels,Storm,3,55,1357077,1,3,Dull Accurate Amethyst +6%
+Jewels,Storm,3,65,1357130,1,3,Plain PIP Opal +6%
+Jewels,Storm,3,75,1357079,1,4,Opaque Accurate Amethyst +8%
+Jewels,Storm,3,85,1357132,1,4,Clear PIP Opal +8%
+Jewels,Storm,3,95,1357081,1,5,Polished Accurate Amethyst +10%
+Jewels,Storm,3,105,1357134,1,5,Lustrous PIP Opal +10%
+Jewels,Storm,3,125,1462484,1,6,Sparkling Accurate Amethyst +13%
+Jewels,Storm,3,155,1578819,1,8,Flawless Accurate Amethyst +16%
+Jewels,Storm,3,170,1626162,1,10,Unearthly Conversion Amethyst +60
+Jewels,Storm,3,170,1626163,1,10,Unearthly Archmastery Opal +45
+Jewels,Storm,3,170,1626164,1,10,Unearthly Shadow Hematite +10
+Jewels,Storm,3,180,1705730,1,11,Bright Conversion Amethyst +65
+Jewels,Storm,3,180,1705647,1,11,Bright Archmastery Opal +48
+Jewels,Storm,3,180,1789202,1,11,Bright Shadow Hematite +11
+Jewels,Storm,3,190,1759781,1,12,Glossy Conversion Amethyst +70
+Jewels,Storm,3,190,1759782,1,12,Glossy Archmastery Opal +51
+Jewels,Storm,3,190,1789201,1,12,Glossy Shadow Hematite +12
+Jewels,Storm,4,15,1352341,1,1,Cracked Health Opal +15
+Jewels,Storm,4,15,1352477,1,3,Cracked Energy Opal +5
+Jewels,Storm,4,35,1352361,1,2,Flawed Health Opal +35
+Jewels,Storm,4,35,1352444,1,2,Flawed Mana Opal +16
+Jewels,Storm,4,55,1352381,1,3,Dull Health Opal +55
+Jewels,Storm,4,75,1352401,1,4,Opaque Health Opal +75
+Jewels,Storm,4,75,1352460,1,4,Opaque Mana Opal +32
+Jewels,Storm,4,95,1352421,1,5,Polished Health Opal +95
+Jewels,Storm,4,115,1405785,1,6,Shiny Health Opal +115
+Jewels,Storm,4,115,1407049,1,6,Shiny Mana Opal +48
+Jewels,Storm,4,135,1514570,1,7,Dazzling Health Opal +135
+Jewels,Storm,4,155,1578808,1,8,Flawless Health Opal +155
+Jewels,Storm,4,155,1578812,1,8,Flawless Mana Opal +64
+Jewels,Storm,4,170,1654199,1,10,Potent Trap Opal
+Jewels,Storm,4,170,1654198,1,10,Sharpened Blade Opal
+Jewels,Storm,4,170,1654192,1,10,Storm Blade Amethyst
+Jewels,Storm,4,190,1759774,1,12,Hurricane Amethyst
+Jewels,Storm,5,15,1360585,1,8,Storm-Dealer Amethyst
+Jewels,Storm,5,15,1360513,1,6,Storm-Giver Amethyst
+Jewels,Storm,5,15,1360622,1,8,Spell-Proof Opal
+Jewels,Storm,5,15,1360544,1,6,Spell-Defying Opal
+Jewels,Storm,5,15,1360600,1,8,Mighty Opal
+Jewels,Storm,5,15,1360599,1,6,Powerful Opal
+Jewels,Storm,5,15,1360601,1,6,Thinkin' Cap Opal
+Jewels,Storm,5,15,1360609,1,6,Cautious Opal
+Jewels,Storm,5,15,1360608,1,6,Vigorous Opal
+Jewels,Storm,5,15,1360607,1,6,Best of Show Opal
+Jewels,Storm,5,15,1360826,1,6,Pip o'Plenty Opal
+Jewels,Storm,5,15,1360623,1,6,Stun Recalcitrant Opal
+Jewels,Storm,5,15,1360588,1,6,Medic Opal
+Jewels,Storm,5,15,1360587,1,6,Lively Opal
+Jewels,Storm,5,50,1360611,1,8,Armor Breaker Opal
+Jewels,Storm,5,50,1360613,1,6,Critical Striker Opal
+Jewels,Storm,5,50,1360612,1,6,Defender Opal
+Jewels,Storm,6,50,1648614,1,5,Balance Disabling Pin (50)
+Jewels,Storm,6,50,1648620,1,5,Balance Punishing Pin (50)
+Jewels,Storm,6,50,1648615,1,5,Death Disabling Pin (50)
+Jewels,Storm,6,50,1648621,1,5,Death Punishing Pin (50)
+Jewels,Storm,6,50,1648616,1,5,Fire Disabling Pin (50)
+Jewels,Storm,6,50,1648622,1,5,Fire Punishing Pin (50)
+Jewels,Storm,6,50,1648617,1,5,Ice Disabling Pin (50)
+Jewels,Storm,6,50,1648623,1,5,Ice Punishing Pin (50)
+Jewels,Storm,6,50,1648618,1,5,Life Disabling Pin (50)
+Jewels,Storm,6,50,1648624,1,5,Life Punishing Pin (50)
+Jewels,Storm,6,50,1648619,1,5,Myth Disabling Pin (50)
+Jewels,Storm,6,50,1648625,1,5,Myth Punishing Pin (50)
+Jewels,Storm,6,100,1648437,1,7,Balance Disabling Pin (100)
+Jewels,Storm,6,100,1648443,1,7,Balance Punishing Pin (100)
+Jewels,Storm,6,100,1648438,1,7,Death Disabling Pin (100)
+Jewels,Storm,6,100,1648444,1,7,Death Punishing Pin (100)
+Jewels,Storm,6,100,1648439,1,7,Fire Disabling Pin (100)
+Jewels,Storm,6,100,1648445,1,7,Fire Punishing Pin (100)
+Jewels,Storm,6,100,1648440,1,7,Ice Disabling Pin (100)
+Jewels,Storm,6,100,1648446,1,7,Ice Punishing Pin (100)
+Jewels,Storm,6,100,1648441,1,7,Life Disabling Pin (100)
+Jewels,Storm,6,100,1648447,1,7,Life Punishing Pin (100)
+Jewels,Storm,6,100,1648442,1,7,Myth Disabling Pin (100)
+Jewels,Storm,6,100,1648448,1,7,Myth Punishing Pin (100)
+Jewels,Storm,6,140,1578399,1,9,Balance Disabling Pin (140)
+Jewels,Storm,6,140,1578405,1,9,Balance Punishing Pin (140)
+Jewels,Storm,6,140,1578400,1,9,Death Disabling Pin (140)
+Jewels,Storm,6,140,1578406,1,9,Death Punishing Pin (140)
+Jewels,Storm,6,140,1578401,1,9,Fire Disabling Pin (140)
+Jewels,Storm,6,140,1578407,1,9,Fire Punishing Pin (140)
+Jewels,Storm,6,140,1578402,1,9,Ice Disabling Pin (140)
+Jewels,Storm,6,140,1578408,1,9,Ice Punishing Pin (140)
+Jewels,Storm,6,140,1578403,1,9,Life Disabling Pin (140)
+Jewels,Storm,6,140,1578409,1,9,Life Punishing Pin (140)
+Jewels,Storm,6,140,1578404,1,9,Myth Disabling Pin (140)
+Jewels,Storm,6,140,1578410,1,9,Myth Punishing Pin (140)
+Jewels,Storm,6,170,1626137,1,12,Balance Disabling Pin (170)
+Jewels,Storm,6,170,1626143,1,12,Balance Punishing Pin (170)
+Jewels,Storm,6,170,1626138,1,12,Death Disabling Pin (170)
+Jewels,Storm,6,170,1626144,1,12,Death Punishing Pin (170)
+Jewels,Storm,6,170,1626139,1,12,Fire Disabling Pin (170)
+Jewels,Storm,6,170,1626145,1,12,Fire Punishing Pin (170)
+Jewels,Storm,6,170,1626140,1,12,Ice Disabling Pin (170)
+Jewels,Storm,6,170,1626146,1,12,Ice Punishing Pin (170)
+Jewels,Storm,6,170,1626141,1,12,Life Disabling Pin (170)
+Jewels,Storm,6,170,1626147,1,12,Life Punishing Pin (170)
+Jewels,Storm,6,170,1626142,1,12,Myth Disabling Pin (170)
+Jewels,Storm,6,170,1626148,1,12,Myth Punishing Pin (170)
+Jewels,Storm,6,190,1759734,1,14,Balance Disabling Pin (190)
+Jewels,Storm,6,190,1759740,1,14,Balance Punishing Pin (190)
+Jewels,Storm,6,190,1759735,1,14,Death Disabling Pin (190)
+Jewels,Storm,6,190,1759741,1,14,Death Punishing Pin (190)
+Jewels,Storm,6,190,1759736,1,14,Fire Disabling Pin (190)
+Jewels,Storm,6,190,1759742,1,14,Fire Punishing Pin (190)
+Jewels,Storm,6,190,1759737,1,14,Ice Disabling Pin (190)
+Jewels,Storm,6,190,1759743,1,14,Ice Punishing Pin (190)
+Jewels,Storm,6,190,1759738,1,14,Life Disabling Pin (190)
+Jewels,Storm,6,190,1759744,1,14,Life Punishing Pin (190)
+Jewels,Storm,6,190,1759739,1,14,Myth Disabling Pin (190)
+Jewels,Storm,6,190,1759745,1,14,Myth Punishing Pin (190)
+Jewels,Storm,7,50,1648664,1,5,Balance Resist Pin (50)
+Jewels,Storm,7,50,1648665,1,5,Fire Resist Pin (50)
+Jewels,Storm,7,50,1648666,1,5,Life Resist Pin (50)
+Jewels,Storm,7,50,1648642,1,5,Storm Mending Pin (50)
+Jewels,Storm,7,100,1648500,1,7,Balance Resist Pin (100)
+Jewels,Storm,7,100,1648501,1,7,Fire Resist Pin (100)
+Jewels,Storm,7,100,1648502,1,7,Life Resist Pin (100)
+Jewels,Storm,7,100,1648457,1,7,Storm Mending Pin (100)
+Jewels,Storm,7,140,1587350,1,9,Balance Resist Pin (140)
+Jewels,Storm,7,140,1587421,1,9,Fire Resist Pin (140)
+Jewels,Storm,7,140,1587422,1,9,Life Resist Pin (140)
+Jewels,Storm,7,140,1587012,1,9,Storm Mending Pin (140)
+Jewels,Storm,7,170,1713133,1,12,Storm Mending Pin (170)
+Jewels,Storm,8,50,1648638,1,5,Storm Accurate Pin (50)
+Jewels,Storm,8,80,1587357,1,5,Storm Accurate Pin (80)
+Jewels,Storm,8,140,1578423,1,9,Storm Conversion Pin (140)
+Jewels,Storm,8,150,1578590,1,9,Storm Conversion Pin (150)
+Jewels,Storm,8,160,1587400,1,9,Storm Conversion Pin (160)
+Jewels,Storm,8,170,1626040,1,12,Storm Conversion Pin (170)
+Jewels,Storm,8,180,1705870,1,12,Storm Conversion Pin (180)
+Jewels,Storm,8,190,1759754,1,14,Storm Accurate Pin (190)
+Jewels,Storm,8,190,1759761,1,14,Storm Conversion Pin (190)
+Reagents,All,1,0,1479458,90,3,Alchemical Extract
+Reagents,All,1,0,1479459,15,3,Alchemical Salts
+Reagents,All,1,0,1479460,5,6,Alchemical Crystals
+Reagents,All,1,0,1441398,1,3,Pure Aethyr
+Reagents,All,1,0,1522139,7,4,Paper Pulp
+Reagents,All,1,0,537974,1,2,Amber
+Reagents,All,1,0,537976,1,2,Braided Vine
+Reagents,All,1,0,537977,1,2,Vine
+Reagents,All,1,0,1317184,1,4,Sonic Spring
+Reagents,All,1,0,1504092,4,3,Karamelle Chunk
+Reagents,All,1,0,1504091,10,3,Toffee Bean
+Reagents,All,2,0,1340031,1,5,Mote of Beauty
+Reagents,All,2,0,1340032,1,5,Mote of Severity
+Reagents,All,2,0,1340030,1,5,Mote of Wisdom
+Reagents,All,2,0,1340033,1,6,Mote of Eternity
+Reagents,All,2,0,1359495,1,8,Mote of Transport
+Reagents,All,3,0,1592262,10,3,Aqua Fortis
+Reagents,All,3,0,1592263,10,5,Aqua Regia
+Reagents,All,3,0,1592264,5,6,Aqua Vitae
+Reagents,All,3,0,1592259,5,2,Swamp Moss
+Reagents,All,3,0,1592260,5,4,Marsh Moss
+Reagents,All,3,0,1592261,5,6,Bayou Moss
+Reagents,All,3,0,1479416,5,2,Magical Clay
+Reagents,All,3,0,1479418,5,4,Marvelous Clay
+Reagents,All,3,0,1479419,5,6,Magnificent Clay
+Reagents,All,3,0,1479713,5,2,Time Lime
+Reagents,All,3,0,1479714,5,4,Alternate Time Lime
+Reagents,All,3,0,1479715,5,6,Parallel Time Limes
+Reagents,All,3,0,1507855,5,2,Peat
+Reagents,All,3,0,1507854,5,4,Fortified Peat
+Reagents,All,3,0,1507853,5,6,Enriched Peat
+Reagents,All,3,0,1616884,5,2,Library Scroll
+Reagents,All,3,0,1616885,5,4,Library Pamphlet
+Reagents,All,3,0,1616886,5,6,Library Book
+Reagents,All,3,0,1522022,5,2,Steerage Ticket
+Reagents,All,3,0,1522023,5,4,Coach Ticket
+Reagents,All,3,0,1522024,5,6,First Class Ticket
+Reagents,All,3,0,1688122,5,2,1st Ed. Rulebook
+Reagents,All,3,0,1688123,5,4,2nd Ed. Rulebook
+Reagents,All,3,0,1688124,5,6,3rd Ed. Rulebook
+Reagents,All,3,0,1718548,5,2,Bronze Monkey Idol
+Reagents,All,3,0,1718550,5,4,Silver Monkey Idol
+Reagents,All,3,0,1718549,5,6,Gold Monkey Idol
+Reagents,All,4,0,1607833,10,4,Malistaire's Whisker
+Reagents,All,4,0,1659475,10,4,Shadow Webbing
+Reagents,All,4,0,1688838,10,4,Aethyr Crystal
+Reagents,All,4,0,1721156,10,4,Nothing
+Reagents,All,5,0,1607539,25,6,Xibalba Shard
+Reagents,All,5,0,1659474,25,6,Daemon Fragment
+Reagents,All,5,0,1692683,25,3,Attunement Chips
+Reagents,All,5,0,1728135,25,3,Sakura Petals
+Spellements,Balance,1,0,1552021,25,3,Locust Swarm
+Spellements,Balance,1,0,1494690,25,3,Scarab
+Spellements,Balance,1,0,1494691,25,3,Scorpion
+Spellements,Balance,1,0,1504197,25,3,Steal Pip
+Spellements,Balance,1,20,1507420,25,3,Elemental Golem
+Spellements,Balance,1,20,1614244,25,3,Sandstorm
+Spellements,Balance,2,30,1605755,25,3,Dyvim's Resurgence
+Spellements,Balance,2,30,1552050,25,3,Gearhead Destroyer
+Spellements,Balance,2,30,1699146,25,3,Judgement
+Spellements,Balance,2,30,1551167,25,3,Loremaster
+Spellements,Balance,2,30,1507398,25,3,Ninja Piglets
+Spellements,Balance,2,30,1492526,25,3,Spectral Blast
+Spellements,Balance,2,30,1505300,25,3,Spiritual Tribunal
+Spellements,Balance,3,40,1659644,25,3,Brave Sir Badger
+Spellements,Balance,3,40,1721967,25,3,Pops' Knuckles
+Spellements,Balance,3,40,1528514,25,3,Samoorai
+Spellements,Balance,3,40,1528534,25,3,Savage Paw
+Spellements,Balance,4,50,1552061,25,3,Hydra
+Spellements,Balance,4,50,1507419,25,3,Iron Curse
+Spellements,Balance,4,50,1528003,25,3,Obsidian Colossus
+Spellements,Balance,4,50,1640625,25,3,Power Nova
+Spellements,Balance,5,60,1640626,25,3,Ra
+Spellements,Balance,5,70,1640634,25,3,Chimera
+Spellements,Balance,5,90,1640627,25,3,King Artorius
+Spellements,Balance,5,90,1640635,25,3,Sabertooth
+Spellements,Balance,5,90,1699147,25,3,Terminus' Strike
+Spellements,Balance,6,100,1621061,1,6,Gaze of Fate
+Spellements,Balance,6,100,1702865,1,6,Shadow of Fate
+Spellements,Balance,6,110,1702867,25,3,Nested Darkness
+Spellements,Balance,6,110,1688492,25,3,Nested Fury
+Spellements,Balance,6,120,1702869,25,3,Abyssal Wurm
+Spellements,Balance,6,120,1688482,25,3,Sand Wurm
+Spellements,Balance,7,130,1492247,25,3,Daybreaker
+Spellements,Balance,7,130,1492249,25,3,Nightbringer
+Spellements,Balance,7,130,1688398,25,3,Scion of Balance
+Spellements,Balance,7,140,1702866,25,3,Boxenspiel
+Spellements,Balance,7,140,1504146,25,3,Mockenspiel
+Spellements,Balance,7,150,1702868,25,3,Eldritch Checkmate
+Spellements,Balance,7,150,1537718,25,3,Old One's Endgame
+Spellements,Balance,8,160,1580235,25,3,Scales of Destiny
+Spellements,Balance,8,170,1669485,25,3,Chameleon Clash
+Spellements,Balance,8,170,1621727,25,3,Rainbow Serpent
+Spellements,Balance,8,180,1702864,25,3,Reverse-Fortune
+Spellements,Balance,8,180,1702603,25,3,Wheel of Fortune
+Spellements,Balance,8,190,1779073,25,3,Eldritch Ritual
+Spellements,Death,1,0,1552022,25,3,Banshee
+Spellements,Death,1,0,1494689,25,3,Dark Sprite
+Spellements,Death,1,0,1494692,25,3,Ghoul
+Spellements,Death,1,20,1507422,25,3,Dream Golem
+Spellements,Death,1,20,1699145,25,3,Poison
+Spellements,Death,2,30,1605754,25,3,Kiiii-yaaaa!
+Spellements,Death,2,30,1505299,25,3,Ship of Fools
+Spellements,Death,2,30,1552051,25,3,Vampire
+Spellements,Death,3,40,1528524,25,3,Deer Knight
+Spellements,Death,3,40,1557317,25,3,Headless Horseman
+Spellements,Death,3,40,1721978,25,3,Jacques Scratches!
+Spellements,Death,3,40,1528544,25,3,Lord of Night
+Spellements,Death,3,40,1607673,25,3,Monk of Mourning
+Spellements,Death,3,40,1552057,25,3,Skeletal Pirate
+Spellements,Death,4,50,1507421,25,3,Crimson Phantom
+Spellements,Death,4,50,1507512,25,3,Monster Mash
+Spellements,Death,4,50,1640636,25,3,Scarecrow
+Spellements,Death,4,50,1552062,25,3,Wraith
+Spellements,Death,5,60,1640637,25,3,Skeletal Dragon
+Spellements,Death,5,70,1640638,25,3,Dr. Von's Monster
+Spellements,Death,5,90,1640639,25,3,Avenging Fossil
+Spellements,Death,5,90,1640628,25,3,King Artorius
+Spellements,Death,5,90,1699144,25,3,Pluto's Peril
+Spellements,Death,6,100,1621064,1,6,Call of Khrulhu
+Spellements,Death,6,100,1702870,1,6,From Beyond
+Spellements,Death,6,110,1702875,25,3,Sorrow's Shadow
+Spellements,Death,6,110,1688494,25,3,Winged Sorrow
+Spellements,Death,6,120,1688487,25,3,Qismah's Curse
+Spellements,Death,6,120,1702872,25,3,Qismah's Wrath
+Spellements,Death,7,130,1492247,25,3,Daybreaker
+Spellements,Death,7,130,1492249,25,3,Nightbringer
+Spellements,Death,7,130,1688399,25,3,Scion of Death
+Spellements,Death,7,140,1702873,25,3,Dark Hunger
+Spellements,Death,7,140,1504149,25,3,Snack Attack
+Spellements,Death,7,150,1702871,25,3,Grim Irredeemer
+Spellements,Death,7,150,1492426,25,3,Grim Reader
+Spellements,Death,8,160,1580232,25,3,Gravestorm
+Spellements,Death,8,170,1674177,25,3,Anubis
+Spellements,Death,8,170,1621733,25,3,Wobbegong Frenzy
+Spellements,Death,8,180,1702505,25,3,Mortality
+Spellements,Death,8,180,1702874,25,3,Reverse-Mortality
+Spellements,Death,8,190,1779072,25,3,Ravenous Swarm
+Spellements,Fire,1,0,1492248,25,3,Fire Cat
+Spellements,Fire,1,0,1494693,25,3,Fire Elf
+Spellements,Fire,1,0,1552045,25,3,Sunbird
+Spellements,Fire,1,20,1507424,25,3,Glacial Golem
+Spellements,Fire,1,20,1688780,25,3,Heck Hound
+Spellements,Fire,2,30,1528497,25,3,Brimstone Revenant
+Spellements,Fire,2,30,1552052,25,3,Immolate
+Spellements,Fire,2,30,1479641,25,3,Krampus
+Spellements,Fire,2,30,1614245,25,3,Meteor Strike
+Spellements,Fire,3,40,1659643,25,3,A-baahh-calypse
+Spellements,Fire,3,40,1607043,25,3,Burning Rampage
+Spellements,Fire,3,40,1528554,25,3,Hephaestus
+Spellements,Fire,3,40,1742018,25,3,Jackall & Hound
+Spellements,Fire,3,40,1505298,25,3,Nautilus Unleashed
+Spellements,Fire,3,40,1552058,25,3,Phoenix
+Spellements,Fire,3,40,1605749,25,3,Whitehart Fire
+Spellements,Fire,4,50,1640640,25,3,Fire Dragon
+Spellements,Fire,4,50,1552063,25,3,Helephant
+Spellements,Fire,4,50,1528005,25,3,Inferno Salamander
+Spellements,Fire,4,50,1507423,25,3,Naphtha Scarab
+Spellements,Fire,5,60,1640641,25,3,Efreet
+Spellements,Fire,5,70,1640642,25,3,Rain of Fire
+Spellements,Fire,5,90,1699143,25,3,Fires of Mars
+Spellements,Fire,5,90,1640629,25,3,King Artorius
+Spellements,Fire,5,90,1640643,25,3,Sun Serpent
+Spellements,Fire,6,100,1621066,1,6,Fire From Above
+Spellements,Fire,6,100,1702877,1,6,Night Raid
+Spellements,Fire,6,110,1688489,25,3,Raging Bull
+Spellements,Fire,6,110,1702879,25,3,Wicked Bull
+Spellements,Fire,6,120,1688486,25,3,Scorching Scimitars
+Spellements,Fire,6,120,1702880,25,3,Shade Scimitars
+Spellements,Fire,7,130,1492247,25,3,Daybreaker
+Spellements,Fire,7,130,1492249,25,3,Nightbringer
+Spellements,Fire,7,130,1688320,25,3,Scion of Fire
+Spellements,Fire,7,140,1504150,25,3,S'more Machine
+Spellements,Fire,7,140,1702881,25,3,Tenebrous Trebuchet
+Spellements,Fire,7,150,1492425,25,3,Blast Off!
+Spellements,Fire,7,150,1702876,25,3,Into Darkness
+Spellements,Fire,8,160,1580229,25,3,Glimpse of Infinity
+Spellements,Fire,8,170,1669481,25,3,Ammut
+Spellements,Fire,8,170,1621734,25,3,Phantasmania!
+Spellements,Fire,8,180,1702878,25,3,Reverse-Chariot
+Spellements,Fire,8,180,1702602,25,3,The Chariot
+Spellements,Fire,8,190,1779067,25,3,Flamelash Squid
+Spellements,Ice,1,0,1552047,25,3,Evil Snowman
+Spellements,Ice,1,0,1494687,25,3,Frost Beetle
+Spellements,Ice,1,0,1494694,25,3,Snow Serpent
+Spellements,Ice,1,20,1699142,25,3,Frostbite
+Spellements,Ice,1,20,1507426,25,3,Volcanic Golem
+Spellements,Ice,2,30,1507393,25,3,Angry Snowpig
+Spellements,Ice,2,30,1614247,25,3,Blizzard
+Spellements,Ice,2,30,1505297,25,3,Celestial Intervention
+Spellements,Ice,2,30,1659645,25,3,Ice Elemental
+Spellements,Ice,2,30,1552053,25,3,Ice Wyvern
+Spellements,Ice,3,40,1552004,25,3,Blight Hound
+Spellements,Ice,3,40,1605750,25,3,Deermouse Trap
+Spellements,Ice,3,40,1528519,25,3,Handsome Fomori
+Spellements,Ice,3,40,1721990,25,3,Ratstabber
+Spellements,Ice,3,40,1492250,25,3,Reindeer Knight
+Spellements,Ice,4,50,1552064,25,3,Colossus
+Spellements,Ice,4,50,1640644,25,3,Frost Giant
+Spellements,Ice,4,50,1528002,25,3,Frostfeather
+Spellements,Ice,4,50,1507425,25,3,Thieving Dragon
+Spellements,Ice,4,50,1528539,25,3,Winter Moon
+Spellements,Ice,5,60,1640645,25,3,Snow Angel
+Spellements,Ice,5,70,1640646,25,3,Woolly Mammoth
+Spellements,Ice,5,90,1640630,25,3,King Artorius
+Spellements,Ice,5,90,1640647,25,3,Lord of Winter
+Spellements,Ice,5,90,1699141,25,3,Neptune's Fury
+Spellements,Ice,6,100,1621068,1,6,Abominable Weaver
+Spellements,Ice,6,100,1702882,1,6,Dark Weaver
+Spellements,Ice,6,110,1702887,25,3,Snow No Mercy
+Spellements,Ice,6,110,1688490,25,3,Snowball Barrage
+Spellements,Ice,6,120,1688488,25,3,Climaclysm
+Spellements,Ice,6,120,1702883,25,3,Dark Age
+Spellements,Ice,7,130,1492247,25,3,Daybreaker
+Spellements,Ice,7,130,1492249,25,3,Nightbringer
+Spellements,Ice,7,130,1688400,25,3,Scion of Ice
+Spellements,Ice,7,140,1702886,25,3,Shadowhorn
+Spellements,Ice,7,140,1504148,25,3,Shatterhorn
+Spellements,Ice,7,150,1702885,25,3,Evil Freeze Ray
+Spellements,Ice,7,150,1535581,25,3,Freeze Ray
+Spellements,Ice,8,160,1580231,25,3,Deathly Depths
+Spellements,Ice,8,170,1621745,25,3,Count Croakula
+Spellements,Ice,8,170,1674173,25,3,Shu
+Spellements,Ice,8,180,1702884,25,3,Reverse-Hierophant
+Spellements,Ice,8,180,1702727,25,3,The Hierophant
+Spellements,Ice,8,190,1779068,25,3,Great Tri-Roga
+Spellements,Life,1,0,1494695,25,3,Imp
+Spellements,Life,1,0,1494688,25,3,Leprechaun
+Spellements,Life,1,0,1552048,25,3,Nature's Wrath
+Spellements,Life,1,20,1507416,25,3,Legend Golem
+Spellements,Life,2,30,1528498,25,3,Luminous Weaver
+Spellements,Life,2,30,1507388,25,3,Pigsie
+Spellements,Life,2,30,1507378,25,3,Ratatoskr's Spin
+Spellements,Life,2,30,1626279,25,3,Regenerate
+Spellements,Life,2,30,1552054,25,3,Seraph
+Spellements,Life,3,40,1605753,25,3,Burrowing Bane
+Spellements,Life,3,40,1530094,25,3,Camp Bandit
+Spellements,Life,3,40,1552005,25,3,Earth Walker
+Spellements,Life,3,40,1528509,25,3,Goat Monk
+Spellements,Life,3,40,1721977,25,3,Whiplash
+Spellements,Life,4,50,1552065,25,3,Centaur
+Spellements,Life,4,50,1640648,25,3,Forest Lord
+Spellements,Life,4,50,1507415,25,3,Infestation
+Spellements,Life,4,50,1607045,25,3,Sacred Charge
+Spellements,Life,4,50,1528004,25,3,Sprite Swarm
+Spellements,Life,5,60,1640649,25,3,Rebirth
+Spellements,Life,5,70,1640650,25,3,Gnomes!
+Spellements,Life,5,90,1640631,25,3,King Artorius
+Spellements,Life,5,90,1699140,25,3,Phoebus' Will
+Spellements,Life,5,90,1640651,25,3,Spinysaur
+Spellements,Life,6,100,1621071,1,6,Hungry Caterpillar
+Spellements,Life,6,100,1702890,1,6,Moody Caterpillar
+Spellements,Life,6,110,1688493,25,3,Wings of Fate
+Spellements,Life,6,110,1702893,25,3,Wings of Night
+Spellements,Life,6,120,1702891,25,3,Delphic Lamassu
+Spellements,Life,6,120,1688485,25,3,Lamassu
+Spellements,Life,7,130,1492247,25,3,Daybreaker
+Spellements,Life,7,130,1492249,25,3,Nightbringer
+Spellements,Life,7,130,1688401,25,3,Scion of Life
+Spellements,Life,7,140,1702889,25,3,Grim Grrnadier
+Spellements,Life,7,140,1504151,25,3,Grrnadier
+Spellements,Life,7,150,1492428,25,3,Lord of the Jungle
+Spellements,Life,7,150,1702892,25,3,Lord of the Wilds
+Spellements,Life,8,160,1580230,25,3,Starspawn
+Spellements,Life,8,170,1674176,25,3,Taweret
+Spellements,Life,8,170,1621758,25,3,Zand the Bandit
+Spellements,Life,8,180,1702888,25,3,Reverse-World
+Spellements,Life,8,180,1702329,25,3,The World
+Spellements,Life,8,190,1779071,25,3,Resurrected Lament
+Spellements,Myth,1,0,1494696,25,3,Blood Bat
+Spellements,Myth,1,0,1552049,25,3,Cyclops
+Spellements,Myth,1,0,1494697,25,3,Troll
+Spellements,Myth,1,20,1507418,25,3,Ether Golem
+Spellements,Myth,2,30,1552231,25,3,Cyclops Minion
+Spellements,Myth,2,30,1614246,25,3,Humongofrog
+Spellements,Myth,2,30,1528499,25,3,Keeper of the Flame
+Spellements,Myth,2,30,1530093,25,3,Splashsquatch
+Spellements,Myth,2,30,1659646,25,3,Wreckin' Ettin
+Spellements,Myth,3,40,1548542,25,3,Athena Battle Sight
+Spellements,Myth,3,40,1507373,25,3,Grendel's Amends
+Spellements,Myth,3,40,1605752,25,3,Hero of Khrysalis
+Spellements,Myth,3,40,1721988,25,3,Mark of Meowiarty
+Spellements,Myth,3,40,1552059,25,3,Minotaur
+Spellements,Myth,4,50,1528006,25,3,Golem: Taunt
+Spellements,Myth,4,50,1528504,25,3,Ninja Pigs
+Spellements,Myth,4,50,1640652,25,3,Orthrus
+Spellements,Myth,4,50,1552006,25,3,Stone Colossus
+Spellements,Myth,4,50,1507417,25,3,Vermin Virtuoso
+Spellements,Myth,5,60,1640653,25,3,Medusa
+Spellements,Myth,5,70,1640654,25,3,Basilisk
+Spellements,Myth,5,90,1640655,25,3,Celestial Calendar
+Spellements,Myth,5,90,1640632,25,3,King Artorius
+Spellements,Myth,5,90,1699139,25,3,Saturn's Reaping
+Spellements,Myth,6,100,1702898,1,6,Cursed Colossus
+Spellements,Myth,6,100,1621076,1,6,Mystic Colossus
+Spellements,Myth,6,110,1702895,25,3,Hex House
+Spellements,Myth,6,110,1688495,25,3,Witch's House Call
+Spellements,Myth,6,120,1702897,25,3,Serpent Beguiler
+Spellements,Myth,6,120,1688484,25,3,Snake Charmer
+Spellements,Myth,7,130,1492247,25,3,Daybreaker
+Spellements,Myth,7,130,1492249,25,3,Nightbringer
+Spellements,Myth,7,130,1688402,25,3,Scion of Myth
+Spellements,Myth,7,140,1702899,25,3,Tatzlewurm Horror
+Spellements,Myth,7,140,1519005,25,3,Tatzlewurm Terror
+Spellements,Myth,7,150,1702894,25,3,Bale Barbarian
+Spellements,Myth,7,150,1492429,25,3,Barbarian's Saga
+Spellements,Myth,8,160,1580234,25,3,Improbable Gaze
+Spellements,Myth,8,170,1621755,25,3,Drop Bear Fury
+Spellements,Myth,8,170,1674175,25,3,Thoth
+Spellements,Myth,8,180,1702896,25,3,Reverse-Emperor
+Spellements,Myth,8,180,1702473,25,3,The Emperor
+Spellements,Myth,8,190,1779070,25,3,Akashic Library
+Spellements,Storm,1,0,1494698,25,3,Lightning Bats
+Spellements,Storm,1,0,1552046,25,3,Storm Shark
+Spellements,Storm,1,0,1494699,25,3,Thunder Snake
+Spellements,Storm,1,20,1507428,25,3,Thermic Golem
+Spellements,Storm,2,30,1530081,25,3,Beary Surprise
+Spellements,Storm,2,30,1552056,25,3,Kraken
+Spellements,Storm,2,30,1528549,25,3,Queen Calypso
+Spellements,Storm,3,40,1528529,25,3,Catalan
+Spellements,Storm,3,40,1607044,25,3,Catch of the Day
+Spellements,Storm,3,40,1721999,25,3,Clean Sweep
+Spellements,Storm,3,40,1507399,25,3,Hammer of Thor
+Spellements,Storm,3,40,1605751,25,3,Revolutionary's Strike
+Spellements,Storm,3,40,1552060,25,3,Stormzilla
+Spellements,Storm,4,50,1640659,25,3,Storm Lord
+Spellements,Storm,4,50,1528007,25,3,Thunderman
+Spellements,Storm,4,50,1552066,25,3,Triton
+Spellements,Storm,5,60,1640658,25,3,Leviathan
+Spellements,Storm,5,60,1507427,25,3,Stormwing
+Spellements,Storm,5,70,1640657,25,3,Sirens
+Spellements,Storm,5,90,1699138,25,3,Jupiter's Might
+Spellements,Storm,5,90,1640633,25,3,King Artorius
+Spellements,Storm,5,90,1640656,25,3,Storm Owl
+Spellements,Storm,6,100,1702901,1,6,Gloambugs!
+Spellements,Storm,6,100,1621077,1,6,Glowbug Squall
+Spellements,Storm,6,110,1702904,25,3,Rusalka's Flood
+Spellements,Storm,6,110,1688491,25,3,Rusalka's Wrath
+Spellements,Storm,6,120,1688483,25,3,Iron Sultan
+Spellements,Storm,6,120,1702903,25,3,Shadow Sultan
+Spellements,Storm,7,130,1492247,25,3,Daybreaker
+Spellements,Storm,7,130,1492249,25,3,Nightbringer
+Spellements,Storm,7,130,1688403,25,3,Scion of Storm
+Spellements,Storm,7,140,1702905,25,3,Shade of Musicology
+Spellements,Storm,7,140,1504147,25,3,Sound of Musicology
+Spellements,Storm,7,150,1492430,25,3,Dark & Stormy
+Spellements,Storm,7,150,1702900,25,3,Fear of the Dark
+Spellements,Storm,8,160,1580233,25,3,Tree of Strife
+Spellements,Storm,8,170,1621751,25,3,Bunyip's Rage
+Spellements,Storm,8,170,1674174,25,3,Heqet
+Spellements,Storm,8,180,1702902,25,3,Reverse-Tower
+Spellements,Storm,8,180,1702368,25,3,The Tower
+Spellements,Storm,8,190,1779069,25,3,Hurricane

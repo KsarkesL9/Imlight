@@ -62,7 +62,7 @@ internal static class CommandGuide {
             Imlight("Run speed", ".mod speed <multiplier>", QA, "Changes how fast you run, such as .mod speed 3. Use .mod speed 1 for normal."),
             Imlight("Give item", ".mod additem <item ID>", QA, "Puts an item in your backpack. Find the ID by searching for the item in Ahziael's Lookup tab, or with .lookup."),
             Imlight("Give pet snack", ".mod addsnack <item ID>", QA, "Puts a pet snack in your snack bag."),
-            Imlight("Give reagent", ".mod addreagent <item ID>", QA, "Puts a crafting reagent in your reagent bag."),
+            Imlight("Give reagent", ".mod addreagent <item ID> [count]", QA, "Puts a crafting reagent in your reagent bag."),
             Imlight("Change name", ".mod name <new name>", QA, "Changes the name shown over your character. Log out and back in to see it."),
             Imlight("Change badge", ".mod badge <badge text>", QA, "Changes the badge shown under your name. Log out and back in to see it."),
             Imlight("Add gold", ".mod addgold <amount>", QA, "Gives your character gold."),

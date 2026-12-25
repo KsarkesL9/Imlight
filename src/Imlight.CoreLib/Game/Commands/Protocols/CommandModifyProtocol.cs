@@ -358,9 +358,12 @@ internal class CommandModifyProtocol : CommandProtocol {
 
     [Command("addreagent")]
     [AuthRequired(AuthLevel.QualityAssurance)]
-    private void AddReagentCommand(string templateId) {
-        // Try to parse the item id.
-        if (!ulong.TryParse(templateId, out var templateIdLong)) {
+    private void AddReagentCommand([Remainder] string idAndCount) {
+        // Try to parse the item id and how many (1 when left out).
+        var words = idAndCount.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+        var count = 1;
+        if (words.Length is 0 or > 2 || !ulong.TryParse(words[0], out var templateIdLong)
+            || (words.Length == 2 && (!int.TryParse(words[1], out count) || count is < 1 or > 999))) {
             InformSenderClient("Invalid item id.");
 
             return;
@@ -381,7 +384,7 @@ internal class CommandModifyProtocol : CommandProtocol {
             return;
         }
 
-        var addedReagentSuccess = Context.Character.AddReagent(templateIdLong, out var reagentObj);
+        var addedReagentSuccess = Context.Character.AddReagents((uint) templateIdLong, count, out var reagentObj) > 0;
         if (!addedReagentSuccess) {
             InformSenderClient("Could not add reagent to reagent bag.");
 
@@ -417,7 +420,7 @@ internal class CommandModifyProtocol : CommandProtocol {
         };
         Context.SessionActor.Tell(updateMessage, null);
 
-        InformSenderClient($"Added reagent {reagentObj.m_debugName} to reagent bag.");
+        InformSenderClient($"Added {count} of reagent {reagentObj.m_debugName} to reagent bag.");
     }
 
     [Command("name")]

@@ -284,6 +284,10 @@ internal class DailyAssignmentService(SessionActor sessionActor) : MessageServic
             ItemTemplateID = 0,
         });
         Reply($"Daily Assignment done! Day {streak} of your streak: {given}.");
+        if (Imlight.CoreLib.Game.Crafting.PatchlingRewards.Give(SessionActor.ActorRef, wizard, Imlight.CoreLib.Game.Crafting.PatchlingRewards.DailyAmount) is { } full) {
+            Reply(full);
+        }
+
         Imlight.CoreLib.Game.Events.ClassProjects.Record(SessionActor.ActorRef, wizard, Imcodec.ObjectProperty.TypeCache.ClassProjectActivityType.CPT_DailyQuest);
     }
 

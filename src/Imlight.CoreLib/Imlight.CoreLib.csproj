@@ -25,6 +25,8 @@
     <ItemGroup>
         <!-- The Manager's BROKEN / PARTLY check of spell cards, so the bots skip the same broken cards Ahziael marks. -->
         <Compile Include="..\Imlight.Setup\SpellSupport.cs" Link="Shared\SpellSupport.cs" />
+        <!-- The new game files of Patches' gear crafting (Game/Crafting/PatchesGear.cs). -->
+        <EmbeddedResource Include="..\..\tools\patches-gear\Patches.wad" LogicalName="Patches.wad" />
     </ItemGroup>
 
     <!--

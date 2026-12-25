@@ -677,6 +677,15 @@ internal static class Crafting {
             quantity = Math.Min(quantity, free);
         }
 
+        // Patches' reagents and spellements: what does not fit in the bag's stack would be lost, so fewer are made.
+        if (PatchesGear.MakesOf(name) is { } pack) {
+            var have = alchemy.GetReagent(recipe.m_itemID.MParts.TemplateId)?.m_quantity ?? 0;
+            quantity = Math.Min(quantity, (999 - have) / pack);
+            if (quantity <= 0) {
+                return new(CraftError.NothingMade, "Your reagent bag has no room for more of these.");
+            }
+        }
+
         var needs = NeedsOf(id, recipe, quantity);
         var missing = needs.Where(need => Has(wizard, need) < need.Count).ToList();
         if (missing.Count > 0) {
@@ -881,6 +890,11 @@ internal static class Crafting {
         // The Manager's Recipes tab can make it give something else, and more than one per craft (RecipeChanges).
         var change = RecipeChanges.Of(recipeId);
         quantity *= Math.Max(1, change?.MakesCount ?? 1);
+        // Bought from Patches, so exactly as many as the recipe says: the Double Reagents bonus is for what is found.
+        if (change is null && PatchesGear.MakesOf(recipe.m_recipeName) is { } pack) {
+            return (0, LootGranter.GrantReagent(session, wizard, itemId, quantity * pack));
+        }
+
         if (change?.MakesId is { } makes and > 0) {
             CoreTemplate makesTemplate = null;
             try {

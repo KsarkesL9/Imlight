@@ -97,6 +97,11 @@ internal sealed class PathMovementComponent(ZoneEntity entity) : ZoneEntityCompo
             return;
         }
 
+        // An NPC of the Customs tab with a creature's look has no ZonePath either: it was deleted a few seconds after it spawned.
+        if (Imlight.CoreLib.Game.World.CustomNpcs.IsCustomTag(Entity.Info?.m_zoneTag)) {
+            return;
+        }
+
         var pathBehavior = Entity.Template.m_behaviors.OfType<PathBehaviorTemplate>().First();
         var pathMovementBehavior = Entity.Template.m_behaviors.OfType<PathMovementBehaviorTemplate>().First();
 

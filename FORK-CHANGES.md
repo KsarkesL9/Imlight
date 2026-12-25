@@ -26,13 +26,9 @@ The license stays the same: [GNU AGPL v3.0](LICENSE). The changes were made with
   | `.trio leave` | Sends the helpers away |
 
   For the preset levels you can write your own decks in `Config/trio-decks.json`: `{"Storm 60": {"<card ID>": <copies>}}`.
-- **A helpers' button in battle.** An icon under the friends button opens a window in the game: choose schools, level and who picks the cards, then Call or Dismiss. It comes up by itself in every PvE battle. The game runs scripts from its own archive only, so with the game and server closed, run this once in the server's folder, and again after a game update (`-Remove` undoes it; do that before playing on the official server):
+- **Patches the Sock Unicorn crafts the gear players really use.** Patches stands in The Commons, near the arrival point, and crafts gear for your own school in sixteen tabs in order of level, from level 1 to Sinek gear (level 190). There are hats, robes, boots, wands, athames, amulets, rings and decks, also ones the game sells only for Crowns, such as the mastery amulets of the other schools. A second option of the menu (Jewel Shop) crafts jewels, pet jewels and pins for your school, a third (Reagent Shop) the rare crafting reagents that neither a shop nor the Bazaar sells, some in packs, and a fourth (Spellements) the Spellements of every upgradable spell of your school and of the two Sun spells: 25 for 3 Golden Patchlings, or 1 for 6 where one is all an upgrade takes. Every recipe costs only Golden Patchlings, a new reagent of this server that cannot be traded or sold. Playing gives them: 4 for a battle with a boss (1 if it is far below your level), 1 for half of the other battles, 1 for each quest a character finishes for the first time and 10 for the Daily Assignment. The amounts are in `Imlight.ini` under `[Patchlings]`. Testers and admins can also use `.mod addreagent 90000001 <count>`.
 
-  ```
-  powershell -ExecutionPolicy Bypass -File Source/tools/trio-button/install.ps1
-  ```
-
-  Without it nothing changes in the game, and `.trio` works as before.
+  The reagent, the recipes and their texts are new game files, so **each player's game needs them**: close the game, then run [tools/patches-gear/install.ps1](tools/patches-gear/install.ps1) (`-Remove` takes them out; `-Wad <path to Root.wad>` for a computer without the server). Run it again after a game update, and take it out before playing on the official server. To update the helpers' button (`tools/trio-button`), take Patches out first and put it back after. The items and prices are in `tools/patches-gear/items.csv` (gear) and `extras.csv` (jewels, pins, reagents and spellements); `make-pack.py` turns them into the game files.
 - **Pins of other schools with `.jewel add`.** The command (for testers and admins) can put another school's pin in a pin socket. Your own school's pin still comes first, and jewels keep their school rule.
 - **Katherine RockHammer sells more.** 257 jewels instead of 18, and a new equipment shop with 439 items.
 - **Its own app and updates.** `ImlightManager.exe` from this fork builds and updates the server from here, and says in its title that it is modified. Versions are numbered 0.(Niduus's release).(this fork's release): 0.997.1 is the first one based on 0.10.997.
@@ -48,10 +44,11 @@ The license stays the same: [GNU AGPL v3.0](LICENSE). The changes were made with
 
 ## Checks
 
-[tools/fork-checks](tools/fork-checks) holds three small programs that test these changes against an installed server that has started at least once. Copy the three folders into `ImlightManager/Trio`, then run them from `ImlightManager`, one at a time (they have short time limits):
+[tools/fork-checks](tools/fork-checks) holds four small programs that test these changes against an installed server that has started at least once. Copy the four folders into `ImlightManager/Trio`, then run them from `ImlightManager`, one at a time (they have short time limits):
 
 ```
 dotnet run --project Trio/QuestStart/Check.csproj -c Release -- quests.txt
 dotnet run --project Trio/ManualCheck/Check.csproj -c Release -- Server/bots/Imlight.Bots.dll
 dotnet run --project Trio/Review/Check.csproj -c Release -- Server/bots/Imlight.Bots.dll
+dotnet run --project Trio/PatchesGear/Check.csproj -c Release -- Source/tools/patches-gear/items.csv
 ```

@@ -2795,6 +2795,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         var runCount = IsZoneDungeonQuest(wizard, questInstance.QuestName)
             ? wizard.GetQuestRegistryValue(questInstance.QuestName, QUEST_COMPLETED_ENTRY)
             : 0UL;
+        var doneBefore = wizard.HasCompletedQuest(questInstance.QuestName);
 
         if (!wizard.CompleteQuest(questInstance.QuestName)) {
             Logger.Error("Failed to complete quest '{0}' for player '{1}'",
@@ -2866,6 +2867,10 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 QuestID = questInstance.ID,
                 LootList = spellRewardData
             });
+        }
+
+        if (Imlight.CoreLib.Game.Crafting.PatchlingRewards.Give(SessionActor.ActorRef, wizard, Imlight.CoreLib.Game.Crafting.PatchlingRewards.ForQuest(wizard, questInstance.QuestName, doneBefore)) is { } full) {
+            InformGameClient(full);
         }
 
         // The worn pet gets a little XP for every finished quest ([Pets] QuestXp, 4 by default).

@@ -244,6 +244,7 @@ internal class CombatService(SessionActor sessionActor) : MessageService(session
         PetCombatXp.Award(SessionActor.ActorRef, GetActiveGameObject(), GetActiveWizard());
 
         GrantMobLoot(message.MobLootKeys ?? message.MobTemplateIds, Math.Max(1, message.AllyCharIds?.Length ?? 1), message.CountedRounds);
+        GrantPatchlings(message.MobLootKeys ?? message.MobTemplateIds);
         // A pet worn that is Ancient or older can find a Pet Talent Token.
         Imlight.CoreLib.Game.Pet.PetTokens.GrantBattleDrop(SessionActor.ActorRef, GetActiveWizard());
         TeachSpellAfterBattle();
@@ -282,6 +283,14 @@ internal class CombatService(SessionActor sessionActor) : MessageService(session
         var result = Imlight.CoreLib.Game.Spells.SpellTeacher.TryTeach(SessionActor.ActorRef, wizard, pick.TemplateId, randomize: false);
         if (result == Imlight.CoreLib.Game.Spells.SpellTeachResult.Learned) {
             InformGameClient($"Randomizer: you learned {pick.Name} from that battle!");
+        }
+    }
+
+    private void GrantPatchlings(ulong[] defeated) {
+        var wizard = GetActiveWizard();
+        var amount = Imlight.CoreLib.Game.Crafting.PatchlingRewards.ForBattle(defeated, wizard.MagicSchoolBehavior.Level, Random.Shared.NextDouble() * 100);
+        if (Imlight.CoreLib.Game.Crafting.PatchlingRewards.Give(SessionActor.ActorRef, wizard, amount) is { } full) {
+            InformGameClient(full);
         }
     }
 

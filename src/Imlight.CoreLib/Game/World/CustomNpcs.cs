@@ -5,7 +5,8 @@
  * The file is a list. Each entry is one NPC:
  *   Id          its number (1, 2, 3...). It gives the NPC's zone tag (CustomNpc_<Id>) and so its global id.
  *   Name        the name over its head.
- *   Kind        Vendor (a shop) or Trainer (a spell list).
+ *   Kind        Vendor (a shop), Trainer (a spell list) or Crafter (Patches' gear crafting, PatchesGear.cs; Patches
+ *               stands in The Commons unless the file has a Crafter of its own).
  *   TemplateID  its look: any NPC or creature template. It only gives the look: the template's own shop, spells and
  *               quests are not used, and a creature does not start battles.
  *   Zone, X, Y, Z, Yaw  where it stands (the Yaw in radians, as the position tool writes it).
@@ -55,6 +56,8 @@ internal static class CustomNpcs {
 
         internal bool IsTrainer => string.Equals(Kind, TRAINER, StringComparison.OrdinalIgnoreCase);
 
+        internal bool IsCrafter => string.Equals(Kind, CRAFTER, StringComparison.OrdinalIgnoreCase);
+
         internal string Tag => TagOf(Id);
     }
 
@@ -68,6 +71,7 @@ internal static class CustomNpcs {
     private const string TAG_PREFIX = "CustomNpc_";
     private const string VENDOR = "Vendor";
     private const string TRAINER = "Trainer";
+    internal const string CRAFTER = "Crafter";
     private const string AUTOMATIC = "Automatic";
 
     /// <summary>The look an NPC has when its file names none: Elmer Meadowgrass, the house sellers' shopkeeper.</summary>
@@ -98,21 +102,19 @@ internal static class CustomNpcs {
     /// </summary>
     internal static List<CustomNpc> Load() {
         var path = Path.Combine(SpiralDB.ExtraPath, FOLDER, FILE);
-        if (!File.Exists(path)) {
-            s_byTag = new(StringComparer.OrdinalIgnoreCase);
-
-            return [];
-        }
-
         List<CustomNpc> npcs;
         try {
-            npcs = JsonSerializer.Deserialize<List<CustomNpc>>(File.ReadAllText(path), s_options) ?? [];
+            npcs = File.Exists(path) ? JsonSerializer.Deserialize<List<CustomNpc>>(File.ReadAllText(path), s_options) ?? [] : [];
         }
         catch (Exception e) {
             // The last good list stays (the app writes the file whole, so this is a file broken by hand).
             Logger.Warning("Custom vendors and trainers: {0} could not be read: {1}", Logger.Args(FILE, e.Message));
 
             return [.. s_byTag.Values];
+        }
+
+        if (!npcs.Any(npc => npc?.IsCrafter == true)) {
+            npcs.Add(Imlight.CoreLib.Game.Crafting.PatchesGear.Npc);
         }
 
         var byTag = new Dictionary<string, CustomNpc>(StringComparer.OrdinalIgnoreCase);
@@ -144,7 +146,7 @@ internal static class CustomNpcs {
 
         s_byTag = byTag;
         Logger.Information("Custom vendors and trainers: {0} read ({1}).",
-            Logger.Args(byTag.Count, string.Join(", ", byTag.Values.Select(n => $"{n.Id} {n.Name} {(n.IsTrainer ? TRAINER : VENDOR)} in {n.Zone}"))));
+            Logger.Args(byTag.Count, string.Join(", ", byTag.Values.Select(n => $"{n.Id} {n.Name} {(n.IsCrafter ? CRAFTER : n.IsTrainer ? TRAINER : VENDOR)} in {n.Zone}"))));
 
         return [.. byTag.Values];
     }

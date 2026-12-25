@@ -1,0 +1,1057 @@
+tier,school,slot,item,price,name
+1,Balance,hat,1528341,2,Shadoe's Hat of the Night
+1,Balance,robe,1528922,2,Gorgon Slayer's Armor
+1,Balance,boots,1528938,2,Gorgon Slayer's Sandals
+1,Balance,wand,1352210,2,Plant Punisher's Spike
+1,Balance,wand,1768000,2,Knit-Fit Needle
+1,Balance,athame,1591496,2,Great Inventor's Balance Dirk
+1,Balance,amulet,468163,10,Death Mastery Amulet
+1,Balance,amulet,468164,10,Fire Mastery Amulet
+1,Balance,amulet,468165,10,Ice Mastery Amulet
+1,Balance,amulet,468166,10,Life Mastery Amulet
+1,Balance,amulet,468167,10,Myth Mastery Amulet
+1,Balance,amulet,468168,10,Storm Mastery Amulet
+1,Balance,ring,1599231,2,Balanced Night Mire Ring
+1,Balance,deck,1723879,1,Fitzhume's Rover Cards
+10,Balance,hat,1528342,3,Shadoe's Hat of the Night
+10,Balance,robe,1528923,3,Gorgon Slayer's Armor
+10,Balance,boots,1528939,3,Gorgon Slayer's Sandals
+10,Balance,wand,1418711,3,All Souls Cranium Wand
+10,Balance,athame,161026,3,Heartsteel
+10,Balance,ring,180063,3,Jewel of Instinct
+10,Balance,ring,1599238,3,Balanced Night Mire Ring
+20,Balance,hat,1481709,5,Helm of the Briny Deep
+20,Balance,hat,1528343,5,Shadoe's Hat of the Night
+20,Balance,robe,1528924,5,Gorgon Slayer's Armor
+20,Balance,boots,1528940,5,Gorgon Slayer's Sandals
+20,Balance,wand,1544046,4,Black New Year's Noisemaker
+20,Balance,athame,4963,4,Soulsapper's Dagger
+20,Balance,athame,1591510,4,Great Inventor's Balance Dirk
+20,Balance,ring,77092,4,Ring of the Black Mantle
+20,Balance,ring,1591629,4,Great Inventor's Balance Ring
+30,Balance,hat,819501,8,Zeus' Helm of Authority
+30,Balance,hat,1723011,8,Fitzhume's Rover Fedora
+30,Balance,robe,819508,8,Zeus' Robes of Judgment
+30,Balance,robe,730984,8,Royal Fusilier's Dress Coat
+30,Balance,boots,1203006,8,Zeus' Cloudstriders
+30,Balance,boots,1528941,8,Gorgon Slayer's Sandals
+30,Balance,wand,1203038,6,Sky Iron Hasta
+30,Balance,wand,1456535,6,Aerocannon
+30,Balance,athame,1652469,6,Cute Fairy Kei Knife
+30,Balance,amulet,1338254,6,Dalai Lamba's Harmony Vial
+30,Balance,amulet,1653497,6,Astute Archival Ampul
+30,Balance,ring,1652476,6,Cute Fairy Kei Ring
+40,Balance,hat,1330939,9,Royal Conical of Accord
+40,Balance,hat,1762093,9,Knit-Fit Cap
+40,Balance,robe,1338023,9,Royal Uniform of Accord
+40,Balance,robe,730985,9,Royal Fusilier's Dress Coat
+40,Balance,boots,1528942,9,Gorgon Slayer's Sandals
+40,Balance,wand,1652812,7,Cute Fairy Kei Parasol
+40,Balance,athame,1739944,7,Queen's Guard Artavus
+40,Balance,ring,1338359,7,Antique Barkingham Ring
+40,Balance,ring,1599259,7,Balanced Night Mire Ring
+50,Balance,hat,1648287,10,Kraysys' Hat of the Hidden
+50,Balance,hat,1723053,10,Fitzhume's Rover Fedora
+50,Balance,robe,1696911,10,Toga of Gorgon Imprisonment
+50,Balance,robe,1695193,10,Wacky Milliner Teacoat
+50,Balance,boots,1414652,10,Alhazred's Consistent Clogs
+50,Balance,wand,1652819,8,Cute Fairy Kei Parasol
+50,Balance,amulet,455071,8,Blue Star Amulet
+50,Balance,ring,1592350,8,Gurtok Oroboros Coil
+50,Balance,ring,1685518,8,Classical Jester Ring
+50,Balance,deck,243510,5,Versatile Deck
+50,Balance,deck,1695620,5,Wacky Milliner Deck
+60,Balance,hat,455354,11,Hood of Judgment
+60,Balance,robe,455361,11,Cape of Judgment
+60,Balance,boots,455368,11,Boots of Judgment
+60,Balance,wand,1689439,9,Atavistic Balance Staff
+60,Balance,wand,346504,9,Lifeforce Blade
+60,Balance,athame,1739944,9,Queen's Guard Artavus
+60,Balance,amulet,1338296,9,House of Scales Talisman
+60,Balance,ring,1689431,9,Atavistic Balance Band
+60,Balance,ring,1685539,9,Classical Jester Ring
+60,Balance,deck,1338464,5,House of Scales Array
+70,Balance,hat,819529,12,Poseidon's Wave Crest Helm
+70,Balance,hat,1708387,12,Horrifying Scholomari Cap
+70,Balance,robe,819536,12,Poseidon's Calm Seas Cloak
+70,Balance,robe,1708394,12,Horrifying Scholomari Uniform
+70,Balance,boots,1203020,12,Poseidon's Wave Walkers
+70,Balance,boots,1723109,12,Fitzhume's Rover Kicks
+70,Balance,wand,1652833,9,Cute Fairy Kei Parasol
+70,Balance,amulet,635209,9,Armiger's Amulet of Aiming
+70,Balance,amulet,1591783,9,Great Inventor's Balance Ampul
+70,Balance,ring,1685560,9,Classical Jester Ring
+90,Balance,hat,1203055,13,Hades' Helm of Justice
+90,Balance,hat,1708429,13,Horrifying Scholomari Cap
+90,Balance,robe,1203062,13,Hades' Raiment of Justice
+90,Balance,robe,1708436,13,Horrifying Scholomari Uniform
+90,Balance,boots,1203069,13,Hades' Boots of Justice
+90,Balance,boots,1723151,13,Fitzhume's Rover Kicks
+90,Balance,wand,1652847,10,Cute Fairy Kei Parasol
+90,Balance,athame,819691,10,Blade of the Felled Titan
+90,Balance,amulet,819693,10,Amulet of Divine Influence
+90,Balance,amulet,1599413,10,Balanced Night Mire Amulet
+90,Balance,ring,819692,10,Alpha and Omega Ring
+90,Balance,ring,1685602,10,Classical Jester Ring
+90,Balance,deck,730465,6,Pyramid Deck of the Moon
+100,Balance,hat,1330981,14,Masque of the Exalted One
+100,Balance,robe,1338065,14,Drape of the Exalted One
+100,Balance,boots,1338149,14,Sabatons of the Exalted One
+100,Balance,wand,1557037,11,Elder's Sword and Shield
+100,Balance,athame,1338233,11,Athame of the Dark Usurper
+100,Balance,amulet,1338310,11,Travelling Dead's Charm
+100,Balance,ring,1338401,11,Signet of Carpathes
+100,Balance,deck,1358861,6,Lovelorn Spirit's Set of Woe
+130,Balance,hat,1489334,15,Vanguard's Balanced Helm
+130,Balance,robe,1654085,15,Astute Plot Armor
+130,Balance,boots,1489350,15,Vanguard's Balanced Boots
+130,Balance,wand,1652875,12,Cute Fairy Kei Parasol
+130,Balance,athame,1654828,12,Balanced August Sage Knife
+130,Balance,amulet,1591825,12,Great Inventor's Balance Ampul
+130,Balance,ring,1689963,12,Classical Deity Ring
+130,Balance,deck,1462426,7,Balanced Paradox Deck
+150,Balance,hat,1537066,17,Merciless Balance Cap
+150,Balance,robe,1537074,17,Merciless Balance Cloak
+150,Balance,boots,1537082,17,Merciless Balance Boots
+150,Balance,wand,1537545,14,Merciless Balance Wand
+150,Balance,athame,1537396,14,Merciless Balance Athame
+150,Balance,amulet,1591839,14,Great Inventor's Balance Ampul
+150,Balance,ring,1537412,14,Merciless Balance Ring
+150,Balance,deck,1537656,8,Merciless Balance Deck
+160,Balance,hat,1588112,18,Abstract Aeon Helm
+160,Balance,robe,1588119,18,Abstract Aeon Cape
+160,Balance,boots,1588126,18,Abstract Aeon Boots
+160,Balance,wand,1588161,15,Abstract Aeon Sword
+160,Balance,athame,1588133,15,Abstract Aeon Athame
+160,Balance,amulet,1588147,15,Abstract Aeon Charm
+160,Balance,ring,1588140,15,Abstract Aeon Ring
+160,Balance,deck,1588154,9,Abstract Aeon Deck
+170,Balance,hat,1628145,20,Deft Dream Reaver Hood
+170,Balance,robe,1628152,20,Deft Dream Reaver Armor
+170,Balance,boots,1628159,20,Deft Dream Reaver Boots
+170,Balance,wand,1628187,17,Deft Dream Reaver Boomerang
+170,Balance,athame,1628201,17,Deft Dream Reaver Knife
+170,Balance,amulet,1628229,17,Deft Dream Reaver Amulet
+170,Balance,ring,1628208,17,Deft Dream Reaver Ring
+170,Balance,deck,1628243,10,Deft Dream Reaver Deck
+180,Balance,hat,1707650,22,Doomed Abomination Crown
+180,Balance,robe,1707657,22,Doomed Abomination Suit
+180,Balance,boots,1707664,22,Doomed Abomination Stompers
+180,Balance,wand,1707692,19,Doomed Abomination Glaive
+180,Balance,athame,1707706,19,Doomed Abomination Athame
+180,Balance,amulet,1707734,19,Doomed Abomination Amulet
+180,Balance,ring,1707713,19,Doomed Abomination Ring
+180,Balance,deck,1707748,11,Doomed Abomination Box
+190,Balance,hat,1768516,25,Rumbling Sinek Helmet
+190,Balance,robe,1768523,25,Rumbling Sinek Carapace
+190,Balance,boots,1768530,25,Rumbling Sinek Greaves
+190,Balance,wand,1768495,21,Rumbling Sinek Staff
+190,Balance,athame,1768558,21,Rumbling Sinek Fang
+190,Balance,amulet,1768586,21,Rumbling Sinek Gem
+190,Balance,ring,1768565,21,Rumbling Sinek Band
+190,Balance,deck,1768600,12,Rumbling Sinek Deck
+1,Death,hat,1528341,2,Shadoe's Hat of the Night
+1,Death,robe,1528922,2,Gorgon Slayer's Armor
+1,Death,boots,1528938,2,Gorgon Slayer's Sandals
+1,Death,wand,1352210,2,Plant Punisher's Spike
+1,Death,wand,1768000,2,Knit-Fit Needle
+1,Death,athame,1591497,2,Great Inventor's Death Dirk
+1,Death,amulet,468162,10,Balance Mastery Amulet
+1,Death,amulet,468164,10,Fire Mastery Amulet
+1,Death,amulet,468165,10,Ice Mastery Amulet
+1,Death,amulet,468166,10,Life Mastery Amulet
+1,Death,amulet,468167,10,Myth Mastery Amulet
+1,Death,amulet,468168,10,Storm Mastery Amulet
+1,Death,ring,1614784,2,Burrower's Necromancy Ring
+1,Death,deck,1695586,1,Batty Milliner Deck
+10,Death,hat,1528342,3,Shadoe's Hat of the Night
+10,Death,robe,1528923,3,Gorgon Slayer's Armor
+10,Death,boots,1528939,3,Gorgon Slayer's Sandals
+10,Death,wand,1418711,3,All Souls Cranium Wand
+10,Death,athame,161026,3,Heartsteel
+10,Death,ring,180063,3,Jewel of Instinct
+10,Death,ring,1614791,3,Burrower's Necromancy Ring
+20,Death,hat,1481709,5,Helm of the Briny Deep
+20,Death,hat,1528343,5,Shadoe's Hat of the Night
+20,Death,robe,1528924,5,Gorgon Slayer's Armor
+20,Death,boots,1528940,5,Gorgon Slayer's Sandals
+20,Death,wand,1544046,4,Black New Year's Noisemaker
+20,Death,athame,4964,4,Akori's Dagger of Darkness
+20,Death,athame,1591511,4,Great Inventor's Death Dirk
+20,Death,ring,77091,4,Ring of the Banshee
+20,Death,ring,1591630,4,Great Inventor's Death Ring
+30,Death,hat,819500,8,Cowl of Zeus' Ire
+30,Death,hat,1723012,8,Fitzhume's Raider Fedora
+30,Death,robe,819507,8,Zeus' Cloak of Fate
+30,Death,robe,730984,8,Royal Fusilier's Dress Coat
+30,Death,boots,1203005,8,Zeus' Boots of Rancor
+30,Death,boots,1528941,8,Gorgon Slayer's Sandals
+30,Death,wand,1203038,6,Sky Iron Hasta
+30,Death,wand,1456535,6,Aerocannon
+30,Death,athame,1652470,6,Goth Fairy Kei Blade
+30,Death,amulet,1338253,6,Hoof Choker of Eradication
+30,Death,amulet,1653498,6,Baleful Archival Ampul
+30,Death,ring,1591637,6,Great Inventor's Death Ring
+40,Death,hat,1330938,9,Royal Helm of Remembrance
+40,Death,hat,1762093,9,Knit-Fit Cap
+40,Death,robe,1338022,9,Royal Outfit of Remembrance
+40,Death,robe,730985,9,Royal Fusilier's Dress Coat
+40,Death,boots,1528942,9,Gorgon Slayer's Sandals
+40,Death,wand,1693731,7,Eerie Fairy Kei Umbrella
+40,Death,athame,1739944,7,Queen's Guard Artavus
+40,Death,ring,1338358,7,Fallen Palace Guard's Ring
+40,Death,ring,1614812,7,Burrower's Necromancy Ring
+50,Death,hat,1648288,10,Spiderkeeper's Dark Hat
+50,Death,hat,1723054,10,Fitzhume's Raider Fedora
+50,Death,robe,1696912,10,Toga of Gorgon Suffering
+50,Death,robe,1695194,10,Batty Milliner Teacoat
+50,Death,boots,1414610,10,Dworgyn's Dire Boots
+50,Death,wand,1693738,8,Eerie Fairy Kei Umbrella
+50,Death,amulet,455071,8,Blue Star Amulet
+50,Death,ring,1617612,8,Malistaire's Ghostly Band
+50,Death,ring,1708850,8,Cursed Scholomari Ring
+50,Death,deck,243509,5,Deck of the Abyss
+50,Death,deck,1695621,5,Batty Milliner Deck
+60,Death,hat,455355,11,Hangman's Hood
+60,Death,robe,455362,11,Hangman's Cape
+60,Death,boots,455369,11,Hangman's Boots
+60,Death,wand,1689440,9,Atavistic Death Staff
+60,Death,wand,346504,9,Lifeforce Blade
+60,Death,athame,1739944,9,Queen's Guard Artavus
+60,Death,amulet,540079,9,Shango's Deathblade Amulet
+60,Death,ring,1689432,9,Atavistic Death Band
+60,Death,ring,1708864,9,Cursed Scholomari Ring
+60,Death,deck,1338463,5,Soul Devourer's Arcana
+70,Death,hat,819528,12,Poseidon's Raging Sea Helm
+70,Death,hat,1708388,12,Cursed Scholomari Cap
+70,Death,robe,819535,12,Poseidon's Undertow Robe
+70,Death,robe,1708395,12,Cursed Scholomari Uniform
+70,Death,boots,1203019,12,Poseidon's Whirlpool Boots
+70,Death,boots,1414612,12,Dworgyn's Dire Boots
+70,Death,wand,1693752,9,Eerie Fairy Kei Umbrella
+70,Death,amulet,635209,9,Armiger's Amulet of Aiming
+70,Death,ring,1708878,9,Cursed Scholomari Ring
+90,Death,hat,1203054,13,Hades' Helm of Torment
+90,Death,hat,1708430,13,Cursed Scholomari Cap
+90,Death,robe,819563,13,Hades' Armor of Mortality
+90,Death,robe,1698185,13,Armor of Gorgon Suffering
+90,Death,boots,1203033,13,Hades' Furtive Stalkers
+90,Death,boots,1723152,13,Fitzhume's Raider Kicks
+90,Death,wand,1693766,10,Eerie Fairy Kei Umbrella
+90,Death,athame,819691,10,Blade of the Felled Titan
+90,Death,amulet,819693,10,Amulet of Divine Influence
+90,Death,amulet,1599414,10,Deadly Night Mire Amulet
+90,Death,ring,819692,10,Alpha and Omega Ring
+90,Death,ring,1708906,10,Cursed Scholomari Ring
+90,Death,deck,730464,6,Gallery of the Hungry Dead
+100,Death,hat,1330980,14,Death Lord's Veil of Woe
+100,Death,robe,1338064,14,Death Lord's Cloak of Woe
+100,Death,boots,1338148,14,Death Lord's Greaves of Woe
+100,Death,wand,1557038,11,Sword and Shield of Havoc
+100,Death,athame,1338232,11,Lord of Death's Razor
+100,Death,amulet,1338309,11,Death Seeker's Talisman
+100,Death,ring,1338400,11,Lord of Death's Coil
+100,Death,deck,1358860,6,Lord of Death's Bitter Hand
+130,Death,hat,1489333,15,Vanguard's Deadly Helm
+130,Death,robe,1654086,15,Baleful Plot Armor
+130,Death,boots,1489349,15,Vanguard's Deadly Boots
+130,Death,wand,1693794,12,Eerie Fairy Kei Umbrella
+130,Death,athame,1654829,12,Deadly August Sage Knife
+130,Death,amulet,1591826,12,Great Inventor's Death Ampul
+130,Death,ring,1689964,12,Grimdark Deity Ring
+130,Death,deck,1462425,7,Deathly Paradox Deck
+150,Death,hat,1537065,17,Merciless Death Cap
+150,Death,robe,1537073,17,Merciless Death Cloak
+150,Death,boots,1537081,17,Merciless Death Boots
+150,Death,wand,1537544,14,Merciless Death Wand
+150,Death,athame,1537395,14,Merciless Death Athame
+150,Death,amulet,1591840,14,Great Inventor's Death Ampul
+150,Death,ring,1537411,14,Merciless Death Ring
+150,Death,deck,1537615,8,Supreme Horror Deck
+160,Death,hat,1588113,18,Macabre Aeon Helm
+160,Death,robe,1588120,18,Macabre Aeon Cape
+160,Death,boots,1588127,18,Macabre Aeon Boots
+160,Death,wand,1588162,15,Macabre Aeon Sword
+160,Death,athame,1588134,15,Macabre Aeon Athame
+160,Death,amulet,1588148,15,Macabre Aeon Charm
+160,Death,ring,1588141,15,Macabre Aeon Ring
+160,Death,deck,1588155,9,Macabre Aeon Deck
+170,Death,hat,1628146,20,Fell Dream Reaver Hood
+170,Death,robe,1628153,20,Fell Dream Reaver Armor
+170,Death,boots,1628160,20,Fell Dream Reaver Boots
+170,Death,wand,1628188,17,Fell Dream Reaver Boomerang
+170,Death,athame,1628202,17,Fell Dream Reaver Knife
+170,Death,amulet,1628230,17,Fell Dream Reaver Amulet
+170,Death,ring,1628209,17,Fell Dream Reaver Ring
+170,Death,deck,1628244,10,Fell Dream Reaver Deck
+180,Death,hat,1707651,22,Scary Abomination Crown
+180,Death,robe,1707658,22,Scary Abomination Suit
+180,Death,boots,1707665,22,Scary Abomination Stompers
+180,Death,wand,1707693,19,Scary Abomination Glaive
+180,Death,athame,1707707,19,Scary Abomination Athame
+180,Death,amulet,1707735,19,Scary Abomination Amulet
+180,Death,ring,1707714,19,Scary Abomination Ring
+180,Death,deck,1707749,11,Scary Abomination Box
+190,Death,hat,1768517,25,Unstoppable Sinek Helmet
+190,Death,robe,1768524,25,Unstoppable Sinek Carapace
+190,Death,boots,1768531,25,Unstoppable Sinek Greaves
+190,Death,wand,1768496,21,Unstoppable Sinek Staff
+190,Death,athame,1768559,21,Unstoppable Sinek Fang
+190,Death,amulet,1768587,21,Unstoppable Sinek Gem
+190,Death,ring,1768566,21,Unstoppable Sinek Band
+190,Death,deck,1768601,12,Unstoppable Sinek Deck
+1,Fire,hat,1528341,2,Shadoe's Hat of the Night
+1,Fire,robe,1528922,2,Gorgon Slayer's Armor
+1,Fire,boots,1528938,2,Gorgon Slayer's Sandals
+1,Fire,wand,1352210,2,Plant Punisher's Spike
+1,Fire,wand,1544028,2,White New Year's Noisemaker
+1,Fire,athame,1591498,2,Great Inventor's Fire Dirk
+1,Fire,amulet,468162,10,Balance Mastery Amulet
+1,Fire,amulet,468163,10,Death Mastery Amulet
+1,Fire,amulet,468165,10,Ice Mastery Amulet
+1,Fire,amulet,468166,10,Life Mastery Amulet
+1,Fire,amulet,468167,10,Myth Mastery Amulet
+1,Fire,amulet,468168,10,Storm Mastery Amulet
+1,Fire,ring,1614785,2,Burrower's Pyromancy Ring
+1,Fire,deck,1695587,1,Berserk Milliner Deck
+10,Fire,hat,1528342,3,Shadoe's Hat of the Night
+10,Fire,robe,1528923,3,Gorgon Slayer's Armor
+10,Fire,boots,1528939,3,Gorgon Slayer's Sandals
+10,Fire,wand,1693711,3,Blazing Fairy Kei Parasol
+10,Fire,athame,161026,3,Heartsteel
+10,Fire,ring,180063,3,Jewel of Instinct
+10,Fire,ring,1614792,3,Burrower's Pyromancy Ring
+20,Fire,hat,1481709,5,Helm of the Briny Deep
+20,Fire,hat,1494333,5,Treeminder's Druidic Cowl
+20,Fire,robe,1528924,5,Gorgon Slayer's Armor
+20,Fire,boots,1528940,5,Gorgon Slayer's Sandals
+20,Fire,wand,1544030,4,White New Year's Noisemaker
+20,Fire,athame,4965,4,Stiletto of Ignition
+20,Fire,athame,1591512,4,Great Inventor's Fire Dirk
+20,Fire,ring,77086,4,Ring of the Sun
+20,Fire,ring,1591631,4,Great Inventor's Fire Ring
+30,Fire,hat,819495,8,Helmet of Heavenly Gaze
+30,Fire,hat,1723013,8,Fitzhume's Trailblazing Fedora
+30,Fire,robe,819502,8,Zeus' Blazing Sun Raiment
+30,Fire,robe,730984,8,Royal Fusilier's Dress Coat
+30,Fire,boots,1203000,8,Zeus' Boots of Skyfire
+30,Fire,boots,1528941,8,Gorgon Slayer's Sandals
+30,Fire,wand,1203038,6,Sky Iron Hasta
+30,Fire,wand,1696269,6,Bow of Gorgon's Gaze
+30,Fire,athame,1708816,6,Infernal Scholomari Dagger
+30,Fire,amulet,1338248,6,Monk's Choker of Asperity
+30,Fire,amulet,1686492,6,Clasp of the Night Infernal
+30,Fire,ring,1708823,6,Infernal Scholomari Ring
+40,Fire,hat,1723034,9,Fitzhume's Trailblazing Fedora
+40,Fire,robe,1338017,9,Raiment of the Royal Flame
+40,Fire,robe,730985,9,Royal Fusilier's Dress Coat
+40,Fire,boots,1418395,9,Wysteria Warrior's Boots
+40,Fire,wand,1693732,7,Blazing Fairy Kei Parasol
+40,Fire,athame,1739944,7,Queen's Guard Artavus
+40,Fire,ring,1338353,7,Duke's Rosy Signet
+40,Fire,ring,1625059,7,Floramancer Ring of Rashes
+50,Fire,hat,1648289,10,Snowcrusher's Hat of Embers
+50,Fire,hat,1723055,10,Fitzhume's Trailblazing Fedora
+50,Fire,robe,1696913,10,Toga of Gorgon's Gaze
+50,Fire,robe,1723062,10,Fitzhume's Trailblazing Gear
+50,Fire,boots,1414400,10,Dalia's Sweltering Shoes
+50,Fire,wand,1693739,8,Blazing Fairy Kei Parasol
+50,Fire,amulet,455071,8,Blue Star Amulet
+50,Fire,ring,1617613,8,Malistaire's Vengeance Band
+50,Fire,ring,1602266,8,Blazing Skyfarer's Band
+50,Fire,deck,243502,5,Cinder Deck
+50,Fire,deck,1695622,5,Berserk Milliner Deck
+60,Fire,hat,455356,11,Firestarter's Hood
+60,Fire,robe,455363,11,Firestarter's Cape
+60,Fire,boots,455370,11,Firestarter's Boots
+60,Fire,wand,1689441,9,Atavistic Fire Tiki
+60,Fire,wand,346504,9,Lifeforce Blade
+60,Fire,athame,1739944,9,Queen's Guard Artavus
+60,Fire,amulet,540077,9,Shango's Fireblade Amulet
+60,Fire,ring,1689433,9,Atavistic Fire Band
+60,Fire,ring,1602273,9,Blazing Skyfarer's Band
+60,Fire,deck,1338458,5,Pit Viper's Array of Venom
+70,Fire,hat,819523,12,Poseidon's Backdraft Helm
+70,Fire,hat,1708389,12,Infernal Scholomari Cap
+70,Fire,robe,819530,12,Poseidon's Sizzling Garb
+70,Fire,robe,1708396,12,Infernal Scholomari Uniform
+70,Fire,boots,1203014,12,Poseidon's Steamwalkers
+70,Fire,boots,1723111,12,Fitzhume's Trailblazing Kicks
+70,Fire,wand,1693753,9,Blazing Fairy Kei Parasol
+70,Fire,amulet,635209,9,Armiger's Amulet of Aiming
+70,Fire,ring,1602280,9,Blazing Skyfarer's Band
+90,Fire,hat,819551,13,Hades' Crown of Blazes
+90,Fire,hat,1708431,13,Infernal Scholomari Cap
+90,Fire,robe,819558,13,Hades' Inferno Plate
+90,Fire,robe,1708438,13,Infernal Scholomari Uniform
+90,Fire,boots,1203028,13,Hades' Firestriders
+90,Fire,boots,1723153,13,Fitzhume's Trailblazing Kicks
+90,Fire,wand,1693767,10,Blazing Fairy Kei Parasol
+90,Fire,athame,819691,10,Blade of the Felled Titan
+90,Fire,amulet,819693,10,Amulet of Divine Influence
+90,Fire,amulet,1599415,10,Fiery Night Mire Amulet
+90,Fire,ring,819692,10,Alpha and Omega Ring
+90,Fire,ring,1602294,10,Blazing Skyfarer's Band
+90,Fire,deck,730459,6,New Fire Calendar Deck
+100,Fire,hat,1330975,14,Shroud of Malistaire's Ire
+100,Fire,robe,1338059,14,Robes of Malistaire's Ire
+100,Fire,boots,1338143,14,Boots of Malistaire's Ire
+100,Fire,wand,1557039,11,Sword and Shield of Embers
+100,Fire,athame,1338227,11,Edge of the Raging Daystar
+100,Fire,amulet,1338304,11,Talisman of the Daystar
+100,Fire,ring,1338395,11,Signet of the Fire King
+100,Fire,deck,1358855,6,Deck of the Dragon's Maw
+130,Fire,hat,1489328,15,Vanguard's Fiery Helm
+130,Fire,robe,1723230,15,Fitzhume's Trailblazing Gear
+130,Fire,boots,1489344,15,Vanguard's Fiery Boots
+130,Fire,wand,1430108,12,Ignus' Focused Torchstaff
+130,Fire,athame,1654830,12,Fiery Chrysanthemum Knife
+130,Fire,amulet,1489407,12,Vanguard's Fiery Charm
+130,Fire,ring,1689965,12,Inflammatory Deity Ring
+130,Fire,deck,1462420,7,Fiery Paradox Deck
+150,Fire,hat,1537060,17,Merciless Fire Cap
+150,Fire,robe,1537068,17,Merciless Fire Cloak
+150,Fire,boots,1537076,17,Merciless Fire Boots
+150,Fire,wand,1537539,14,Merciless Fire Wand
+150,Fire,athame,1537390,14,Merciless Fire Athame
+150,Fire,amulet,1537398,14,Merciless Fire Talisman
+150,Fire,ring,1537406,14,Merciless Fire Ring
+150,Fire,deck,1537610,8,Supreme Volcanic Deck
+160,Fire,hat,1588114,18,Primordial Aeon Helm
+160,Fire,robe,1588121,18,Primordial Aeon Cape
+160,Fire,boots,1588128,18,Primordial Aeon Boots
+160,Fire,wand,1588163,15,Primordial Aeon Sword
+160,Fire,athame,1588135,15,Primordial Aeon Athame
+160,Fire,amulet,1588149,15,Primordial Aeon Charm
+160,Fire,ring,1588142,15,Primordial Aeon Ring
+160,Fire,deck,1588811,9,Nullity's Fiery Cards
+170,Fire,hat,1628147,20,Fervid Dream Reaver Hood
+170,Fire,robe,1628154,20,Fervid Dream Reaver Armor
+170,Fire,boots,1628161,20,Fervid Dream Reaver Boots
+170,Fire,wand,1628189,17,Fervid Dream Reaver Boomerang
+170,Fire,athame,1628203,17,Fervid Dream Reaver Knife
+170,Fire,amulet,1628231,17,Fervid Dream Reaver Amulet
+170,Fire,ring,1628210,17,Fervid Dream Reaver Ring
+170,Fire,deck,1628245,10,Fervid Dream Reaver Deck
+180,Fire,hat,1707652,22,Tense Abomination Crown
+180,Fire,robe,1707659,22,Tense Abomination Suit
+180,Fire,boots,1707666,22,Tense Abomination Stompers
+180,Fire,wand,1707694,19,Tense Abomination Glaive
+180,Fire,athame,1707708,19,Tense Abomination Athame
+180,Fire,amulet,1707736,19,Tense Abomination Amulet
+180,Fire,ring,1707715,19,Tense Abomination Ring
+180,Fire,deck,1707750,11,Tense Abomination Box
+190,Fire,hat,1768518,25,Towering Sinek Helmet
+190,Fire,robe,1768525,25,Towering Sinek Carapace
+190,Fire,boots,1768532,25,Towering Sinek Greaves
+190,Fire,wand,1768497,21,Towering Sinek Staff
+190,Fire,athame,1768560,21,Towering Sinek Fang
+190,Fire,amulet,1768588,21,Towering Sinek Gem
+190,Fire,ring,1768567,21,Towering Sinek Band
+190,Fire,deck,1768602,12,Towering Sinek Deck
+1,Ice,hat,1528341,2,Shadoe's Hat of the Night
+1,Ice,robe,1528922,2,Gorgon Slayer's Armor
+1,Ice,boots,1528938,2,Gorgon Slayer's Sandals
+1,Ice,wand,1352210,2,Plant Punisher's Spike
+1,Ice,wand,1768000,2,Knit-Fit Needle
+1,Ice,athame,1614667,2,Burrower's Thaumaturgy Athame
+1,Ice,amulet,468162,10,Balance Mastery Amulet
+1,Ice,amulet,468163,10,Death Mastery Amulet
+1,Ice,amulet,468164,10,Fire Mastery Amulet
+1,Ice,amulet,468166,10,Life Mastery Amulet
+1,Ice,amulet,468167,10,Myth Mastery Amulet
+1,Ice,amulet,468168,10,Storm Mastery Amulet
+1,Ice,ring,1614786,2,Burrower's Thaumaturgy Ring
+1,Ice,deck,1695588,1,Daft Milliner Deck
+10,Ice,hat,1528342,3,Shadoe's Hat of the Night
+10,Ice,robe,1528923,3,Gorgon Slayer's Armor
+10,Ice,boots,1528939,3,Gorgon Slayer's Sandals
+10,Ice,wand,1418711,3,All Souls Cranium Wand
+10,Ice,athame,161026,3,Heartsteel
+10,Ice,ring,180063,3,Jewel of Instinct
+10,Ice,ring,1614793,3,Burrower's Thaumaturgy Ring
+20,Ice,hat,1481709,5,Helm of the Briny Deep
+20,Ice,hat,1528343,5,Shadoe's Hat of the Night
+20,Ice,robe,1528924,5,Gorgon Slayer's Armor
+20,Ice,boots,1528940,5,Gorgon Slayer's Sandals
+20,Ice,wand,1605781,4,Revolutionary's Saber
+20,Ice,athame,4966,4,King's Arctic Dagger
+20,Ice,athame,1617927,4,Floramancer Blade of Bark
+20,Ice,ring,77087,4,Band of Severity
+20,Ice,ring,1614800,4,Burrower's Thaumaturgy Ring
+30,Ice,hat,819496,8,Zeus' Veil of Snowfall
+30,Ice,hat,1723014,8,Fitzhume's Survivalist Fedora
+30,Ice,robe,819503,8,Zeus' Raiment of Flurries
+30,Ice,robe,1695154,8,Daft Milliner Teacoat
+30,Ice,boots,1203001,8,Zeus' Blustering Footwraps
+30,Ice,boots,1528941,8,Gorgon Slayer's Sandals
+30,Ice,wand,1203038,6,Sky Iron Hasta
+30,Ice,wand,1456535,6,Aerocannon
+30,Ice,athame,1652472,6,Cool Fairy Kei Knife
+30,Ice,amulet,1338249,6,Himoolayan Woolly Collar
+30,Ice,amulet,1653500,6,Chilling Archival Ampul
+30,Ice,ring,1591639,6,Great Inventor's Ice Ring
+40,Ice,hat,1723035,9,Fitzhume's Survivalist Fedora
+40,Ice,robe,1338018,9,Royal Ceremonial Snowgear
+40,Ice,robe,730985,9,Royal Fusilier's Dress Coat
+40,Ice,boots,1528942,9,Gorgon Slayer's Sandals
+40,Ice,wand,1693733,7,Chilly Fairy Kei Parasol
+40,Ice,athame,1739944,7,Queen's Guard Artavus
+40,Ice,ring,1338354,7,Official Seal of Barkingham
+40,Ice,ring,1591646,7,Great Inventor's Ice Ring
+50,Ice,hat,1648290,10,Spiderkeeper's Ice Hat
+50,Ice,hat,1723056,10,Fitzhume's Survivalist Fedora
+50,Ice,robe,1696914,10,Toga of Gorgon Petrification
+50,Ice,robe,1723063,10,Fitzhume's Survivalist Gear
+50,Ice,boots,1414442,10,Lydia's Frozen Footwraps
+50,Ice,wand,1384092,8,Dragoon's Rapier
+50,Ice,wand,1652015,8,Arcane Smoothie
+50,Ice,amulet,455071,8,Blue Star Amulet
+50,Ice,ring,1617614,8,Malistaire's Chilly Band
+50,Ice,ring,1591653,8,Great Inventor's Ice Ring
+50,Ice,deck,243503,5,Frostbit Deck
+50,Ice,deck,1695623,5,Daft Milliner Deck
+60,Ice,hat,455357,11,Frostbit Hood
+60,Ice,robe,455364,11,Frostbit Cape
+60,Ice,boots,455371,11,Frostbit Boots
+60,Ice,wand,1689442,9,Atavistic Ice Trident
+60,Ice,wand,346504,9,Lifeforce Blade
+60,Ice,athame,1739944,9,Queen's Guard Artavus
+60,Ice,amulet,540076,9,Shango's Iceblade Amulet
+60,Ice,ring,1689434,9,Atavistic Ice Band
+60,Ice,ring,1602274,9,Arctic Skyfarer's Band
+60,Ice,deck,1338459,5,Set of the Ravenous Teeth
+70,Ice,hat,819524,12,Poseidon's Iceberg Helm
+70,Ice,hat,1708390,12,Coldhearted Scholomari Cap
+70,Ice,robe,819531,12,Poseidon's Icy Seas Armor
+70,Ice,robe,1708397,12,Coldhearted Scholomari Uniform
+70,Ice,boots,1203015,12,Poseidon's Frost Runners
+70,Ice,boots,1414444,12,Lydia's Frozen Footwraps
+70,Ice,wand,532280,9,Sidhe Staff
+70,Ice,amulet,635209,9,Armiger's Amulet of Aiming
+70,Ice,amulet,1591786,9,Great Inventor's Ice Ampul
+70,Ice,ring,1602281,9,Arctic Skyfarer's Band
+90,Ice,hat,819552,13,Hades' Helmet of Shivers
+90,Ice,hat,1708432,13,Coldhearted Scholomari Cap
+90,Ice,robe,819559,13,Hades' Frozen Over Armor
+90,Ice,robe,1723147,13,Fitzhume's Survivalist Gear
+90,Ice,boots,1203029,13,Hades' Frost-Bound Boots
+90,Ice,boots,1414446,13,Lydia's Frozen Footwraps
+90,Ice,wand,1693768,10,Chilly Fairy Kei Parasol
+90,Ice,athame,819691,10,Blade of the Felled Titan
+90,Ice,amulet,819693,10,Amulet of Divine Influence
+90,Ice,amulet,1599416,10,Icy Night Mire Amulet
+90,Ice,ring,819692,10,Alpha and Omega Ring
+90,Ice,ring,1602295,10,Arctic Skyfarer's Band
+90,Ice,deck,730460,6,Winter Lord's Stacked Deck
+100,Ice,hat,1330976,14,Hood of the Cold Hearted
+100,Ice,robe,1338060,14,Armor of the Cold Hearted
+100,Ice,boots,1338144,14,Shoes of the Cold Hearted
+100,Ice,wand,1557040,11,Frostbound Sword and Shield
+100,Ice,athame,1338228,11,Wolf's Lancet of Shivers
+100,Ice,amulet,1338305,11,Amulet of Neverwhere
+100,Ice,ring,1338396,11,Band of the Chilling Light
+100,Ice,deck,1358856,6,Terror of Carpathes Cards
+130,Ice,hat,1489329,15,Vanguard's Icy Helm
+130,Ice,robe,1654088,15,Chilling Plot Armor
+130,Ice,boots,1489345,15,Vanguard's Icy Boots
+130,Ice,wand,1430109,12,Tarrak's Focused Frostome
+130,Ice,athame,1614758,12,Burrower's Thaumaturgy Athame
+130,Ice,amulet,1489408,12,Vanguard's Icy Charm
+130,Ice,ring,1689966,12,Cool Deity Ring
+130,Ice,deck,1462421,7,Icy Paradox Deck
+150,Ice,hat,1537061,17,Merciless Ice Cap
+150,Ice,robe,1537069,17,Merciless Ice Cloak
+150,Ice,boots,1537077,17,Merciless Ice Boots
+150,Ice,wand,1537540,14,Merciless Ice Wand
+150,Ice,athame,1537391,14,Merciless Ice Athame
+150,Ice,amulet,1489432,14,Dragoon's Icy Charm
+150,Ice,ring,1537407,14,Merciless Ice Ring
+150,Ice,deck,1537611,8,Supreme Detective Deck
+160,Ice,hat,1588115,18,Crystalline Aeon Helm
+160,Ice,robe,1588122,18,Crystalline Aeon Cape
+160,Ice,boots,1588129,18,Crystalline Aeon Boots
+160,Ice,wand,1588164,15,Crystalline Aeon Sword
+160,Ice,athame,1588136,15,Crystalline Aeon Athame
+160,Ice,amulet,1591849,15,Great Inventor's Ice Ampul
+160,Ice,ring,1588143,15,Crystalline Aeon Ring
+160,Ice,deck,1588157,9,Crystalline Aeon Deck
+170,Ice,hat,1628148,20,Cruel Dream Reaver Hood
+170,Ice,robe,1628155,20,Cruel Dream Reaver Armor
+170,Ice,boots,1628162,20,Cruel Dream Reaver Boots
+170,Ice,wand,1628190,17,Cruel Dream Reaver Boomerang
+170,Ice,athame,1628204,17,Cruel Dream Reaver Knife
+170,Ice,amulet,1628232,17,Cruel Dream Reaver Amulet
+170,Ice,ring,1628211,17,Cruel Dream Reaver Ring
+170,Ice,deck,1628246,10,Cruel Dream Reaver Deck
+180,Ice,hat,1707674,22,Chilling Monster Hide Crown
+180,Ice,robe,1707660,22,Chilling Abomination Suit
+180,Ice,boots,1707688,22,Chilling Monster Hide Stompers
+180,Ice,wand,1707695,19,Chilling Abomination Glaive
+180,Ice,athame,1707709,19,Chilling Abomination Athame
+180,Ice,amulet,1707737,19,Chilling Abomination Amulet
+180,Ice,ring,1707716,19,Chilling Abomination Ring
+180,Ice,deck,1707751,11,Chilling Abomination Box
+190,Ice,hat,1768540,25,Mountainous Kaiju Helmet
+190,Ice,robe,1768526,25,Mountainous Sinek Carapace
+190,Ice,boots,1768554,25,Mountainous Kaiju Greaves
+190,Ice,wand,1768498,21,Mountainous Sinek Staff
+190,Ice,athame,1768561,21,Mountainous Sinek Fang
+190,Ice,amulet,1768589,21,Mountainous Sinek Gem
+190,Ice,ring,1768568,21,Mountainous Sinek Band
+190,Ice,deck,1768603,12,Mountainous Sinek Deck
+1,Life,hat,1528341,2,Shadoe's Hat of the Night
+1,Life,robe,1528922,2,Gorgon Slayer's Armor
+1,Life,boots,1528938,2,Gorgon Slayer's Sandals
+1,Life,wand,1352210,2,Plant Punisher's Spike
+1,Life,wand,1768000,2,Knit-Fit Needle
+1,Life,athame,1614668,2,Burrower's Theurgy Athame
+1,Life,amulet,468162,10,Balance Mastery Amulet
+1,Life,amulet,468163,10,Death Mastery Amulet
+1,Life,amulet,468164,10,Fire Mastery Amulet
+1,Life,amulet,468165,10,Ice Mastery Amulet
+1,Life,amulet,468167,10,Myth Mastery Amulet
+1,Life,amulet,468168,10,Storm Mastery Amulet
+1,Life,ring,1614787,2,Burrower's Theurgy Ring
+1,Life,deck,1695589,1,Crazed Milliner Deck
+10,Life,hat,1528342,3,Shadoe's Hat of the Night
+10,Life,robe,1528923,3,Gorgon Slayer's Armor
+10,Life,boots,1528939,3,Gorgon Slayer's Sandals
+10,Life,wand,1418711,3,All Souls Cranium Wand
+10,Life,athame,161026,3,Heartsteel
+10,Life,ring,180063,3,Jewel of Instinct
+10,Life,ring,1614794,3,Burrower's Theurgy Ring
+20,Life,hat,1481709,5,Helm of the Briny Deep
+20,Life,hat,1528343,5,Shadoe's Hat of the Night
+20,Life,robe,1528924,5,Gorgon Slayer's Armor
+20,Life,boots,1528940,5,Gorgon Slayer's Sandals
+20,Life,wand,1605781,4,Revolutionary's Saber
+20,Life,athame,4967,4,Athame of Adaption
+20,Life,athame,1614682,4,Burrower's Theurgy Athame
+20,Life,ring,77090,4,Shaman's Band
+20,Life,ring,1614801,4,Burrower's Theurgy Ring
+30,Life,hat,819499,8,Zeus' Galea of Vitality
+30,Life,hat,730104,8,Wildranger Cowl
+30,Life,robe,819506,8,Vestment of Zeus' Aegis
+30,Life,robe,730984,8,Royal Fusilier's Dress Coat
+30,Life,boots,1203004,8,Boots of Zeus' Alacrity
+30,Life,boots,1528941,8,Gorgon Slayer's Sandals
+30,Life,wand,1203038,6,Sky Iron Hasta
+30,Life,wand,1456535,6,Aerocannon
+30,Life,athame,1652473,6,Lovely Fairy Kei Blade
+30,Life,amulet,1338252,6,Monk's Bauble of Constancy
+30,Life,amulet,1686496,6,Clasp of the Re-Risen
+30,Life,ring,1591640,6,Great Inventor's Life Ring
+40,Life,hat,1330937,9,Ceremonial Helm of Triumph
+40,Life,hat,1762093,9,Knit-Fit Cap
+40,Life,robe,1338021,9,Ceremonial Array of Triumph
+40,Life,robe,730985,9,Royal Fusilier's Dress Coat
+40,Life,boots,1528942,9,Gorgon Slayer's Sandals
+40,Life,wand,1652816,7,Lovely Fairy Kei Umbrella
+40,Life,athame,1739944,7,Queen's Guard Artavus
+40,Life,ring,1338357,7,Warder's Band of Recovery
+40,Life,ring,1614815,7,Burrower's Theurgy Ring
+50,Life,hat,1648291,10,Kraysys' Unfaithful Hat
+50,Life,hat,1762096,10,Knit-Fit Cap
+50,Life,robe,1696915,10,Toga of Gorgon Venom
+50,Life,robe,1695197,10,Crazed Milliner Teacoat
+50,Life,boots,1414568,10,Moolinda's Spirit Sandals
+50,Life,wand,1384092,8,Dragoon's Rapier
+50,Life,wand,1652015,8,Arcane Smoothie
+50,Life,amulet,455071,8,Blue Star Amulet
+50,Life,ring,1592354,8,Gurtok Vivus Coil
+50,Life,ring,1685522,8,Animated Jester Ring
+50,Life,deck,243505,5,Everlasting Deck
+50,Life,deck,1695624,5,Crazed Milliner Deck
+60,Life,hat,455358,11,Hood of Esprit
+60,Life,robe,455365,11,Cape of Esprit
+60,Life,boots,455372,11,Boots of Esprit
+60,Life,wand,1689443,9,Atavistic Life Staff
+60,Life,wand,346504,9,Lifeforce Blade
+60,Life,athame,1739944,9,Queen's Guard Artavus
+60,Life,amulet,540081,9,Shango's Lifeblade Amulet
+60,Life,ring,1689435,9,Atavistic Life Band
+60,Life,ring,1685543,9,Animated Jester Ring
+60,Life,deck,1338462,5,Resolute Hand of Anubis
+70,Life,hat,819527,12,Poseidon's Cover of Vim
+70,Life,hat,1708391,12,Toxic Scholomari Cap
+70,Life,robe,819534,12,Tunic of Poseidon's Mercy
+70,Life,robe,1708398,12,Toxic Scholomari Uniform
+70,Life,boots,1203018,12,Poseidon's Waterwalkers
+70,Life,boots,1723113,12,Fitzhume's Explorer Kicks
+70,Life,wand,532280,9,Sidhe Staff
+70,Life,amulet,635209,9,Armiger's Amulet of Aiming
+70,Life,amulet,1591787,9,Great Inventor's Life Ampul
+70,Life,ring,1685564,9,Animated Jester Ring
+90,Life,hat,819555,13,Hades' Helm of Retribution
+90,Life,hat,1708433,13,Toxic Scholomari Cap
+90,Life,robe,1203060,13,Armor of a Sorrowful Life
+90,Life,robe,1723148,13,Fitzhume's Explorer Gear
+90,Life,boots,1203032,13,Footgear of the Afterlife
+90,Life,boots,1723155,13,Fitzhume's Explorer Kicks
+90,Life,wand,1652851,10,Lovely Fairy Kei Umbrella
+90,Life,athame,819691,10,Blade of the Felled Titan
+90,Life,amulet,819693,10,Amulet of Divine Influence
+90,Life,amulet,1599417,10,Lively Night Mire Amulet
+90,Life,ring,819692,10,Alpha and Omega Ring
+90,Life,ring,1685606,10,Animated Jester Ring
+90,Life,deck,730463,6,Eye of Sun Gallery
+100,Life,hat,1330979,14,Cowl of Undying Malistaire
+100,Life,robe,1338063,14,Undying Malistaire's Tunic
+100,Life,boots,1338147,14,Undying Malistaire's Boots
+100,Life,wand,1557041,11,Sword and Shield of Vigor
+100,Life,athame,1338231,11,Spirit of Darkmoor's Thorn
+100,Life,amulet,1338308,11,Spirit of Darkmoor's Jewel
+100,Life,ring,1338399,11,Ring of the Usurper
+100,Life,deck,1358859,6,Tatyana's Deck of Salvation
+130,Life,hat,1723225,15,Fitzhume's Explorer Fedora
+130,Life,robe,1723232,15,Fitzhume's Explorer Gear
+130,Life,boots,1489348,15,Vanguard's Vibrant Boots
+130,Life,wand,1652879,12,Lovely Fairy Kei Umbrella
+130,Life,athame,1652683,12,Lovely Fairy Kei Blade
+130,Life,amulet,1489411,12,Vanguard's Vibrant Charm
+130,Life,ring,1689967,12,Animated Deity Ring
+130,Life,deck,1462424,7,Lively Paradox Deck
+150,Life,hat,1537064,17,Merciless Life Cap
+150,Life,robe,1537072,17,Merciless Life Cloak
+150,Life,boots,1537080,17,Merciless Life Boots
+150,Life,wand,1537543,14,Merciless Life Wand
+150,Life,athame,1537394,14,Merciless Life Athame
+150,Life,amulet,1591843,14,Great Inventor's Life Ampul
+150,Life,ring,1537410,14,Merciless Life Ring
+150,Life,deck,1537654,8,Merciless Life Deck
+160,Life,hat,1588116,18,Inspired Aeon Helm
+160,Life,robe,1588123,18,Inspired Aeon Cape
+160,Life,boots,1588130,18,Inspired Aeon Boots
+160,Life,wand,1588165,15,Inspired Aeon Sword
+160,Life,athame,1588137,15,Inspired Aeon Athame
+160,Life,amulet,1588151,15,Inspired Aeon Charm
+160,Life,ring,1588144,15,Inspired Aeon Ring
+160,Life,deck,1588158,9,Inspired Aeon Deck
+170,Life,hat,1628170,20,Bold Dream Stalker Hood
+170,Life,robe,1628156,20,Bold Dream Reaver Armor
+170,Life,boots,1628163,20,Bold Dream Reaver Boots
+170,Life,wand,1628191,17,Bold Dream Reaver Boomerang
+170,Life,athame,1628205,17,Bold Dream Reaver Knife
+170,Life,amulet,1628233,17,Bold Dream Reaver Amulet
+170,Life,ring,1628212,17,Bold Dream Reaver Ring
+170,Life,deck,1628247,10,Bold Dream Reaver Deck
+180,Life,hat,1707654,22,Sanguine Abomination Crown
+180,Life,robe,1707661,22,Sanguine Abomination Suit
+180,Life,boots,1707668,22,Sanguine Abomination Stompers
+180,Life,wand,1707696,19,Sanguine Abomination Glaive
+180,Life,athame,1707710,19,Sanguine Abomination Athame
+180,Life,amulet,1707738,19,Sanguine Abomination Amulet
+180,Life,ring,1707717,19,Sanguine Abomination Ring
+180,Life,deck,1707752,11,Sanguine Abomination Box
+190,Life,hat,1768520,25,Megafaunal Sinek Helmet
+190,Life,robe,1768527,25,Megafaunal Sinek Carapace
+190,Life,boots,1768534,25,Megafaunal Sinek Greaves
+190,Life,wand,1768499,21,Megafaunal Sinek Staff
+190,Life,athame,1768562,21,Megafaunal Sinek Fang
+190,Life,amulet,1768590,21,Megafaunal Sinek Gem
+190,Life,ring,1768569,21,Megafaunal Sinek Band
+190,Life,deck,1768604,12,Megafaunal Sinek Deck
+1,Myth,hat,1528341,2,Shadoe's Hat of the Night
+1,Myth,robe,1528922,2,Gorgon Slayer's Armor
+1,Myth,boots,1528938,2,Gorgon Slayer's Sandals
+1,Myth,wand,1352210,2,Plant Punisher's Spike
+1,Myth,wand,1768000,2,Knit-Fit Needle
+1,Myth,athame,1591501,2,Great Inventor's Myth Dirk
+1,Myth,amulet,468162,10,Balance Mastery Amulet
+1,Myth,amulet,468163,10,Death Mastery Amulet
+1,Myth,amulet,468164,10,Fire Mastery Amulet
+1,Myth,amulet,468165,10,Ice Mastery Amulet
+1,Myth,amulet,468166,10,Life Mastery Amulet
+1,Myth,amulet,468168,10,Storm Mastery Amulet
+1,Myth,ring,1614788,2,Burrower's Conjuration Ring
+1,Myth,deck,1723884,1,Fitzhume's Pathfinder Cards
+10,Myth,hat,1528342,3,Shadoe's Hat of the Night
+10,Myth,robe,1528923,3,Gorgon Slayer's Armor
+10,Myth,boots,1528939,3,Gorgon Slayer's Sandals
+10,Myth,wand,1418711,3,All Souls Cranium Wand
+10,Myth,athame,161026,3,Heartsteel
+10,Myth,ring,180063,3,Jewel of Instinct
+10,Myth,ring,1614795,3,Burrower's Conjuration Ring
+20,Myth,hat,1481709,5,Helm of the Briny Deep
+20,Myth,hat,1528343,5,Shadoe's Hat of the Night
+20,Myth,robe,1528924,5,Gorgon Slayer's Armor
+20,Myth,boots,1528940,5,Gorgon Slayer's Sandals
+20,Myth,wand,1544014,4,Gold New Year's Noisemaker
+20,Myth,athame,4968,4,Amahte's Dagger of Sagas
+20,Myth,athame,1617929,4,Floramancer Blade of Ages
+20,Myth,ring,77089,4,Ring of the Enigma
+20,Myth,ring,1625048,4,Floramancer Ring of Ages
+30,Myth,hat,819498,8,Helmet of Zeus' Will
+30,Myth,hat,1723016,8,Fitzhume's Pathfinder Fedora
+30,Myth,robe,819505,8,Zeus' Armor of Supremacy
+30,Myth,robe,730984,8,Royal Fusilier's Dress Coat
+30,Myth,boots,1203003,8,Boots of Zeus' Lore
+30,Myth,boots,1528941,8,Gorgon Slayer's Sandals
+30,Myth,wand,1203038,6,Sky Iron Hasta
+30,Myth,wand,1696272,6,Bow of Gorgon Infamy
+30,Myth,athame,1685474,6,Infamous Jester Dirk
+30,Myth,amulet,1338251,6,Vial of Fabled Shangri-Baa
+30,Myth,amulet,1686498,6,Clasp of Legendopia
+30,Myth,ring,1685481,6,Infamous Jester Ring
+40,Myth,hat,1330936,9,Royal Bascinet of Charisma
+40,Myth,hat,1762093,9,Knit-Fit Cap
+40,Myth,robe,1338020,9,Royal Vestment of Charisma
+40,Myth,robe,730985,9,Royal Fusilier's Dress Coat
+40,Myth,boots,1528942,9,Gorgon Slayer's Sandals
+40,Myth,wand,1693735,7,Groovy Fairy Kei Umbrella
+40,Myth,athame,1739944,7,Queen's Guard Artavus
+40,Myth,ring,1338356,7,Ringlet of Mesmerization
+40,Myth,ring,1625062,7,Floramancer Ring of Ages
+50,Myth,hat,1648292,10,Spiderkeeper's Story Hat
+50,Myth,hat,1723058,10,Fitzhume's Pathfinder Fedora
+50,Myth,robe,1696916,10,Toga of Gorgon Infamy
+50,Myth,robe,1723065,10,Fitzhume's Pathfinder Gear
+50,Myth,boots,1723072,10,Fitzhume's Pathfinder Kicks
+50,Myth,wand,1592315,8,Avalanche Legendary Spellsword
+50,Myth,wand,1693742,8,Groovy Fairy Kei Umbrella
+50,Myth,amulet,455071,8,Blue Star Amulet
+50,Myth,ring,1617616,8,Malistaire's Infamous Band
+50,Myth,ring,1602269,8,Fabled Skyfarer's Band
+50,Myth,deck,243506,5,Storied Deck
+50,Myth,deck,1695625,5,Mad Milliner Deck
+60,Myth,hat,455359,11,Tricksy Hood
+60,Myth,robe,455366,11,Tricksy Cape
+60,Myth,boots,455373,11,Tricksy Boots
+60,Myth,wand,1689444,9,Atavistic Myth Spyglass
+60,Myth,wand,346504,9,Lifeforce Blade
+60,Myth,athame,1739944,9,Queen's Guard Artavus
+60,Myth,amulet,540080,9,Shango's Mythblade Amulet
+60,Myth,ring,1689436,9,Atavistic Myth Band
+60,Myth,ring,1685544,9,Infamous Jester Ring
+60,Myth,deck,1338461,5,Case of the Hall of Echoes
+70,Myth,hat,819526,12,Helm of Poseidon's Acumen
+70,Myth,hat,1708392,12,Notorious Scholomari Cap
+70,Myth,robe,819533,12,Poseidon's Fabled Raiment
+70,Myth,robe,1708399,12,Notorious Scholomari Uniform
+70,Myth,boots,1203017,12,Poseidon's Maritime Boots
+70,Myth,boots,1693490,12,Groovy Fairy Kei Shoes
+70,Myth,wand,1693756,9,Groovy Fairy Kei Umbrella
+70,Myth,amulet,635209,9,Armiger's Amulet of Aiming
+70,Myth,amulet,1591788,9,Great Inventor's Myth Ampul
+70,Myth,ring,1685565,9,Infamous Jester Ring
+90,Myth,hat,819554,13,Hades' Helm of Dread
+90,Myth,hat,1708434,13,Notorious Scholomari Cap
+90,Myth,robe,1203059,13,Armor of Unknown Tartarus
+90,Myth,robe,1698189,13,Armor of Gorgon Infamy
+90,Myth,boots,1203066,13,Boots of Unknown Tartarus
+90,Myth,boots,1723156,13,Fitzhume's Pathfinder Kicks
+90,Myth,wand,1693770,10,Groovy Fairy Kei Umbrella
+90,Myth,athame,819691,10,Blade of the Felled Titan
+90,Myth,amulet,819693,10,Amulet of Divine Influence
+90,Myth,amulet,1599418,10,Mythic Night Mire Amulet
+90,Myth,ring,819692,10,Alpha and Omega Ring
+90,Myth,ring,1685607,10,Infamous Jester Ring
+90,Myth,deck,730462,6,Pyramid Deck of Secrets
+100,Myth,hat,1330978,14,Kan Davasi Victor's Hood
+100,Myth,robe,1338062,14,Kan Davasi Victor's Gear
+100,Myth,boots,1338146,14,Kan Davasi Victor's Greaves
+100,Myth,wand,1557042,11,Dreamscape Sword and Shield
+100,Myth,athame,1338230,11,Dirk of Dimwood Vale
+100,Myth,amulet,1338307,11,Universal Memento
+100,Myth,ring,1338398,11,Law of Kan Davasi Band
+100,Myth,deck,1358858,6,Bound Spirit's Cards
+130,Myth,hat,1489331,15,Vanguard's Mythic Helm
+130,Myth,robe,1654090,15,Epic Plot Armor
+130,Myth,boots,1489347,15,Vanguard's Mythic Boots
+130,Myth,wand,1693798,12,Groovy Fairy Kei Umbrella
+130,Myth,athame,1654833,12,Mystic Chrysanthemum Knife
+130,Myth,amulet,1591830,12,Great Inventor's Myth Ampul
+130,Myth,ring,1689968,12,Infamous Deity Ring
+130,Myth,deck,1462423,7,Mythic Paradox Deck
+150,Myth,hat,1537063,17,Merciless Myth Cap
+150,Myth,robe,1537071,17,Merciless Myth Cloak
+150,Myth,boots,1537079,17,Merciless Myth Boots
+150,Myth,wand,1537542,14,Merciless Myth Wand
+150,Myth,athame,1537393,14,Merciless Myth Athame
+150,Myth,amulet,1591844,14,Great Inventor's Myth Ampul
+150,Myth,ring,1537409,14,Merciless Myth Ring
+150,Myth,deck,1537613,8,Supreme Barbarian Deck
+160,Myth,hat,1588117,18,Dreamscape Aeon Helm
+160,Myth,robe,1588124,18,Dreamscape Aeon Cape
+160,Myth,boots,1588131,18,Dreamscape Aeon Boots
+160,Myth,wand,1588166,15,Dreamscape Aeon Sword
+160,Myth,athame,1588138,15,Dreamscape Aeon Athame
+160,Myth,amulet,1588152,15,Dreamscape Aeon Charm
+160,Myth,ring,1588145,15,Dreamscape Aeon Ring
+160,Myth,deck,1588814,9,Nullity's Mythic Cards
+170,Myth,hat,1628150,20,Fabled Dream Reaver Hood
+170,Myth,robe,1628157,20,Fabled Dream Reaver Armor
+170,Myth,boots,1628164,20,Fabled Dream Reaver Boots
+170,Myth,wand,1628192,17,Fabled Dream Reaver Boomerang
+170,Myth,athame,1628206,17,Fabled Dream Reaver Knife
+170,Myth,amulet,1628234,17,Fabled Dream Reaver Amulet
+170,Myth,ring,1628213,17,Fabled Dream Reaver Ring
+170,Myth,deck,1628248,10,Fabled Dream Reaver Deck
+180,Myth,hat,1707655,22,Mythic Abomination Crown
+180,Myth,robe,1707662,22,Mythic Abomination Suit
+180,Myth,boots,1707669,22,Mythic Abomination Stompers
+180,Myth,wand,1707697,19,Mythic Abomination Glaive
+180,Myth,athame,1707711,19,Mythic Abomination Athame
+180,Myth,amulet,1707739,19,Mythic Abomination Amulet
+180,Myth,ring,1707718,19,Mythic Abomination Ring
+180,Myth,deck,1707753,11,Mythic Abomination Box
+190,Myth,hat,1768521,25,Epic Sinek Helmet
+190,Myth,robe,1768528,25,Epic Sinek Carapace
+190,Myth,boots,1768535,25,Epic Sinek Greaves
+190,Myth,wand,1768500,21,Epic Sinek Staff
+190,Myth,athame,1768563,21,Epic Sinek Fang
+190,Myth,amulet,1768591,21,Epic Sinek Gem
+190,Myth,ring,1768570,21,Epic Sinek Band
+190,Myth,deck,1768605,12,Epic Sinek Deck
+1,Storm,hat,1528341,2,Shadoe's Hat of the Night
+1,Storm,robe,1528922,2,Gorgon Slayer's Armor
+1,Storm,boots,1528938,2,Gorgon Slayer's Sandals
+1,Storm,wand,1352210,2,Plant Punisher's Spike
+1,Storm,wand,1768000,2,Knit-Fit Needle
+1,Storm,athame,1591502,2,Great Inventor's Storm Dirk
+1,Storm,amulet,468162,10,Balance Mastery Amulet
+1,Storm,amulet,468163,10,Death Mastery Amulet
+1,Storm,amulet,468164,10,Fire Mastery Amulet
+1,Storm,amulet,468165,10,Ice Mastery Amulet
+1,Storm,amulet,468166,10,Life Mastery Amulet
+1,Storm,amulet,468167,10,Myth Mastery Amulet
+1,Storm,ring,1614789,2,Burrower's Divination Ring
+1,Storm,deck,1723885,1,Fitzhume's Stormchasing Cards
+10,Storm,hat,1528342,3,Shadoe's Hat of the Night
+10,Storm,robe,1528923,3,Gorgon Slayer's Armor
+10,Storm,boots,1528939,3,Gorgon Slayer's Sandals
+10,Storm,wand,1494841,3,Drum Jungle Spear and Shield
+10,Storm,athame,161026,3,Heartsteel
+10,Storm,ring,180063,3,Jewel of Instinct
+10,Storm,ring,161055,3,Band of Purpose
+20,Storm,hat,1481709,5,Helm of the Briny Deep
+20,Storm,hat,1528343,5,Shadoe's Hat of the Night
+20,Storm,robe,1528924,5,Gorgon Slayer's Armor
+20,Storm,boots,1528940,5,Gorgon Slayer's Sandals
+20,Storm,wand,1544014,4,Gold New Year's Noisemaker
+20,Storm,athame,4969,4,Dagger of Downpour
+20,Storm,athame,1591516,4,Great Inventor's Storm Dirk
+20,Storm,ring,180071,4,Seal of Might
+20,Storm,ring,1591635,4,Great Inventor's Storm Ring
+30,Storm,hat,819497,8,Zeus' Helm of Tumult
+30,Storm,hat,1723017,8,Fitzhume's Stormchasing Fedora
+30,Storm,robe,819504,8,Zeus' Thunderclap Drape
+30,Storm,robe,730984,8,Royal Fusilier's Dress Coat
+30,Storm,boots,1203002,8,Zeus' Thunderstomp Boots
+30,Storm,boots,1528941,8,Gorgon Slayer's Sandals
+30,Storm,wand,1203038,6,Sky Iron Hasta
+30,Storm,wand,1696273,6,Bow of Gorgon Volatility
+30,Storm,athame,1652475,6,Electric Fairy Kei Knife
+30,Storm,amulet,1338250,6,Hamakala's Amulet of Havoc
+30,Storm,amulet,1686500,6,Clasp of Avernal Fury
+30,Storm,ring,1614810,6,Burrower's Divination Ring
+40,Storm,hat,1330935,9,Royal Barbut of Whirlwind
+40,Storm,hat,1762093,9,Knit-Fit Cap
+40,Storm,robe,1338019,9,Royal Uniform of Whirlwind
+40,Storm,robe,730985,9,Royal Fusilier's Dress Coat
+40,Storm,boots,1528942,9,Gorgon Slayer's Sandals
+40,Storm,wand,1693736,7,Dazzling Fairy Kei Parasol
+40,Storm,athame,1739944,7,Queen's Guard Artavus
+40,Storm,ring,1338355,7,Mr. Hound's Ferocious Loop
+40,Storm,ring,1652503,7,Electric Fairy Kei Ring
+50,Storm,hat,1648293,10,Snowcrusher's Galvanic Hat
+50,Storm,hat,1723059,10,Fitzhume's Stormchasing Fedora
+50,Storm,robe,1696917,10,Toga of Gorgon Volatility
+50,Storm,robe,1708358,10,Vicious Scholomari Uniform
+50,Storm,boots,1414484,10,Halston's Stormy Slippers
+50,Storm,wand,1592316,8,Spellsword of the Hoarder
+50,Storm,wand,1505183,8,Celestian Photon Axe
+50,Storm,amulet,455071,8,Blue Star Amulet
+50,Storm,ring,1592356,8,Gurtok Fulgis Coil
+50,Storm,ring,1696616,8,Ring of Gorgon Volatility
+50,Storm,deck,243504,5,Tempest Deck
+50,Storm,deck,1695626,5,Insane Milliner Deck
+60,Storm,hat,455360,11,Skyscream Hood
+60,Storm,robe,455367,11,Skyscream Cape
+60,Storm,boots,455374,11,Skyscream Boots
+60,Storm,wand,1689445,9,Atavistic Storm Trident
+60,Storm,wand,346504,9,Lifeforce Blade
+60,Storm,athame,1739944,9,Queen's Guard Artavus
+60,Storm,amulet,540075,9,Shango's Stormblade Amulet
+60,Storm,ring,1689437,9,Atavistic Storm Band
+60,Storm,ring,1696637,9,Ring of Gorgon Volatility
+60,Storm,deck,1338460,5,Duat Traveler's Gallery
+70,Storm,hat,819525,12,Poseidon's Typhoon Helmet
+70,Storm,hat,1708393,12,Vicious Scholomari Cap
+70,Storm,robe,819532,12,Poseidon's Tsunami Garb
+70,Storm,robe,1708400,12,Vicious Scholomari Uniform
+70,Storm,boots,1203016,12,Poseidon's Floodskimmers
+70,Storm,boots,1414486,12,Halston's Stormy Slippers
+70,Storm,wand,1693757,9,Dazzling Fairy Kei Parasol
+70,Storm,amulet,635209,9,Armiger's Amulet of Aiming
+70,Storm,ring,1696658,9,Ring of Gorgon Volatility
+90,Storm,hat,1203051,13,Blackthunder Helm
+90,Storm,hat,1708435,13,Vicious Scholomari Cap
+90,Storm,robe,1203058,13,Blackthunder Armor
+90,Storm,robe,1708442,13,Vicious Scholomari Uniform
+90,Storm,boots,1203065,13,Blackthunder Walkers
+90,Storm,boots,1407322,13,Ancient Purrzian Givehs
+90,Storm,wand,1693771,10,Dazzling Fairy Kei Parasol
+90,Storm,athame,819691,10,Blade of the Felled Titan
+90,Storm,athame,1652601,10,Electric Fairy Kei Knife
+90,Storm,amulet,819693,10,Amulet of Divine Influence
+90,Storm,ring,819692,10,Alpha and Omega Ring
+90,Storm,ring,1696700,10,Ring of Gorgon Volatility
+90,Storm,deck,730461,6,Faces of the Storm
+100,Storm,hat,1330977,14,Malistaire's Cowl of Flux
+100,Storm,robe,1338061,14,Malistaire's Cloak of Flux
+100,Storm,boots,1338145,14,Malistaire's Boots of Flux
+100,Storm,wand,1557043,11,Sandstorm Sword and Shield
+100,Storm,athame,1338719,11,Aphrodite's Storm of Thorns
+100,Storm,amulet,1338306,11,FlyGob's Medallion
+100,Storm,ring,1557029,11,Band of the Shadow Web
+100,Storm,deck,1358857,6,Deck of the Prowling Wolf
+130,Storm,hat,1489330,15,Vanguard's Shocking Helm
+130,Storm,robe,1723234,15,Fitzhume's Stormchasing Gear
+130,Storm,boots,1489346,15,Vanguard's Shocking Boots
+130,Storm,wand,1693799,12,Dazzling Fairy Kei Parasol
+130,Storm,athame,1654834,12,Shocking August Sage Knife
+130,Storm,amulet,1489409,12,Vanguard's Shocking Charm
+130,Storm,ring,1689969,12,Snappy Deity Ring
+130,Storm,deck,1462422,7,Stormy Paradox Deck
+150,Storm,hat,1537062,17,Merciless Storm Cap
+150,Storm,robe,1537070,17,Merciless Storm Cloak
+150,Storm,boots,1537078,17,Merciless Storm Boots
+150,Storm,wand,1537541,14,Merciless Storm Wand
+150,Storm,athame,1537392,14,Merciless Storm Athame
+150,Storm,amulet,1537400,14,Merciless Storm Talisman
+150,Storm,ring,1537408,14,Merciless Storm Ring
+150,Storm,deck,1537612,8,Supreme Science Deck
+160,Storm,hat,1588118,18,Fractal Aeon Helm
+160,Storm,robe,1588125,18,Fractal Aeon Cape
+160,Storm,boots,1588132,18,Fractal Aeon Boots
+160,Storm,wand,1588167,15,Fractal Aeon Sword
+160,Storm,athame,1588139,15,Fractal Aeon Athame
+160,Storm,amulet,1588153,15,Fractal Aeon Charm
+160,Storm,ring,1588146,15,Fractal Aeon Ring
+160,Storm,deck,1588815,9,Nullity's Stormy Cards
+170,Storm,hat,1628151,20,Fierce Dream Reaver Hood
+170,Storm,robe,1628158,20,Fierce Dream Reaver Armor
+170,Storm,boots,1628165,20,Fierce Dream Reaver Boots
+170,Storm,wand,1628193,17,Fierce Dream Reaver Boomerang
+170,Storm,athame,1628207,17,Fierce Dream Reaver Knife
+170,Storm,amulet,1628235,17,Fierce Dream Reaver Amulet
+170,Storm,ring,1628214,17,Fierce Dream Reaver Ring
+170,Storm,deck,1628249,10,Fierce Dream Reaver Deck
+180,Storm,hat,1707656,22,Shocking Abomination Crown
+180,Storm,robe,1707663,22,Shocking Abomination Suit
+180,Storm,boots,1707670,22,Shocking Abomination Stompers
+180,Storm,wand,1707698,19,Shocking Abomination Glaive
+180,Storm,athame,1707712,19,Shocking Abomination Athame
+180,Storm,amulet,1707740,19,Shocking Abomination Amulet
+180,Storm,ring,1707719,19,Shocking Abomination Ring
+180,Storm,deck,1707754,11,Shocking Abomination Box
+190,Storm,hat,1768522,25,Thunderous Sinek Helmet
+190,Storm,robe,1768529,25,Thunderous Sinek Carapace
+190,Storm,boots,1768536,25,Thunderous Sinek Greaves
+190,Storm,wand,1768501,21,Thunderous Sinek Staff
+190,Storm,athame,1768564,21,Thunderous Sinek Fang
+190,Storm,amulet,1768592,21,Thunderous Sinek Gem
+190,Storm,ring,1768571,21,Thunderous Sinek Band
+190,Storm,deck,1768606,12,Thunderous Sinek Deck

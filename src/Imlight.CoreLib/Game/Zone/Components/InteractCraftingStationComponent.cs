@@ -71,16 +71,27 @@ internal sealed class InteractCraftingStationComponent(ZoneEntity entity) : Zone
         && gameObject.m_behaviors?.Any(behavior => behavior is AlchemyStationBehaviorTemplate) == true;
 
     public IEnumerable<ServiceOptionBase> GetServiceOptions(Wizard _)
-        => !Crafting.Crafting.Enabled ? [] : [
-            new AlchemyStationOption {
-                m_displayKey = DisplayKey,
-                m_iconKey = "Crafting",
-                m_serviceName = ServiceName,
-            }
-        ];
+        => !Crafting.Crafting.Enabled ? [] : (IsPatches ? s_patchesOptions : [(DisplayKey, "Crafting")]).Select(option => new AlchemyStationOption {
+            m_displayKey = option.Words,
+            m_iconKey = option.Icon,
+            m_serviceName = ServiceName,
+        });
+
+    // A crafter of the Customs tab only borrows its template's look.
+    private bool IsPatches => Imlight.CoreLib.Game.World.CustomNpcs.For(Entity.Info?.m_zoneTag) is { IsCrafter: true };
+
+    // The game's own words and icons, in the order of PatchesGear.Shop. The game's program holds the list of icon names.
+    private static readonly (string Words, string Icon)[] s_patchesOptions = [
+        ("GUI_Crafting", "RateMyStitch"), ("GUI_ShopOptionJewel", "EnergyShop"),
+        ("GUI_ShopOptionReagent", "Crafting"), ("Crafting_Spellement", "TreasureShop"),
+    ];
 
     public void OnServiceInteraction(IActorRef playerActor, Wizard playerCharacter, CoreObject playerObject, uint serviceOptionIndex) {
-        if (CraftingStation.Of(Entity.Template, Entity.ActiveGameObject.m_globalID.Full) is { } station) {
+        var objectId = Entity.ActiveGameObject.m_globalID.Full;
+        var station = IsPatches
+            ? PatchesGear.StationFor(playerCharacter, objectId, (PatchesGear.Shop) serviceOptionIndex)
+            : CraftingStation.Of(Entity.Template, objectId);
+        if (station is not null) {
             Crafting.Crafting.OpenStation(playerActor, playerCharacter, station);
         }
     }

@@ -92,6 +92,12 @@ internal class Locale : RootDirectoryResourceSingleton<Locale>, IMemoryStreamDis
             s_data.Add(tableName, data);
         }
 
+        foreach (var line in Imlight.CoreLib.Game.Crafting.PatchesGear.Texts) {
+            if (s_data.TryGetValue(line[0], out var table)) {
+                table[line[1]] = line[2];
+            }
+        }
+
         ProcessNameParts();
         DisposeStream();
     }

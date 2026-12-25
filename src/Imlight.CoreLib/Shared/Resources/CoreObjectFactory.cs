@@ -76,6 +76,7 @@ public class CoreObjectFactory : RootSingleResourceSingleton<CoreObjectFactory>,
             return;
         }
 
+        TemplateManifest.m_serializedTemplates.AddRange(Imlight.CoreLib.Game.Crafting.PatchesGear.Templates);
         Logger.Information("Loaded {TCount} CoreTemplates.", Logger.Args(TemplateManifest.m_serializedTemplates.Count));
 
         this.DisposeStream();
@@ -209,6 +210,10 @@ public class CoreObjectFactory : RootSingleResourceSingleton<CoreObjectFactory>,
     /// the <c>&lt;Dir&gt;-WorldData</c> archive; everything else lives in Root.wad.
     /// </summary>
     internal static CoreTemplate LoadTemplateFile(string fileName) {
+        if (Imlight.CoreLib.Game.Crafting.PatchesGear.TemplateOf(fileName) is { } patches) {
+            return patches;
+        }
+
         if (fileName is not null && fileName.StartsWith('|')) {
             var parts = fileName.Split('|', 4);
             if (parts.Length == 4 && parts[2] == "WorldData") {
