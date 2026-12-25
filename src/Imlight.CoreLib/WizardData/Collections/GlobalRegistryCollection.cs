@@ -16,7 +16,9 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
 */
 
+using System;
 using System.Collections.Concurrent;
+using System.Globalization;
 using Imcodec.ObjectProperty.TypeCache;
 using Imlight.Common;
 using Imlight.CoreLib.WizardData.Models.World;
@@ -43,6 +45,11 @@ public static class GlobalRegistryCollection {
             return eventValue;
         }
 
+        // The game's holidays ([Holidays] in Imlight.ini, read live): the zones hold their decorations and shopkeepers.
+        if (ConfigurationManager.GetSetting("Holidays." + entry) is { Length: > 0 } holiday) {
+            return HolidayIsOn(entry, holiday, DateTime.Now) ? 1 : 0;
+        }
+
         // The live game turns its loyalty program on with this entry, and Majid (the Loyalty Store) is only placed
         // while it is 1. This server always runs it (Game/Loyalty/LoyaltyStore.cs).
         if (string.Equals(entry, LOYALTY_PROGRAM_ENTRY, System.StringComparison.OrdinalIgnoreCase)) {
@@ -66,6 +73,39 @@ public static class GlobalRegistryCollection {
 
         return model.GlobalRegistryValues[entry];
     }
+
+    /// <summary>
+    /// Whether a holiday is on: On, Off, or its first and last day (MM-dd..MM-dd), which may go over the New Year.
+    /// </summary>
+    internal static bool HolidayIsOn(string entry, string setting, DateTime now) {
+        if (setting.Equals("On", StringComparison.OrdinalIgnoreCase)) {
+            return true;
+        }
+
+        if (setting.Equals("Off", StringComparison.OrdinalIgnoreCase)) {
+            return false;
+        }
+
+        var days = setting.Split("..", StringSplitOptions.TrimEntries);
+        if (days.Length != 2 || !IsDay(days[0]) || !IsDay(days[1])) {
+            if (s_missingEntries.TryAdd($"{entry}={setting}", 0)) {
+                Logger.Warning("[Holidays] {0} = {1} is not On, Off or MM-dd..MM-dd, so it is off.", Logger.Args(entry, setting));
+            }
+
+            return false;
+        }
+
+        // MM-dd texts sort as their days do.
+        var today = now.ToString("MM-dd", CultureInfo.InvariantCulture);
+        var started = string.CompareOrdinal(today, days[0]) >= 0;
+        var notOver = string.CompareOrdinal(today, days[1]) <= 0;
+
+        return string.CompareOrdinal(days[0], days[1]) <= 0 ? started && notOver : started || notOver;
+    }
+
+    // A leap year, so 02-29 counts as a day.
+    private static bool IsDay(string day)
+        => DateTime.TryParseExact("2024-" + day, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out _);
 
     /// <summary>
     /// Checks whether a single global registry requirement's value matches. The

@@ -71,4 +71,29 @@ var back = QuestService.QuestFinderGivers().Where(g => QuestStory.IsStory(g.Ques
 Must(back.Count == 0, $"No story quest of an earlier world is offered any more ({string.Join(", ", back)})");
 zoom.QuestBehavior.AddQuest(new QuestInstance(celestia, zoom.CharId));
 Must(zoom.QuestBehavior.CurrentQuestInstances.Single().IsGoalActive(celestia.m_startGoals[0]), "He holds it on its first step");
+// The holidays: the days they are on, and what the game's own Wizard City shows with each one.
+bool On(string setting, string day) => (bool) typeof(GlobalRegistryCollection).GetMethod("HolidayIsOn", Any)!.Invoke(null, ["Christmas", setting, DateTime.Parse(day)])!;
+Must(On("12-01..01-05", "2026-12-01") && On("12-01..01-05", "2026-12-31 23:59") && On("12-01..01-05", "2027-01-05 23:59")
+    && !On("12-01..01-05", "2026-11-30 23:59") && !On("12-01..01-05", "2027-01-06"), "A holiday over the New Year is on from its first day through its last");
+Must(On("10-01..11-02", "2026-10-31") && !On("10-01..11-02", "2026-12-25") && On("on", "2026-07-01") && !On("OFF", "2026-12-25"), "A holiday within a year, On and Off");
+Must(!On("1-12..5-1", "2026-12-25") && !On("12-32..01-05", "2026-12-25") && !On("yes", "2026-12-25"), "A setting that is no holiday setting is off");
+var maps = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "KingsIsle Entertainment", "Wizard101", "Data", "GameData");
+int Shown(string map, string tag, string holiday, string setting) {
+    File.WriteAllText("holiday.ini", $"[Holidays]\n{holiday} = {setting}\n");
+    ConfigurationManager.Initialize(Path.GetFullPath("holiday.ini"));
+    using var file = File.OpenRead(Path.Combine(maps, map + ".wad"));
+    new Imcodec.ObjectProperty.BindSerializer().Deserialize<WizZoneData>(ArchiveParser.Parse(file).OpenFile("gamedata.bin")!.Value.ToArray(), 1, out var data);
+    return data.m_objectList.Count(o => o is not null && Regex.IsMatch(o.m_zoneTag.ToString(), tag) && (o.m_spawnRequirements is not { } needs
+        || Imlight.CoreLib.Game.Requirements.RequirementDispatcher.EvaluateRequirements(needs,
+            new Imlight.CoreLib.Game.Requirements.Contexts.ZoneRequirementContext(needs, null, null, zoom))));
+}
+foreach (var (map, tag, holiday, count) in new[] {
+    ("WizardCity-WC_Hub", "^CH_", "Christmas", 26), ("WizardCity-WC_Shop_Area", "^WC-ChristmasShop", "Christmas", 1),
+    ("WizardCity-WC_Hub", "^HO", "Halloween", 19), ("WizardCity-WC_Shop_Area", "^WC-OCT", "Halloween", 1), ("WizardCity-WC_Hub", "BDay|^Bday", "WizardDay", 10),
+    ("WizardCity-WC_Hub", "^LunarNewYear", "LunarNewYear", 1), ("WizardCity-WC_Shop_Area", "^WC-FEB", "Vallentines", 1),
+    ("WizardCity-WC_Shop_Area", "^WC-MAR", "StPatricks", 1), ("WizardCity-WC_Shop_Area", "^WC-APR", "Easter", 1), ("WizardCity-WC_Ravenwood", "^Krampus_Door", "Krampus", 1),
+}) {
+    var (on, off) = (Shown(map, tag, holiday, "On"), Shown(map, tag, holiday, "Off"));
+    Must(on == count && off == 0, $"{holiday} in {map}: {on} shown when on (of {count}), {off} when off");
+}
 Environment.Exit(ok ? 0 : 1);
